@@ -1,0 +1,25 @@
+{
+  "source": { "provider": "ElevenLabs", "model": "eleven_music_v2_5" },
+  "note": [
+    "Read by engine/audio/music.js, checked by tests/music.js (picture: out/music/levels.png). Times are film seconds, levels are dB.",
+    "parts: the score is one track made for this film and is played whole. It is in D major at 72 beats a minute until 102 s and already lands on the story: 61.70 (axonPulse2 61.6), 91.71 (unitFires 91.6), 172.37 (return 172.5), 181.53 (upperToo 181.5). Moving a piece would break one of these, so nothing is moved.",
+    "ride: the fader. From about 108 to 172 s the file is up to 30 dB quieter than the rest, so it is lifted there by up to 21 dB. Tense and sparse in stress and transport; down to almost nothing after letGo and around unanswered, on purpose; up from sproutStarts to rescueContracts, a little lower while 'reinnervation.' ends (155.5 to 156.4 s) so that the top comes after the word, and down again before the cut to loss, so the swell belongs to the rescue; thin in loss. In return the points before each played note go back down, so the notes keep their attack. The first chord of return (172.4 s) stays about 3 dB softer than the last one at the end card.",
+    "air: a treble shelf for the lifted stretch only. Below 8 kHz the noise there moves with the notes and belongs to them. Above 16 kHz it is constant hiss, which the ride would raise by up to 21 dB; the shelf takes most of that back.",
+    "tune: D and A, the two notes that sound through the whole track (tuned to A = 440). Effects that follow the music must use these (loadTuning in engine/audio/music.js), not the chords of film/audio/score.js, which go to B flat, E flat and F from 102.6 s on.",
+    "front: how many dB closer to the voice the mixer lets the music come. Without it the mixer takes back the rise of the rescue, because line n17 is spoken over it. Highest in the pause after 'reinnervation.' (156.4 to 157.6 s), just before the fibres pull at rescueContracts. tests/audio.js measures the rise in the finished mix.",
+    "ride and air come before the mixer makes room for speech. Change the story here, not in the mixer."
+  ],
+  "parts": [
+    { "file": "music/the-message-1.mp3", "at": 0, "from": 0, "to": 206, "fadeIn": 0.02, "fadeOut": 1.5, "gain": 0 }
+  ],
+  "ride": [
+    [0, 3], [14, 3], [18, 1.5], [33, 0.5], [57, 1], [61, 0.5], [62, -0.5], [74, -0.5], [80, -1], [86, -1.5], [90, -2.5], [96, -2], [98, -0.5], [102, -0.5],
+    [104, 0.5], [106, 2], [108, 5], [110, 9], [112, 12.5], [116, 13], [119, 14.5], [122, 16.5], [126, 18], [129, 18.5], [133, 17.5], [136.5, 16],
+    [138.6, 13.5], [143, 11], [145, 9], [147.5, 9.5], [149.5, 14], [151.6, 19], [153.6, 20], [155.5, 18.6], [157.1, 23.4], [157.8, 21.4], [159.8, 12.8], [160.5, 10.8],
+    [162.6, 14.2], [165, 17.3], [167.6, 17], [169.1, 12.8], [171.2, 3.6], [172.3, 0.4], [173.6, 1],
+    [176.2, 9], [179.5, 9], [181.4, 4], [183, 4], [185, 8], [186.4, 4], [188.4, 3], [190.8, 8], [192.6, 3], [194.4, 2.5], [196, 6], [197.5, 3.5], [199, 5], [201, 7], [206, 7]
+  ],
+  "front": [[152, 0], [155, 3], [156.8, 10], [157.6, 8], [159.6, 7], [161, 6], [162, 0]],
+  "air": { "hz": 6000, "curve": [[104, 0], [112, -9], [126, -15], [168, -15], [172.3, 0]] },
+  "tune": [2, 9]
+}

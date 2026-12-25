@@ -1,0 +1,332 @@
+{
+  "schema": "soma.review-questions/3",
+  "about": "What the review page needs for each high-risk check in film/references.js, by check id. The question itself stands in film/references.js, once, so that the page, the printed sheet and the record of an answer can never differ. at = [story beat in film/timing.js, seconds after it], the moment of the picture. Points with the same moment share one picture on the page. strip = the moments of several small pictures, only where one picture cannot show it: an order, a change, or a line together with the next scene. Each step is named in the claim, after the colon, or has its own name: [story beat, seconds, name]. for = the exact words the question was written for (claim = the words of the check, narration = the lines spoken around it, screen = the words on screen at that moment). The page compares them with the film and does not ask an old question about new words. wording = our own idea for other words, printed after the last question. outside = texts of the app that are not in the film. After a change: read the question again, rewrite it if needed, then run tools/review-packet.js with part=accept only=<id>.",
+  "items": {
+    "time-illness": {
+      "at": ["turn", 6.5],
+      "for": {
+        "claim": "Loss of motor units, shown speeded up: months to years, varies by person.",
+        "narration": [
+          "In ALS, amyotrophic lateral sclerosis, motor neurons progressively degenerate.",
+          "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+        ],
+        "screen": [
+          "Loss of motor units, shown speeded up: months to years, varies by person."
+        ]
+      }
+    },
+    "n13": {
+      "at": ["tdpLeaves", 1],
+      "wording": "\"In nearly all people with ALS, the protein TDP-43 clumps in affected cells. Often it goes missing from the nucleus.\"",
+      "for": {
+        "claim": "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it.",
+        "narration": [
+          "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+        ],
+        "screen": [
+          "TDP-43, lost from the nucleus"
+        ]
+      }
+    },
+    "v-tdp-leaves": {
+      "strip": [
+        ["tdpLeaves", -0.8],
+        ["tdpLeaves", 1],
+        ["tdpLeaves", 1.75]
+      ],
+      "for": {
+        "claim": "A group of specks moves into the cell around the nucleus: still inside the nucleus, on the way out, outside.",
+        "narration": [
+          "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+        ],
+        "screen": [
+          "TDP-43",
+          "TDP-43, lost from the nucleus"
+        ]
+      }
+    },
+    "v-clumps": {
+      "at": ["clumps", 2.6],
+      "for": {
+        "claim": "TDP-43 gathers in clumps in the cell around the nucleus.",
+        "narration": [
+          "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+        ],
+        "screen": [
+          "TDP-43 clumps",
+          "Clumping, pace chosen for the film: time not known in people."
+        ]
+      }
+    },
+    "time-clumping": {
+      "at": ["clumps", 2.6],
+      "for": {
+        "claim": "Clumping, pace chosen for the film: time not known in people.",
+        "narration": [
+          "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+        ],
+        "screen": [
+          "TDP-43 clumps",
+          "Clumping, pace chosen for the film: time not known in people."
+        ]
+      }
+    },
+    "v-stall": {
+      "at": ["stall", 0.6],
+      "for": {
+        "claim": "Motors slow down, and some loads stall and pile up.",
+        "narration": [
+          "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+        ],
+        "screen": [
+          "Some cargo stalls"
+        ]
+      }
+    },
+    "time-stalling": {
+      "at": ["stall", 1.5],
+      "for": {
+        "claim": "Stalling, pace chosen for the film: time not known in people.",
+        "narration": [
+          "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+        ],
+        "screen": [
+          "Stalling, pace chosen for the film: time not known in people."
+        ]
+      }
+    },
+    "v-swelling": {
+      "at": ["starve", 0.9],
+      "for": {
+        "claim": "One spot of the axon swells up. It is wider than the axon and full of cargo.",
+        "narration": [
+          "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+        ],
+        "screen": [
+          "Swelling"
+        ]
+      }
+    },
+    "v-swelling-place": {
+      "at": ["starve", 0.9],
+      "for": {
+        "claim": "The swelling sits far along the axon, in a short bare stretch between two sleeves of myelin.",
+        "narration": [
+          "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+        ],
+        "screen": [
+          "Swelling"
+        ]
+      }
+    },
+    "v-myelin": {
+      "at": ["starve", 2.5],
+      "wording": "\"Myelin, still there at this point\".",
+      "for": {
+        "claim": "The myelin stays in place around an axon that swells and thins.",
+        "narration": [
+          "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+        ],
+        "screen": [
+          "Myelin still there"
+        ]
+      }
+    },
+    "v-let-go": {
+      "strip": [
+        ["letGo", -0.4],
+        ["letGo", 1.7],
+        ["letGo", 3.4]
+      ],
+      "for": {
+        "claim": "The nerve ending leaves the muscle: still in place, drawing back, further away with an empty groove left on the muscle.",
+        "narration": [
+          "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+        ],
+        "screen": [
+          "Nerve ending, far away, at the muscle",
+          "Letting go, pace chosen for the film: time not known in people.",
+          "Lost contact"
+        ]
+      }
+    },
+    "time-letting-go": {
+      "at": ["letGo", 3.4],
+      "for": {
+        "claim": "Letting go, pace chosen for the film: time not known in people.",
+        "narration": [
+          "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+        ],
+        "screen": [
+          "Lost contact",
+          "Letting go, pace chosen for the film: time not known in people."
+        ]
+      }
+    },
+    "n15": {
+      "strip": [
+        ["stall", 1.5, "During this line"],
+        ["letGo", 3.4, "The next scene"]
+      ],
+      "wording": "\"What comes first, and what causes what, is still unproven.\"",
+      "for": {
+        "claim": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven.",
+        "narration": [
+          "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven.",
+          "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+        ],
+        "screen": [
+          "Stalling, pace chosen for the film: time not known in people.",
+          "Lost contact",
+          "Letting go, pace chosen for the film: time not known in people."
+        ]
+      }
+    },
+    "time-new-branches": {
+      "at": ["sproutStarts", 3.2],
+      "for": {
+        "claim": "Taking over the fibres, shown speeded up: months.",
+        "narration": [
+          "Yet nearby, a surviving neuron responds. It sprouts new branches and adopts the orphaned fibres: reinnervation. For a time, strength can hold."
+        ],
+        "screen": [
+          "New branches",
+          "Taking over the fibres, shown speeded up: months."
+        ]
+      }
+    },
+    "time-loss": {
+      "at": ["lossBegins", 1.35],
+      "for": {
+        "claim": "Loss of motor units, shown speeded up: months to years, varies by person.",
+        "narration": [
+          "But losses outpace repair. Without its nerve, muscle shrinks: atrophy. Motor units twitch on their own: fasciculations."
+        ],
+        "screen": [
+          "Lost neurons",
+          "Loss of motor units, shown speeded up: months to years, varies by person."
+        ]
+      }
+    },
+    "v-order": {
+      "strip": [
+        ["turn", 3.5],
+        ["clumps", 2.6],
+        ["mitoFail", 1.6],
+        ["gliaReact", 2.9],
+        ["stall", 1.5],
+        ["letGo", 3.4],
+        ["sproutStarts", 3.2],
+        ["lossBegins", 1.35]
+      ],
+      "for": {
+        "claim": "The order of the whole second half: title, clumps, energy, support cells, transport, lost contact, new branches, loss.",
+        "narration": [
+          "In ALS, amyotrophic lateral sclerosis, motor neurons progressively degenerate.",
+          "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it.",
+          "Mitochondria, the cell's power supply, falter. Glia, its support cells, react.",
+          "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven.",
+          "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives.",
+          "Yet nearby, a surviving neuron responds. It sprouts new branches and adopts the orphaned fibres: reinnervation. For a time, strength can hold.",
+          "But losses outpace repair. Without its nerve, muscle shrinks: atrophy. Motor units twitch on their own: fasciculations."
+        ],
+        "screen": [
+          "When the message breaks",
+          "One way to tell it: the real order is not known",
+          "Illustration, not to scale",
+          "TDP-43 clumps",
+          "Clumping, pace chosen for the film: time not known in people.",
+          "Mitochondria, swelling, faltering",
+          "Support cells, reacting",
+          "Stalling, pace chosen for the film: time not known in people.",
+          "Lost contact",
+          "Letting go, pace chosen for the film: time not known in people.",
+          "New branches",
+          "Taking over the fibres, shown speeded up: months.",
+          "Lost neurons",
+          "Loss of motor units, shown speeded up: months to years, varies by person."
+        ]
+      }
+    },
+    "v-person": {
+      "strip": [
+        ["stillHere", -0.95],
+        ["stillHere", 2.6]
+      ],
+      "for": {
+        "claim": "The person becomes whole again: first a body of glass, then skin and a raised head.",
+        "narration": [
+          "The person is still here. And all along this chain, scientists are testing ways to protect the neurons that carry the message."
+        ],
+        "screen": [
+          "Upper motor neurons, can be affected early"
+        ]
+      }
+    },
+    "n20": {
+      "at": ["stillHere", 8],
+      "wording": "\"At several points along this chain\".",
+      "for": {
+        "claim": "The person is still here. And all along this chain, scientists are testing ways to protect the neurons that carry the message.",
+        "narration": [
+          "The person is still here. And all along this chain, scientists are testing ways to protect the neurons that carry the message."
+        ],
+        "screen": [
+          "Sites under study",
+          "Motor cortex",
+          "Spinal cord",
+          "Axon",
+          "Junction",
+          "Muscle"
+        ]
+      }
+    },
+    "v-way-in": {
+      "at": ["wayIn", 4.4],
+      "for": {
+        "claim": "Five rings of warm light come on in the body, one after another. Each has a name, and a heading at the side says what the rings mark.",
+        "narration": [
+          "The person is still here. And all along this chain, scientists are testing ways to protect the neurons that carry the message."
+        ],
+        "screen": [
+          "Sites under study",
+          "Motor cortex",
+          "Spinal cord",
+          "Axon",
+          "Junction",
+          "Muscle"
+        ]
+      }
+    }
+  },
+  "outside": [
+    {
+      "id": "cord-fibres",
+      "module": "film/scenes/cord.js",
+      "anchor": "whiteMatter",
+      "field": "normal",
+      "where": "Explore room, spinal cord at neck level, text of the point \"White matter\". It is not in the film.",
+      "question": "Is this text right about the number of insulated nerve fibres?",
+      "kind": "human tissue",
+      "facts": [
+        "The number comes from one study of one human cord, counted by software. It counted all insulated fibres of the whole cord: about 1 million at neck level, about 500,000 low down (Duval 2019).",
+        "So the number belongs to the whole cord. The motor pathway from the brain (corticospinal tract) is only a part of these fibres.",
+        "Moving the number to the corticospinal tract would need its own source, and sources disagree there: two teaching texts, seen only as search excerpts, give more than 1 million fibres, one count found fewer than 100,000 in the medullary pyramid (Wada 2001)."
+      ],
+      "refs": [
+        {
+          "title": "Duval 2019, one human spinal cord under the electron microscope, NeuroImage, doi 10.1016/j.neuroimage.2018.10.033",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30326296/",
+          "status": "abstract-only"
+        },
+        {
+          "title": "Wada 2001, fibres of the medullary pyramid, doi 10.2535/ofaj1936.77.6_221",
+          "url": "https://doi.org/10.2535/ofaj1936.77.6_221",
+          "status": "abstract-only"
+        }
+      ],
+      "wording": "Changed on 24 December 2026: the text now says that the number comes from a count of one cord.",
+      "for": "In a count of one human cord, neck level held about a million insulated fibres. Bundled like silk cable, they carry messages up and down."
+    }
+  ]
+}

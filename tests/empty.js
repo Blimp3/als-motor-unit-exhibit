@@ -1,0 +1,2 @@
+// A frame with nothing in it must be black, not a crash.
+export default async ({ log, Engine }) => { const c = new OffscreenCanvas(64, 64), E = new Engine(c, { width: 64, height: 64 }); E.render({ t: 0, layersAt: () => [], samples: 2 }); const p = new Uint8Array(4); E.gl.readPixels(32, 32, 1, 1, E.gl.RGBA, E.gl.UNSIGNED_BYTE, p); if (p[0] + p[1] + p[2] > 12) throw new Error('not black: ' + p); if (E.gl.getError()) throw new Error('gl error'); await log('PASS empty frame'); };

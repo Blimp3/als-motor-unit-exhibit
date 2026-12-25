@@ -1,0 +1,311 @@
+{
+ "time-illness": {
+  "t": 109.1,
+  "look": "01166fb39b6f (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "Loss of motor units, shown speeded up: months to years, varies by person."
+  ],
+  "voice": "In ALS, amyotrophic lateral sclerosis, motor neurons progressively degenerate."
+ },
+ "n13": {
+  "t": 114.96,
+  "look": "5497c7dc2568 (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "TDP-43, lost from the nucleus"
+  ],
+  "voice": "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+ },
+ "v-tdp-leaves-1": {
+  "t": 113.16,
+  "look": "64bef9ba12d2 (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "TDP-43"
+  ],
+  "voice": "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+ },
+ "v-tdp-leaves-2": {
+  "t": 114.96,
+  "look": "77cdf31c2b3c (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "TDP-43, lost from the nucleus"
+  ],
+  "voice": "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+ },
+ "v-tdp-leaves-3": {
+  "t": 115.71,
+  "look": "368d447a2c77 (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "TDP-43, lost from the nucleus"
+  ],
+  "voice": "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it."
+ },
+ "v-clumps": {
+  "t": 118.56,
+  "look": "d6c2b22fba7b (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "TDP-43 clumps",
+   "Clumping, pace chosen for the film: time not known in people."
+  ],
+  "voice": null
+ },
+ "time-clumping": {
+  "t": 118.56,
+  "look": "d6c2b22fba7b (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "TDP-43 clumps",
+   "Clumping, pace chosen for the film: time not known in people."
+  ],
+  "voice": null
+ },
+ "v-stall": {
+  "t": 130.68,
+  "look": "1ad20a674130 (960x540, 24 samples)",
+  "version": "230e8a4f1198",
+  "screen": [
+   "Some cargo stalls"
+  ],
+  "voice": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+ },
+ "time-stalling": {
+  "t": 131.58,
+  "look": "a8c37c05a7c4 (960x540, 24 samples)",
+  "version": "230e8a4f1198",
+  "screen": [
+   "Stalling, pace chosen for the film: time not known in people."
+  ],
+  "voice": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+ },
+ "v-swelling": {
+  "t": 134.1,
+  "look": "dbbb33359ef6 (960x540, 24 samples)",
+  "version": "230e8a4f1198",
+  "screen": [
+   "Swelling"
+  ],
+  "voice": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+ },
+ "v-swelling-place": {
+  "t": 134.1,
+  "look": "dbbb33359ef6 (960x540, 24 samples)",
+  "version": "230e8a4f1198",
+  "screen": [
+   "Swelling"
+  ],
+  "voice": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+ },
+ "v-myelin": {
+  "t": 135.7,
+  "look": "d445c3a7ac48 (960x540, 24 samples)",
+  "version": "230e8a4f1198",
+  "screen": [
+   "Myelin still there"
+  ],
+  "voice": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+ },
+ "v-let-go-1": {
+  "t": 138.2,
+  "look": "be8e65c514bd (960x540, 24 samples)",
+  "version": "c06ad3d99442",
+  "screen": [
+   "Nerve ending, far away, at the muscle"
+  ],
+  "voice": "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+ },
+ "v-let-go-2": {
+  "t": 140.3,
+  "look": "8cca6f42b2ce (960x540, 24 samples)",
+  "version": "c06ad3d99442",
+  "screen": [
+   "Letting go, pace chosen for the film: time not known in people."
+  ],
+  "voice": "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+ },
+ "v-let-go-3": {
+  "t": 142,
+  "look": "711a7ff2c46b (960x540, 24 samples)",
+  "version": "c06ad3d99442",
+  "screen": [
+   "Lost contact",
+   "Letting go, pace chosen for the film: time not known in people."
+  ],
+  "voice": "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+ },
+ "time-letting-go": {
+  "t": 142,
+  "look": "ea10abfc8286 (960x540, 24 samples)",
+  "version": "c06ad3d99442",
+  "screen": [
+   "Lost contact",
+   "Letting go, pace chosen for the film: time not known in people."
+  ],
+  "voice": "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+ },
+ "n15-1": {
+  "t": 131.58,
+  "look": "53e81ca9dcec (960x540, 24 samples)",
+  "version": "230e8a4f1198",
+  "screen": [
+   "Stalling, pace chosen for the film: time not known in people."
+  ],
+  "voice": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+ },
+ "n15-2": {
+  "t": 142,
+  "look": "711a7ff2c46b (960x540, 24 samples)",
+  "version": "c06ad3d99442",
+  "screen": [
+   "Lost contact",
+   "Letting go, pace chosen for the film: time not known in people."
+  ],
+  "voice": "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+ },
+ "time-new-branches": {
+  "t": 154.8,
+  "look": "e58b53b63df5 (960x540, 24 samples)",
+  "version": "6b35efb354c1",
+  "screen": [
+   "New branches",
+   "Taking over the fibres, shown speeded up: months."
+  ],
+  "voice": "Yet nearby, a surviving neuron responds. It sprouts new branches and adopts the orphaned fibres: reinnervation. For a time, strength can hold."
+ },
+ "time-loss": {
+  "t": 163.95,
+  "look": "578ceaff5126 (960x540, 24 samples)",
+  "version": "49a6ccfc724f",
+  "screen": [
+   "Lost neurons",
+   "Loss of motor units, shown speeded up: months to years, varies by person."
+  ],
+  "voice": "But losses outpace repair. Without its nerve, muscle shrinks: atrophy. Motor units twitch on their own: fasciculations."
+ },
+ "v-order-1": {
+  "t": 106.1,
+  "look": "8f1116d79604 (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "When the message breaks",
+   "One way to tell it: the real order is not known",
+   "Illustration, not to scale"
+  ],
+  "voice": "In ALS, amyotrophic lateral sclerosis, motor neurons progressively degenerate."
+ },
+ "v-order-2": {
+  "t": 118.56,
+  "look": "81e44c60f942 (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "TDP-43 clumps",
+   "Clumping, pace chosen for the film: time not known in people."
+  ],
+  "voice": null
+ },
+ "v-order-3": {
+  "t": 122.2,
+  "look": "942981dc3945 (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "Mitochondria, swelling, faltering"
+  ],
+  "voice": "Mitochondria, the cell's power supply, falter. Glia, its support cells, react."
+ },
+ "v-order-4": {
+  "t": 125.5,
+  "look": "45d2cb1e09aa (960x540, 24 samples)",
+  "version": "baa200950c01",
+  "screen": [
+   "Support cells, reacting"
+  ],
+  "voice": "Mitochondria, the cell's power supply, falter. Glia, its support cells, react."
+ },
+ "v-order-5": {
+  "t": 131.58,
+  "look": "53e81ca9dcec (960x540, 24 samples)",
+  "version": "230e8a4f1198",
+  "screen": [
+   "Stalling, pace chosen for the film: time not known in people."
+  ],
+  "voice": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven."
+ },
+ "v-order-6": {
+  "t": 142,
+  "look": "711a7ff2c46b (960x540, 24 samples)",
+  "version": "c06ad3d99442",
+  "screen": [
+   "Lost contact",
+   "Letting go, pace chosen for the film: time not known in people."
+  ],
+  "voice": "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives."
+ },
+ "v-order-7": {
+  "t": 154.8,
+  "look": "006e56d69797 (960x540, 24 samples)",
+  "version": "6b35efb354c1",
+  "screen": [
+   "New branches",
+   "Taking over the fibres, shown speeded up: months."
+  ],
+  "voice": "Yet nearby, a surviving neuron responds. It sprouts new branches and adopts the orphaned fibres: reinnervation. For a time, strength can hold."
+ },
+ "v-order-8": {
+  "t": 163.95,
+  "look": "2f62d3af0623 (960x540, 24 samples)",
+  "version": "49a6ccfc724f",
+  "screen": [
+   "Lost neurons",
+   "Loss of motor units, shown speeded up: months to years, varies by person."
+  ],
+  "voice": "But losses outpace repair. Without its nerve, muscle shrinks: atrophy. Motor units twitch on their own: fasciculations."
+ },
+ "v-person-1": {
+  "t": 185.05,
+  "look": "52c4326782e8 (960x540, 24 samples)",
+  "version": "5365793115bd",
+  "screen": [
+   "Upper motor neurons, can be affected early"
+  ],
+  "voice": null
+ },
+ "v-person-2": {
+  "t": 188.6,
+  "look": "61a8c5e390e1 (960x540, 24 samples)",
+  "version": "5365793115bd",
+  "screen": [],
+  "voice": "The person is still here. And all along this chain, scientists are testing ways to protect the neurons that carry the message."
+ },
+ "n20": {
+  "t": 194,
+  "look": "c3816755d997 (960x540, 24 samples)",
+  "version": "5365793115bd",
+  "screen": [
+   "Sites under study",
+   "Motor cortex",
+   "Spinal cord",
+   "Axon",
+   "Junction",
+   "Muscle"
+  ],
+  "voice": "The person is still here. And all along this chain, scientists are testing ways to protect the neurons that carry the message."
+ },
+ "v-way-in": {
+  "t": 194,
+  "look": "c3816755d997 (960x540, 24 samples)",
+  "version": "5365793115bd",
+  "screen": [
+   "Sites under study",
+   "Motor cortex",
+   "Spinal cord",
+   "Axon",
+   "Junction",
+   "Muscle"
+  ],
+  "voice": "The person is still here. And all along this chain, scientists are testing ways to protect the neurons that carry the message."
+ }
+}

@@ -1,0 +1,1032 @@
+{
+ "n01": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 0.062,
+  "length": 4.03,
+  "text": "Every movement you make begins as an electrical message.",
+  "finger": "680474f-580364",
+  "speech": {
+   "on": 0.02,
+   "off": 3.97,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.632,
+     1.718
+    ]
+   ]
+  },
+  "words": [
+   ["Every", 0.02, 0.379],
+   ["movement", 0.379, 0.903],
+   ["you", 0.903, 1.011],
+   ["make", 1.011, 1.629],
+   ["begins", 1.629, 2.373],
+   ["as", 2.373, 2.515],
+   ["an", 2.515, 2.639],
+   ["electrical", 2.639, 3.249],
+   ["message.", 3.249, 3.97]
+  ]
+ },
+ "n02": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 4.897,
+  "length": 8.174,
+  "text": "Watch one hand close. It looks simple. Beneath the skin, muscles obey a chain of nerve cells that starts in the brain.",
+  "finger": "9b1b154b-1177100",
+  "speech": {
+   "on": 0.02,
+   "off": 8.114,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.6,
+     2.024
+    ],
+    [
+     2.896,
+     3.412
+    ],
+    [
+     4.404,
+     4.484
+    ]
+   ]
+  },
+  "words": [
+   ["Watch", 0.02, 0.233],
+   ["one", 0.233, 0.575],
+   ["hand", 0.575, 0.953],
+   ["close.", 0.953, 1.568],
+   ["It", 2.03, 2.137],
+   ["looks", 2.137, 2.425],
+   ["simple.", 2.425, 2.854],
+   ["Beneath", 3.418, 3.743],
+   ["the", 3.743, 3.833],
+   ["skin,", 3.833, 4.386],
+   ["muscles", 4.498, 4.989],
+   ["obey", 4.989, 5.271],
+   ["a", 5.271, 5.335],
+   ["chain", 5.335, 5.757],
+   ["of", 5.757, 5.903],
+   ["nerve", 5.903, 6.155],
+   ["cells", 6.155, 6.683],
+   ["that", 6.683, 6.797],
+   ["starts", 6.797, 7.311],
+   ["in", 7.311, 7.423],
+   ["the", 7.423, 7.525],
+   ["brain.", 7.525, 8.114]
+  ]
+ },
+ "n03": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 13.904,
+  "length": 6.958,
+  "text": "An upper motor neuron fires in the brain's motor cortex. In the spinal cord, it excites the lower motor neuron.",
+  "finger": "d61d06-1001996",
+  "speech": {
+   "on": 0.02,
+   "off": 6.898,
+   "breath": 0.02,
+   "quiet": [
+    [
+     3.45,
+     3.818
+    ],
+    [
+     4.89,
+     4.996
+    ]
+   ]
+  },
+  "words": [
+   ["An", 0.02, 0.217],
+   ["upper", 0.217, 0.439],
+   ["motor", 0.439, 0.771],
+   ["neuron", 0.771, 1.275],
+   ["fires", 1.275, 1.879],
+   ["in", 1.879, 1.991],
+   ["the", 1.991, 2.059],
+   ["brain's", 2.059, 2.477],
+   ["motor", 2.477, 2.763],
+   ["cortex.", 2.763, 3.448],
+   ["In", 3.816, 3.923],
+   ["the", 3.923, 3.991],
+   ["spinal", 3.991, 4.497],
+   ["cord,", 4.497, 4.85],
+   ["it", 4.994, 5.061],
+   ["excites", 5.061, 5.643],
+   ["the", 5.643, 5.733],
+   ["lower", 5.733, 6.083],
+   ["motor", 6.083, 6.397],
+   ["neuron.", 6.397, 6.898]
+  ]
+ },
+ "n04": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 21.698,
+  "length": 7.18,
+  "text": "Brain to hand, in about 20 milliseconds: quicker than a blink. That second cell is our story.",
+  "finger": "3054b7d6-1033964",
+  "speech": {
+   "on": 0.02,
+   "off": 7.12,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.128,
+     1.306
+    ],
+    [
+     3.064,
+     3.38
+    ],
+    [
+     4.4,
+     4.958
+    ],
+    [
+     6.152,
+     6.206
+    ]
+   ]
+  },
+  "words": [
+   ["Brain", 0.02, 0.411],
+   ["to", 0.411, 0.535],
+   ["hand,", 0.535, 1.074],
+   ["in", 1.304, 1.435],
+   ["about", 1.435, 1.737],
+   ["20", 1.737, 2.121],
+   ["milliseconds:", 2.121, 3.062],
+   ["quicker", 3.386, 3.669],
+   ["than", 3.669, 3.783],
+   ["a", 3.783, 3.861],
+   ["blink.", 3.861, 4.38],
+   ["That", 4.96, 5.179],
+   ["second", 5.179, 5.661],
+   ["cell", 5.661, 6.144],
+   ["is", 6.266, 6.399],
+   ["our", 6.399, 6.527],
+   ["story.", 6.527, 7.12]
+  ]
+ },
+ "n05": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 29.776,
+  "length": 7.58,
+  "text": "Inside the cord, grey matter forms a butterfly. Its front wings, the ventral horns, hold the lower motor neurons.",
+  "finger": "8636afc0-1091564",
+  "speech": {
+   "on": 0.02,
+   "off": 7.52,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.042,
+     1.148
+    ],
+    [
+     3.116,
+     3.54
+    ],
+    [
+     4.512,
+     4.584
+    ],
+    [
+     5.68,
+     5.744
+    ]
+   ]
+  },
+  "words": [
+   ["Inside", 0.02, 0.469],
+   ["the", 0.469, 0.531],
+   ["cord,", 0.531, 1.022],
+   ["grey", 1.146, 1.489],
+   ["matter", 1.489, 1.871],
+   ["forms", 1.871, 2.233],
+   ["a", 2.233, 2.329],
+   ["butterfly.", 2.329, 3.108],
+   ["Its", 3.54, 3.673],
+   ["front", 3.673, 4.047],
+   ["wings,", 4.047, 4.5],
+   ["the", 4.586, 4.689],
+   ["ventral", 4.689, 5.083],
+   ["horns,", 5.083, 5.534],
+   ["hold", 5.758, 6.111],
+   ["the", 6.111, 6.189],
+   ["lower", 6.189, 6.529],
+   ["motor", 6.529, 6.871],
+   ["neurons.", 6.871, 7.52]
+  ]
+ },
+ "n06": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 38.077,
+  "length": 8.386,
+  "text": "Here is one. Other neurons feed it through thousands of synapses. Past a critical threshold, it fires: an action potential.",
+  "finger": "c6e8900f-1207628",
+  "speech": {
+   "on": 0.02,
+   "off": 8.326,
+   "breath": 0.02,
+   "quiet": [
+    [
+     0.652,
+     1.162
+    ],
+    [
+     4.094,
+     4.54
+    ],
+    [
+     5.964,
+     6.102
+    ],
+    [
+     6.888,
+     7.174
+    ]
+   ]
+  },
+  "words": [
+   ["Here", 0.02, 0.223],
+   ["is", 0.223, 0.359],
+   ["one.", 0.359, 0.626],
+   ["Other", 1.162, 1.377],
+   ["neurons", 1.377, 1.871],
+   ["feed", 1.871, 2.157],
+   ["it", 2.157, 2.245],
+   ["through", 2.245, 2.491],
+   ["thousands", 2.491, 3.141],
+   ["of", 3.141, 3.243],
+   ["synapses.", 3.243, 4.086],
+   ["Past", 4.538, 4.847],
+   ["a", 4.847, 4.937],
+   ["critical", 4.937, 5.257],
+   ["threshold,", 5.257, 5.934],
+   ["it", 6.11, 6.183],
+   ["fires:", 6.183, 6.88],
+   ["an", 7.174, 7.353],
+   ["action", 7.353, 7.771],
+   ["potential.", 7.771, 8.326]
+  ]
+ },
+ "n07": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 47.347,
+  "length": 3.508,
+  "text": "The pulse runs down one long cable: the axon.",
+  "finger": "55dd6d85-505196",
+  "speech": {
+   "on": 0.02,
+   "off": 3.448,
+   "breath": 0.02,
+   "quiet": [
+    [
+     2.448,
+     2.756
+    ]
+   ]
+  },
+  "words": [
+   ["The", 0.02, 0.163],
+   ["pulse", 0.163, 0.575],
+   ["runs", 0.575, 0.875],
+   ["down", 0.875, 1.143],
+   ["one", 1.143, 1.591],
+   ["long", 1.591, 1.943],
+   ["cable:", 1.943, 2.4],
+   ["the", 2.76, 2.915],
+   ["axon.", 2.915, 3.448]
+  ]
+ },
+ "n08": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 51.671,
+  "length": 5.81,
+  "text": "Myelin insulates it, so the pulse leaps from node to node, at over 50 metres a second.",
+  "finger": "fb776729-836684",
+  "speech": {
+   "on": 0.02,
+   "off": 5.75,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.378,
+     1.54
+    ]
+   ]
+  },
+  "words": [
+   ["Myelin", 0.02, 0.634],
+   ["insulates", 0.634, 1.223],
+   ["it,", 1.223, 1.338],
+   ["so", 1.548, 1.651],
+   ["the", 1.651, 1.771],
+   ["pulse", 1.771, 2.215],
+   ["leaps", 2.215, 2.601],
+   ["from", 2.601, 2.929],
+   ["node", 2.929, 3.193],
+   ["to", 3.193, 3.265],
+   ["node,", 3.265, 3.708],
+   ["at", 3.816, 3.907],
+   ["over", 3.907, 4.141],
+   ["50", 4.141, 4.653],
+   ["metres", 4.653, 5.117],
+   ["a", 5.117, 5.185],
+   ["second.", 5.185, 5.75]
+  ]
+ },
+ "n09": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/n09-new.mp3",
+  "at": 0.028,
+  "length": 9.444,
+  "text": "On tracks called microtubules, kinesin motors haul supplies out: up to 40 centimetres a day. Dynein motors bring waste home.",
+  "finger": "1c9c3ccb-1359980",
+  "speech": {
+   "on": 0.02,
+   "off": 9.384,
+   "breath": 0.02,
+   "quiet": [
+    [
+     4.542,
+     4.602
+    ],
+    [
+     6.868,
+     7.088
+    ],
+    [
+     7.09,
+     7.164
+    ],
+    [
+     7.166,
+     7.362
+    ]
+   ]
+  },
+  "words": [
+   ["On", 0.02, 0.306],
+   ["tracks", 0.306, 0.618],
+   ["called", 0.618, 0.922],
+   ["microtubules,", 0.922, 2.15],
+   ["kinesin", 2.196, 2.75],
+   ["motors", 2.75, 3.25],
+   ["haul", 3.25, 3.54],
+   ["supplies", 3.54, 4.146],
+   ["out:", 4.146, 4.524],
+   ["up", 4.844, 5.048],
+   ["to", 5.048, 5.33],
+   ["40", 5.33, 5.698],
+   ["centimetres", 5.698, 6.354],
+   ["a", 6.354, 6.494],
+   ["day.", 6.494, 6.85],
+   ["Dynein", 7.362, 7.839],
+   ["motors", 7.839, 8.326],
+   ["bring", 8.326, 8.63],
+   ["waste", 8.63, 9.028],
+   ["home.", 9.028, 9.384]
+  ]
+ },
+ "n10": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 67.76,
+  "length": 9.782,
+  "text": "At the neuromuscular junction, the pulse becomes chemistry. Vesicles release a messenger, acetylcholine. It opens receptors, and the muscle fires.",
+  "finger": "b08c7cec-1408652",
+  "speech": {
+   "on": 0.02,
+   "off": 9.722,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.734,
+     1.83
+    ],
+    [
+     3.506,
+     3.904
+    ],
+    [
+     5.54,
+     5.684
+    ],
+    [
+     6.64,
+     7.042
+    ],
+    [
+     8.256,
+     8.436
+    ]
+   ]
+  },
+  "words": [
+   ["At", 0.02, 0.157],
+   ["the", 0.157, 0.227],
+   ["neuromuscular", 0.227, 1.065],
+   ["junction,", 1.065, 1.72],
+   ["the", 1.826, 1.907],
+   ["pulse", 1.907, 2.315],
+   ["becomes", 2.315, 2.781],
+   ["chemistry.", 2.781, 3.478],
+   ["Vesicles", 3.916, 4.559],
+   ["release", 4.559, 4.889],
+   ["a", 4.889, 4.959],
+   ["messenger,", 4.959, 5.52],
+   ["acetylcholine.", 5.682, 6.602],
+   ["It", 7.046, 7.123],
+   ["opens", 7.123, 7.555],
+   ["receptors,", 7.555, 8.242],
+   ["and", 8.442, 8.517],
+   ["the", 8.517, 8.601],
+   ["muscle", 8.601, 9.009],
+   ["fires.", 9.009, 9.722]
+  ]
+ },
+ "n11": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partA-2.mp3",
+  "at": 78.323,
+  "length": 9.084,
+  "text": "One neuron and its muscle fibres form a motor unit. It fires, and they contract as one. Many such units, together, close the hand.",
+  "finger": "4c6d79d9-1308140",
+  "speech": {
+   "on": 0.02,
+   "off": 9.024,
+   "breath": 0.02,
+   "quiet": [
+    [
+     3.344,
+     3.7
+    ],
+    [
+     5.936,
+     6.36
+    ],
+    [
+     8.002,
+     8.114
+    ]
+   ]
+  },
+  "words": [
+   ["One", 0.02, 0.217],
+   ["neuron", 0.217, 0.867],
+   ["and", 0.867, 0.995],
+   ["its", 0.995, 1.137],
+   ["muscle", 1.137, 1.439],
+   ["fibres", 1.439, 1.981],
+   ["form", 1.981, 2.425],
+   ["a", 2.425, 2.485],
+   ["motor", 2.485, 2.877],
+   ["unit.", 2.877, 3.212],
+   ["It", 3.71, 3.769],
+   ["fires,", 3.769, 4.426],
+   ["and", 4.536, 4.647],
+   ["they", 4.647, 4.767],
+   ["contract", 4.767, 5.357],
+   ["as", 5.357, 5.473],
+   ["one.", 5.473, 5.87],
+   ["Many", 6.358, 6.635],
+   ["such", 6.635, 6.887],
+   ["units,", 6.887, 7.391],
+   ["together,", 7.391, 7.974],
+   ["close", 8.11, 8.507],
+   ["the", 8.507, 8.569],
+   ["hand.", 8.569, 9.024]
+  ]
+ },
+ "n12": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partB-1.mp3",
+  "at": 0.062,
+  "length": 6.312,
+  "text": "In ALS, amyotrophic lateral sclerosis, motor neurons progressively degenerate.",
+  "finger": "b007d7c2-908972",
+  "speech": {
+   "on": 0.02,
+   "off": 6.252,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.256,
+     1.334
+    ],
+    [
+     3.564,
+     3.614
+    ]
+   ]
+  },
+  "words": [
+   ["In", 0.02, 0.257],
+   ["ALS,", 0.257, 1.152],
+   ["amyotrophic", 1.332, 2.116],
+   ["lateral", 2.116, 2.587],
+   ["sclerosis,", 2.587, 3.548],
+   ["motor", 3.72, 4.071],
+   ["neurons", 4.071, 4.567],
+   ["progressively", 4.567, 5.431],
+   ["degenerate.", 5.431, 6.252]
+  ]
+ },
+ "n13": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/n13-new.mp3",
+  "at": 0.082,
+  "length": 7.092,
+  "text": "In nearly all cases, the protein TDP-43 goes missing from the nucleus and clumps outside it.",
+  "finger": "502e46fb-1021292",
+  "speech": {
+   "on": 0.02,
+   "off": 7.032,
+   "breath": 0.02,
+   "quiet": [
+    [
+     6.912,
+     6.994
+    ]
+   ]
+  },
+  "words": [
+   ["In", 0.02, 0.129],
+   ["nearly", 0.129, 0.631],
+   ["all", 0.631, 0.921],
+   ["cases,", 0.921, 1.767],
+   ["the", 1.767, 2.029],
+   ["protein", 2.029, 2.519],
+   ["TDP-43", 2.519, 3.881],
+   ["goes", 3.881, 4.311],
+   ["missing", 4.311, 4.657],
+   ["from", 4.657, 4.865],
+   ["the", 4.865, 4.987],
+   ["nucleus", 4.987, 5.675],
+   ["and", 5.675, 5.879],
+   ["clumps", 5.879, 6.309],
+   ["outside", 6.309, 6.813],
+   ["it.", 6.813, 7.032]
+  ]
+ },
+ "n14": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partB-1.mp3",
+  "at": 15.791,
+  "length": 6.012,
+  "text": "Mitochondria, the cell's power supply, falter. Glia, its support cells, react.",
+  "finger": "e77d7998-865772",
+  "speech": {
+   "on": 0.02,
+   "off": 5.952,
+   "breath": 0.02,
+   "quiet": [
+    [
+     3.024,
+     3.498
+    ],
+    [
+     5.258,
+     5.356
+    ]
+   ]
+  },
+  "words": [
+   ["Mitochondria,", 0.02, 1.018],
+   ["the", 1.102, 1.169],
+   ["cell's", 1.169, 1.475],
+   ["power", 1.475, 1.835],
+   ["supply,", 1.835, 2.396],
+   ["falter.", 2.486, 3.006],
+   ["Glia,", 3.496, 4.092],
+   ["its", 4.198, 4.339],
+   ["support", 4.339, 4.747],
+   ["cells,", 4.747, 5.238],
+   ["react.", 5.358, 5.952]
+  ]
+ },
+ "n15": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/n15-new.mp3",
+  "at": 0.064,
+  "length": 10.15,
+  "text": "In laboratory models, some cargo slows or stalls. The distant nerve ending may run short of supplies. What comes first is still unproven.",
+  "finger": "f5a99a61-1461644",
+  "speech": {
+   "on": 0.02,
+   "off": 10.09,
+   "breath": 0.02,
+   "quiet": [
+    [
+     3.904,
+     3.992
+    ],
+    [
+     4.268,
+     4.346
+    ],
+    [
+     4.348,
+     4.472
+    ],
+    [
+     7.18,
+     7.246
+    ],
+    [
+     7.478,
+     7.538
+    ],
+    [
+     7.54,
+     7.77
+    ]
+   ]
+  },
+  "words": [
+   ["In", 0.02, 0.123],
+   ["laboratory", 0.123, 0.827],
+   ["models,", 0.827, 1.543],
+   ["some", 1.543, 1.901],
+   ["cargo", 1.901, 2.349],
+   ["slows", 2.349, 3.023],
+   ["or", 3.023, 3.249],
+   ["stalls.", 3.249, 3.902],
+   ["The", 4.468, 4.617],
+   ["distant", 4.617, 5.063],
+   ["nerve", 5.063, 5.287],
+   ["ending", 5.287, 5.715],
+   ["may", 5.715, 5.905],
+   ["run", 5.905, 6.205],
+   ["short", 6.205, 6.339],
+   ["of", 6.339, 6.515],
+   ["supplies.", 6.515, 7.172],
+   ["What", 7.772, 8.039],
+   ["comes", 8.039, 8.355],
+   ["first", 8.355, 8.985],
+   ["is", 8.985, 9.207],
+   ["still", 9.207, 9.435],
+   ["unproven.", 9.435, 10.09]
+  ]
+ },
+ "n16": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partB-1.mp3",
+  "at": 33.008,
+  "length": 8.596,
+  "text": "The nerve ending withdraws from the muscle: denervation. The fibre can still contract. The message no longer arrives.",
+  "finger": "53754d53-1237868",
+  "speech": {
+   "on": 0.02,
+   "off": 8.536,
+   "breath": 0.02,
+   "quiet": [
+    [
+     2.16,
+     2.58
+    ],
+    [
+     3.35,
+     3.894
+    ],
+    [
+     5.548,
+     6.57
+    ]
+   ]
+  },
+  "words": [
+   ["The", 0.02, 0.109],
+   ["nerve", 0.109, 0.427],
+   ["ending", 0.427, 0.773],
+   ["withdraws", 0.773, 1.307],
+   ["from", 1.307, 1.541],
+   ["the", 1.541, 1.629],
+   ["muscle:", 1.629, 2.138],
+   ["denervation.", 2.58, 3.332],
+   ["The", 3.894, 3.959],
+   ["fibre", 3.959, 4.469],
+   ["can", 4.469, 4.601],
+   ["still", 4.601, 4.915],
+   ["contract.", 4.915, 5.358],
+   ["The", 6.59, 6.669],
+   ["message", 6.669, 7.309],
+   ["no", 7.309, 7.549],
+   ["longer", 7.549, 7.893],
+   ["arrives.", 7.893, 8.536]
+  ]
+ },
+ "n17": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partB-1.mp3",
+  "at": 42.597,
+  "length": 10.408,
+  "text": "Yet nearby, a surviving neuron responds. It sprouts new branches and adopts the orphaned fibres: reinnervation. For a time, strength can hold.",
+  "finger": "2aab8956-1498796",
+  "speech": {
+   "on": 0.02,
+   "off": 10.348,
+   "breath": 0.02,
+   "quiet": [
+    [
+     3.044,
+     3.502
+    ],
+    [
+     6.564,
+     6.882
+    ],
+    [
+     7.87,
+     8.34
+    ],
+    [
+     9.064,
+     9.266
+    ]
+   ]
+  },
+  "words": [
+   ["Yet", 0.02, 0.251],
+   ["nearby,", 0.251, 1.016],
+   ["a", 1.178, 1.239],
+   ["surviving", 1.239, 1.879],
+   ["neuron", 1.879, 2.303],
+   ["responds.", 2.303, 3.04],
+   ["It", 3.5, 3.589],
+   ["sprouts", 3.589, 4.081],
+   ["new", 4.081, 4.401],
+   ["branches", 4.401, 4.949],
+   ["and", 4.949, 5.073],
+   ["adopts", 5.073, 5.475],
+   ["the", 5.475, 5.605],
+   ["orphaned", 5.605, 5.917],
+   ["fibres:", 5.917, 6.558],
+   ["reinnervation.", 6.886, 7.834],
+   ["For", 8.362, 8.533],
+   ["a", 8.533, 8.613],
+   ["time,", 8.613, 9.022],
+   ["strength", 9.272, 9.805],
+   ["can", 9.805, 9.943],
+   ["hold.", 9.943, 10.348]
+  ]
+ },
+ "n18": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partB-1.mp3",
+  "at": 54.038,
+  "length": 8.974,
+  "text": "But losses outpace repair. Without its nerve, muscle shrinks: atrophy. Motor units twitch on their own: fasciculations.",
+  "finger": "5f01b4f2-1292300",
+  "speech": {
+   "on": 0.02,
+   "off": 8.914,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.904,
+     2.362
+    ],
+    [
+     4.506,
+     4.798
+    ],
+    [
+     5.39,
+     5.884
+    ],
+    [
+     7.552,
+     7.812
+    ]
+   ]
+  },
+  "words": [
+   ["But", 0.02, 0.181],
+   ["losses", 0.181, 0.77],
+   ["outpace", 0.77, 1.343],
+   ["repair.", 1.343, 1.884],
+   ["Without", 2.36, 2.655],
+   ["its", 2.655, 2.843],
+   ["nerve,", 2.843, 3.388],
+   ["muscle", 3.494, 3.801],
+   ["shrinks:", 3.801, 4.49],
+   ["atrophy.", 4.804, 5.368],
+   ["Motor", 5.882, 6.143],
+   ["units", 6.143, 6.541],
+   ["twitch", 6.541, 6.925],
+   ["on", 6.925, 7.071],
+   ["their", 7.071, 7.231],
+   ["own:", 7.231, 7.498],
+   ["fasciculations.", 7.836, 8.914]
+  ]
+ },
+ "n19": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partB-1.mp3",
+  "at": 64.011,
+  "length": 9.27,
+  "text": "Weakness often begins in one place: a hand, a foot, or the muscles of speech. Then it spreads. Upper motor neurons degenerate too.",
+  "finger": "a29cdba4-1334924",
+  "speech": {
+   "on": 0.02,
+   "off": 9.21,
+   "breath": 0.02,
+   "quiet": [
+    [
+     2.27,
+     2.5
+    ],
+    [
+     5.198,
+     5.674
+    ],
+    [
+     6.884,
+     7.288
+    ]
+   ]
+  },
+  "words": [
+   ["Weakness", 0.02, 0.513],
+   ["often", 0.513, 0.941],
+   ["begins", 0.941, 1.333],
+   ["in", 1.333, 1.457],
+   ["one", 1.457, 1.743],
+   ["place:", 1.743, 2.268],
+   ["a", 2.498, 2.573],
+   ["hand,", 2.573, 3.208],
+   ["a", 3.278, 3.341],
+   ["foot,", 3.341, 3.898],
+   ["or", 3.898, 4.095],
+   ["the", 4.095, 4.167],
+   ["muscles", 4.167, 4.553],
+   ["of", 4.553, 4.619],
+   ["speech.", 4.619, 5.184],
+   ["Then", 5.674, 6.053],
+   ["it", 6.053, 6.213],
+   ["spreads.", 6.213, 6.876],
+   ["Upper", 7.288, 7.521],
+   ["motor", 7.521, 7.795],
+   ["neurons", 7.795, 8.271],
+   ["degenerate", 8.271, 8.847],
+   ["too.", 8.847, 9.21]
+  ]
+ },
+ "n20": {
+  "source": {
+   "provider": "ElevenLabs",
+   "voice": "Magellan - Deep Documentary Narrator",
+   "id": "CJlEMfhTiz6ruIfdcWB8",
+   "model": "eleven_v4"
+  },
+  "from": "voice-documentary/partB-1.mp3",
+  "at": 74.3,
+  "length": 8.054,
+  "text": "The person is still here. And all along this chain, scientists are testing ways to protect the neurons that carry the message.",
+  "finger": "eaa08d16-1159820",
+  "speech": {
+   "on": 0.02,
+   "off": 7.994,
+   "breath": 0.02,
+   "quiet": [
+    [
+     1.816,
+     2.656
+    ]
+   ]
+  },
+  "words": [
+   ["The", 0.02, 0.173],
+   ["person", 0.173, 0.731],
+   ["is", 0.731, 0.833],
+   ["still", 0.833, 1.325],
+   ["here.", 1.325, 1.794],
+   ["And", 2.67, 2.799],
+   ["all", 2.799, 3.055],
+   ["along", 3.055, 3.455],
+   ["this", 3.455, 3.639],
+   ["chain,", 3.639, 4.136],
+   ["scientists", 4.236, 4.893],
+   ["are", 4.893, 5.021],
+   ["testing", 5.021, 5.429],
+   ["ways", 5.429, 5.757],
+   ["to", 5.757, 5.819],
+   ["protect", 5.819, 6.319],
+   ["the", 6.319, 6.397],
+   ["neurons", 6.397, 6.883],
+   ["that", 6.883, 7.045],
+   ["carry", 7.045, 7.325],
+   ["the", 7.325, 7.399],
+   ["message.", 7.399, 7.994]
+  ]
+ }
+}

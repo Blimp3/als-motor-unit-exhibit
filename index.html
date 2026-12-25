@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="The Message: how a movement travels from brain to hand, and how ALS breaks the last link. Drawn by our own engine. Voice, music and sound by ElevenLabs.">
+<title>Soma · The Message</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23150a2c'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23ffc82e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app/app.css" onerror="this.onerror = null; this.href += '?again'">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="over" aria-hidden="true"></canvas>
+<header id="top">
+  <a class="mark" href="#film" aria-label="Soma, start page"><canvas width="1" height="1"></canvas><span>Soma</span></a>
+  <nav aria-label="Rooms"><a href="#film">Film</a><a href="#explore">Explore</a><a href="#studio">Studio</a></nav>
+</header>
+<main id="room" tabindex="-1"></main>
+<div id="busy" role="status" aria-live="polite" hidden><b></b><i><s></s></i></div>
+<noscript><p class="stop">Soma draws everything with code, so it needs JavaScript.</p></noscript>
+<script type="module">
+// A busy local server can turn a file away, so ask again before giving up.
+for (let k = 0; ; k++) try { await import('./app/main.js'); break; } catch (e) {
+  if (k < 4 && /fetch|load|import/i.test(e.message)) { await new Promise(r => setTimeout(r, 400)); continue; }
+  const how = location.protocol === 'file:' ? 'A browser cannot open this file alone. Double-click start.cmd in the same folder instead.' : /^(127\.0\.0\.1|localhost)$/.test(location.hostname) ? 'If you closed the window of the local server, start it again, then reload.' : 'Check your connection, then reload.';
+  document.body.insertAdjacentHTML('beforeend', `<div class="stop" role="alert"><p>The page could not be loaded. ${how}</p></div>`); throw e;
+}
+</script>
+</body>
+</html>

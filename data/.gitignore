@@ -1,0 +1,32 @@
+# People's data must never be committed. This file is the first lock, not the only one: `git add -f` can still get past it,
+# so keep the raw files outside this project folder whenever you can (build.py pro-act --raw <folder>).
+raw/
+private/
+tests/out/
+
+# Tables and archives of any kind, wherever they land under data/. The project itself ships JSON only.
+*.csv
+*.CSV
+*.tsv
+*.txt
+*.zip
+*.7z
+*.gz
+*.tar
+*.xls
+*.xlsx
+*.sas7bdat
+*.xpt
+*.sav
+*.rds
+*.RData
+*.rda
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.log
+
+__pycache__/
