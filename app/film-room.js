@@ -72,7 +72,7 @@ export function filmRoom() {
     root, title: 'The Message',
     async enter(arg) {
       here = true; for (const n of WAKE) addEventListener(n, wake); addEventListener('click', swallow, true); wake(); place(gl); place(over); place(video); marks();
-      if (!videoUrl) { const [v, a] = await Promise.all([finished(), WEB ? null : there(AUDIO)]); videoUrl = v; audioUrl = WEB ? v : a; lead.textContent = about(v || a); note.textContent = v ? 'A showcase of our own animation engine. Not medical advice.' : `Everything is built from code when you press play, so the first start takes a moment.${a ? '' : ' This copy has no sound.'} A showcase, not medical advice.`; }
+      if (!videoUrl) { const [v, a] = await Promise.all([finished(), WEB ? null : there(AUDIO)]); videoUrl = v; audioUrl = WEB ? v : a; lead.textContent = about(v || a); note.textContent = (v ? 'A showcase rendering from our own animation engine. Not medical advice.' : `Everything is built from code when you press play, so the first start takes a moment.${a ? '' : ' This copy has no sound.'} A showcase, not medical advice.`) + (v || a ? ' Narration, music and sound effects: generated with ElevenLabs.' : ''); }
       if (!here) return; const want = arg === 'live' || !videoUrl ? 'live' : 'video';
       if (waiting && want === 'video') { ticket++; waiting = false; busy(''); if (!started) start.hidden = false; }      // the person does not want to wait for the live film any more
       if (waiting) return; if (started && want !== mode) { await source(want); if (here && !waiting && mode === 'live' && want === 'live' && !playing) play(); return; }
