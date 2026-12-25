@@ -1,0 +1,1941 @@
+{
+ "source": {
+  "provider": "ElevenLabs",
+  "voice": "Magellan - Deep Documentary Narrator",
+  "id": "CJlEMfhTiz6ruIfdcWB8",
+  "model": "eleven_v4"
+ },
+ "duration": 206,
+ "lines": [
+  {
+   "id": "n01",
+   "start": 2.5,
+   "end": 6.45,
+   "words": [
+    {
+     "word": "Every",
+     "start": 2.5,
+     "end": 2.859
+    },
+    {
+     "word": "movement",
+     "start": 2.859,
+     "end": 3.383
+    },
+    {
+     "word": "you",
+     "start": 3.383,
+     "end": 3.491
+    },
+    {
+     "word": "make",
+     "start": 3.491,
+     "end": 4.109
+    },
+    {
+     "word": "begins",
+     "start": 4.109,
+     "end": 4.853
+    },
+    {
+     "word": "as",
+     "start": 4.853,
+     "end": 4.995
+    },
+    {
+     "word": "an",
+     "start": 4.995,
+     "end": 5.119
+    },
+    {
+     "word": "electrical",
+     "start": 5.119,
+     "end": 5.729
+    },
+    {
+     "word": "message.",
+     "start": 5.729,
+     "end": 6.45
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "start": 8.1,
+   "end": 16.444,
+   "words": [
+    {
+     "word": "Watch",
+     "start": 8.1,
+     "end": 8.313
+    },
+    {
+     "word": "one",
+     "start": 8.313,
+     "end": 8.655
+    },
+    {
+     "word": "hand",
+     "start": 8.655,
+     "end": 9.033
+    },
+    {
+     "word": "close.",
+     "start": 9.033,
+     "end": 9.648
+    },
+    {
+     "word": "It",
+     "start": 10.11,
+     "end": 10.217
+    },
+    {
+     "word": "looks",
+     "start": 10.217,
+     "end": 10.505
+    },
+    {
+     "word": "simple.",
+     "start": 10.505,
+     "end": 10.934
+    },
+    {
+     "word": "Beneath",
+     "start": 11.748,
+     "end": 12.073
+    },
+    {
+     "word": "the",
+     "start": 12.073,
+     "end": 12.163
+    },
+    {
+     "word": "skin,",
+     "start": 12.163,
+     "end": 12.716
+    },
+    {
+     "word": "muscles",
+     "start": 12.828,
+     "end": 13.319
+    },
+    {
+     "word": "obey",
+     "start": 13.319,
+     "end": 13.601
+    },
+    {
+     "word": "a",
+     "start": 13.601,
+     "end": 13.665
+    },
+    {
+     "word": "chain",
+     "start": 13.665,
+     "end": 14.087
+    },
+    {
+     "word": "of",
+     "start": 14.087,
+     "end": 14.233
+    },
+    {
+     "word": "nerve",
+     "start": 14.233,
+     "end": 14.485
+    },
+    {
+     "word": "cells",
+     "start": 14.485,
+     "end": 15.013
+    },
+    {
+     "word": "that",
+     "start": 15.013,
+     "end": 15.127
+    },
+    {
+     "word": "starts",
+     "start": 15.127,
+     "end": 15.641
+    },
+    {
+     "word": "in",
+     "start": 15.641,
+     "end": 15.753
+    },
+    {
+     "word": "the",
+     "start": 15.753,
+     "end": 15.855
+    },
+    {
+     "word": "brain.",
+     "start": 15.855,
+     "end": 16.444
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "start": 17.74,
+   "end": 25.318,
+   "words": [
+    {
+     "word": "An",
+     "start": 17.74,
+     "end": 17.937
+    },
+    {
+     "word": "upper",
+     "start": 17.937,
+     "end": 18.159
+    },
+    {
+     "word": "motor",
+     "start": 18.159,
+     "end": 18.491
+    },
+    {
+     "word": "neuron",
+     "start": 18.491,
+     "end": 18.995
+    },
+    {
+     "word": "fires",
+     "start": 18.995,
+     "end": 19.599
+    },
+    {
+     "word": "in",
+     "start": 19.599,
+     "end": 19.711
+    },
+    {
+     "word": "the",
+     "start": 19.711,
+     "end": 19.779
+    },
+    {
+     "word": "brain's",
+     "start": 19.779,
+     "end": 20.197
+    },
+    {
+     "word": "motor",
+     "start": 20.197,
+     "end": 20.483
+    },
+    {
+     "word": "cortex.",
+     "start": 20.483,
+     "end": 21.168
+    },
+    {
+     "word": "In",
+     "start": 22.236,
+     "end": 22.343
+    },
+    {
+     "word": "the",
+     "start": 22.343,
+     "end": 22.411
+    },
+    {
+     "word": "spinal",
+     "start": 22.411,
+     "end": 22.917
+    },
+    {
+     "word": "cord,",
+     "start": 22.917,
+     "end": 23.27
+    },
+    {
+     "word": "it",
+     "start": 23.414,
+     "end": 23.481
+    },
+    {
+     "word": "excites",
+     "start": 23.481,
+     "end": 24.063
+    },
+    {
+     "word": "the",
+     "start": 24.063,
+     "end": 24.153
+    },
+    {
+     "word": "lower",
+     "start": 24.153,
+     "end": 24.503
+    },
+    {
+     "word": "motor",
+     "start": 24.503,
+     "end": 24.817
+    },
+    {
+     "word": "neuron.",
+     "start": 24.817,
+     "end": 25.318
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "start": 26.1,
+   "end": 32.93,
+   "words": [
+    {
+     "word": "Brain",
+     "start": 26.1,
+     "end": 26.491
+    },
+    {
+     "word": "to",
+     "start": 26.491,
+     "end": 26.615
+    },
+    {
+     "word": "hand,",
+     "start": 26.615,
+     "end": 27.154
+    },
+    {
+     "word": "in",
+     "start": 27.384,
+     "end": 27.515
+    },
+    {
+     "word": "about",
+     "start": 27.515,
+     "end": 27.817
+    },
+    {
+     "word": "20",
+     "start": 27.817,
+     "end": 28.201
+    },
+    {
+     "word": "milliseconds:",
+     "start": 28.201,
+     "end": 29.142
+    },
+    {
+     "word": "quicker",
+     "start": 29.379,
+     "end": 29.662
+    },
+    {
+     "word": "than",
+     "start": 29.662,
+     "end": 29.776
+    },
+    {
+     "word": "a",
+     "start": 29.776,
+     "end": 29.854
+    },
+    {
+     "word": "blink.",
+     "start": 29.854,
+     "end": 30.373
+    },
+    {
+     "word": "That",
+     "start": 30.77,
+     "end": 30.989
+    },
+    {
+     "word": "second",
+     "start": 30.989,
+     "end": 31.471
+    },
+    {
+     "word": "cell",
+     "start": 31.471,
+     "end": 31.954
+    },
+    {
+     "word": "is",
+     "start": 32.076,
+     "end": 32.209
+    },
+    {
+     "word": "our",
+     "start": 32.209,
+     "end": 32.337
+    },
+    {
+     "word": "story.",
+     "start": 32.337,
+     "end": 32.93
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "start": 33.5,
+   "end": 41,
+   "words": [
+    {
+     "word": "Inside",
+     "start": 33.5,
+     "end": 33.949
+    },
+    {
+     "word": "the",
+     "start": 33.949,
+     "end": 34.011
+    },
+    {
+     "word": "cord,",
+     "start": 34.011,
+     "end": 34.502
+    },
+    {
+     "word": "grey",
+     "start": 34.626,
+     "end": 34.969
+    },
+    {
+     "word": "matter",
+     "start": 34.969,
+     "end": 35.351
+    },
+    {
+     "word": "forms",
+     "start": 35.351,
+     "end": 35.713
+    },
+    {
+     "word": "a",
+     "start": 35.713,
+     "end": 35.809
+    },
+    {
+     "word": "butterfly.",
+     "start": 35.809,
+     "end": 36.588
+    },
+    {
+     "word": "Its",
+     "start": 37.02,
+     "end": 37.153
+    },
+    {
+     "word": "front",
+     "start": 37.153,
+     "end": 37.527
+    },
+    {
+     "word": "wings,",
+     "start": 37.527,
+     "end": 37.98
+    },
+    {
+     "word": "the",
+     "start": 38.066,
+     "end": 38.169
+    },
+    {
+     "word": "ventral",
+     "start": 38.169,
+     "end": 38.563
+    },
+    {
+     "word": "horns,",
+     "start": 38.563,
+     "end": 39.014
+    },
+    {
+     "word": "hold",
+     "start": 39.238,
+     "end": 39.591
+    },
+    {
+     "word": "the",
+     "start": 39.591,
+     "end": 39.669
+    },
+    {
+     "word": "lower",
+     "start": 39.669,
+     "end": 40.009
+    },
+    {
+     "word": "motor",
+     "start": 40.009,
+     "end": 40.351
+    },
+    {
+     "word": "neurons.",
+     "start": 40.351,
+     "end": 41
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "start": 43.95,
+   "end": 52.956,
+   "words": [
+    {
+     "word": "Here",
+     "start": 43.95,
+     "end": 44.153
+    },
+    {
+     "word": "is",
+     "start": 44.153,
+     "end": 44.289
+    },
+    {
+     "word": "one.",
+     "start": 44.289,
+     "end": 44.556
+    },
+    {
+     "word": "Other",
+     "start": 45.092,
+     "end": 45.307
+    },
+    {
+     "word": "neurons",
+     "start": 45.307,
+     "end": 45.801
+    },
+    {
+     "word": "feed",
+     "start": 45.801,
+     "end": 46.087
+    },
+    {
+     "word": "it",
+     "start": 46.087,
+     "end": 46.175
+    },
+    {
+     "word": "through",
+     "start": 46.175,
+     "end": 46.421
+    },
+    {
+     "word": "thousands",
+     "start": 46.421,
+     "end": 47.071
+    },
+    {
+     "word": "of",
+     "start": 47.071,
+     "end": 47.173
+    },
+    {
+     "word": "synapses.",
+     "start": 47.173,
+     "end": 48.016
+    },
+    {
+     "word": "Past",
+     "start": 49.168,
+     "end": 49.477
+    },
+    {
+     "word": "a",
+     "start": 49.477,
+     "end": 49.567
+    },
+    {
+     "word": "critical",
+     "start": 49.567,
+     "end": 49.887
+    },
+    {
+     "word": "threshold,",
+     "start": 49.887,
+     "end": 50.564
+    },
+    {
+     "word": "it",
+     "start": 50.74,
+     "end": 50.813
+    },
+    {
+     "word": "fires:",
+     "start": 50.813,
+     "end": 51.51
+    },
+    {
+     "word": "an",
+     "start": 51.804,
+     "end": 51.983
+    },
+    {
+     "word": "action",
+     "start": 51.983,
+     "end": 52.401
+    },
+    {
+     "word": "potential.",
+     "start": 52.401,
+     "end": 52.956
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "start": 53.5,
+   "end": 56.928,
+   "words": [
+    {
+     "word": "The",
+     "start": 53.5,
+     "end": 53.643
+    },
+    {
+     "word": "pulse",
+     "start": 53.643,
+     "end": 54.055
+    },
+    {
+     "word": "runs",
+     "start": 54.055,
+     "end": 54.355
+    },
+    {
+     "word": "down",
+     "start": 54.355,
+     "end": 54.623
+    },
+    {
+     "word": "one",
+     "start": 54.623,
+     "end": 55.071
+    },
+    {
+     "word": "long",
+     "start": 55.071,
+     "end": 55.423
+    },
+    {
+     "word": "cable:",
+     "start": 55.423,
+     "end": 55.88
+    },
+    {
+     "word": "the",
+     "start": 56.24,
+     "end": 56.395
+    },
+    {
+     "word": "axon.",
+     "start": 56.395,
+     "end": 56.928
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "start": 58.7,
+   "end": 64.43,
+   "words": [
+    {
+     "word": "Myelin",
+     "start": 58.7,
+     "end": 59.314
+    },
+    {
+     "word": "insulates",
+     "start": 59.314,
+     "end": 59.903
+    },
+    {
+     "word": "it,",
+     "start": 59.903,
+     "end": 60.018
+    },
+    {
+     "word": "so",
+     "start": 60.228,
+     "end": 60.331
+    },
+    {
+     "word": "the",
+     "start": 60.331,
+     "end": 60.451
+    },
+    {
+     "word": "pulse",
+     "start": 60.451,
+     "end": 60.895
+    },
+    {
+     "word": "leaps",
+     "start": 60.895,
+     "end": 61.281
+    },
+    {
+     "word": "from",
+     "start": 61.281,
+     "end": 61.609
+    },
+    {
+     "word": "node",
+     "start": 61.609,
+     "end": 61.873
+    },
+    {
+     "word": "to",
+     "start": 61.873,
+     "end": 61.945
+    },
+    {
+     "word": "node,",
+     "start": 61.945,
+     "end": 62.388
+    },
+    {
+     "word": "at",
+     "start": 62.496,
+     "end": 62.587
+    },
+    {
+     "word": "over",
+     "start": 62.587,
+     "end": 62.821
+    },
+    {
+     "word": "50",
+     "start": 62.821,
+     "end": 63.333
+    },
+    {
+     "word": "metres",
+     "start": 63.333,
+     "end": 63.797
+    },
+    {
+     "word": "a",
+     "start": 63.797,
+     "end": 63.865
+    },
+    {
+     "word": "second.",
+     "start": 63.865,
+     "end": 64.43
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "start": 65.2,
+   "end": 74.564,
+   "words": [
+    {
+     "word": "On",
+     "start": 65.2,
+     "end": 65.486
+    },
+    {
+     "word": "tracks",
+     "start": 65.486,
+     "end": 65.798
+    },
+    {
+     "word": "called",
+     "start": 65.798,
+     "end": 66.102
+    },
+    {
+     "word": "microtubules,",
+     "start": 66.102,
+     "end": 67.33
+    },
+    {
+     "word": "kinesin",
+     "start": 67.376,
+     "end": 67.93
+    },
+    {
+     "word": "motors",
+     "start": 67.93,
+     "end": 68.43
+    },
+    {
+     "word": "haul",
+     "start": 68.43,
+     "end": 68.72
+    },
+    {
+     "word": "supplies",
+     "start": 68.72,
+     "end": 69.326
+    },
+    {
+     "word": "out:",
+     "start": 69.326,
+     "end": 69.704
+    },
+    {
+     "word": "up",
+     "start": 70.024,
+     "end": 70.228
+    },
+    {
+     "word": "to",
+     "start": 70.228,
+     "end": 70.51
+    },
+    {
+     "word": "40",
+     "start": 70.51,
+     "end": 70.878
+    },
+    {
+     "word": "centimetres",
+     "start": 70.878,
+     "end": 71.534
+    },
+    {
+     "word": "a",
+     "start": 71.534,
+     "end": 71.674
+    },
+    {
+     "word": "day.",
+     "start": 71.674,
+     "end": 72.03
+    },
+    {
+     "word": "Dynein",
+     "start": 72.542,
+     "end": 73.019
+    },
+    {
+     "word": "motors",
+     "start": 73.019,
+     "end": 73.506
+    },
+    {
+     "word": "bring",
+     "start": 73.506,
+     "end": 73.81
+    },
+    {
+     "word": "waste",
+     "start": 73.81,
+     "end": 74.208
+    },
+    {
+     "word": "home.",
+     "start": 74.208,
+     "end": 74.564
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "start": 76,
+   "end": 86.302,
+   "words": [
+    {
+     "word": "At",
+     "start": 76,
+     "end": 76.137
+    },
+    {
+     "word": "the",
+     "start": 76.137,
+     "end": 76.207
+    },
+    {
+     "word": "neuromuscular",
+     "start": 76.207,
+     "end": 77.045
+    },
+    {
+     "word": "junction,",
+     "start": 77.045,
+     "end": 77.7
+    },
+    {
+     "word": "the",
+     "start": 77.806,
+     "end": 77.887
+    },
+    {
+     "word": "pulse",
+     "start": 77.887,
+     "end": 78.295
+    },
+    {
+     "word": "becomes",
+     "start": 78.295,
+     "end": 78.761
+    },
+    {
+     "word": "chemistry.",
+     "start": 78.761,
+     "end": 79.458
+    },
+    {
+     "word": "Vesicles",
+     "start": 80.596,
+     "end": 81.239
+    },
+    {
+     "word": "release",
+     "start": 81.239,
+     "end": 81.569
+    },
+    {
+     "word": "a",
+     "start": 81.569,
+     "end": 81.639
+    },
+    {
+     "word": "messenger,",
+     "start": 81.639,
+     "end": 82.2
+    },
+    {
+     "word": "acetylcholine.",
+     "start": 82.362,
+     "end": 83.282
+    },
+    {
+     "word": "It",
+     "start": 83.626,
+     "end": 83.703
+    },
+    {
+     "word": "opens",
+     "start": 83.703,
+     "end": 84.135
+    },
+    {
+     "word": "receptors,",
+     "start": 84.135,
+     "end": 84.822
+    },
+    {
+     "word": "and",
+     "start": 85.022,
+     "end": 85.097
+    },
+    {
+     "word": "the",
+     "start": 85.097,
+     "end": 85.181
+    },
+    {
+     "word": "muscle",
+     "start": 85.181,
+     "end": 85.589
+    },
+    {
+     "word": "fires.",
+     "start": 85.589,
+     "end": 86.302
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "start": 88.2,
+   "end": 97.904,
+   "words": [
+    {
+     "word": "One",
+     "start": 88.2,
+     "end": 88.397
+    },
+    {
+     "word": "neuron",
+     "start": 88.397,
+     "end": 89.047
+    },
+    {
+     "word": "and",
+     "start": 89.047,
+     "end": 89.175
+    },
+    {
+     "word": "its",
+     "start": 89.175,
+     "end": 89.317
+    },
+    {
+     "word": "muscle",
+     "start": 89.317,
+     "end": 89.619
+    },
+    {
+     "word": "fibres",
+     "start": 89.619,
+     "end": 90.161
+    },
+    {
+     "word": "form",
+     "start": 90.161,
+     "end": 90.605
+    },
+    {
+     "word": "a",
+     "start": 90.605,
+     "end": 90.665
+    },
+    {
+     "word": "motor",
+     "start": 90.665,
+     "end": 91.057
+    },
+    {
+     "word": "unit.",
+     "start": 91.057,
+     "end": 91.392
+    },
+    {
+     "word": "It",
+     "start": 91.89,
+     "end": 91.949
+    },
+    {
+     "word": "fires,",
+     "start": 91.949,
+     "end": 92.606
+    },
+    {
+     "word": "and",
+     "start": 92.716,
+     "end": 92.827
+    },
+    {
+     "word": "they",
+     "start": 92.827,
+     "end": 92.947
+    },
+    {
+     "word": "contract",
+     "start": 92.947,
+     "end": 93.537
+    },
+    {
+     "word": "as",
+     "start": 93.537,
+     "end": 93.653
+    },
+    {
+     "word": "one.",
+     "start": 93.653,
+     "end": 94.05
+    },
+    {
+     "word": "Many",
+     "start": 95.238,
+     "end": 95.515
+    },
+    {
+     "word": "such",
+     "start": 95.515,
+     "end": 95.767
+    },
+    {
+     "word": "units,",
+     "start": 95.767,
+     "end": 96.271
+    },
+    {
+     "word": "together,",
+     "start": 96.271,
+     "end": 96.854
+    },
+    {
+     "word": "close",
+     "start": 96.99,
+     "end": 97.387
+    },
+    {
+     "word": "the",
+     "start": 97.387,
+     "end": 97.449
+    },
+    {
+     "word": "hand.",
+     "start": 97.449,
+     "end": 97.904
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "start": 103.4,
+   "end": 109.632,
+   "words": [
+    {
+     "word": "In",
+     "start": 103.4,
+     "end": 103.637
+    },
+    {
+     "word": "ALS,",
+     "start": 103.637,
+     "end": 104.532
+    },
+    {
+     "word": "amyotrophic",
+     "start": 104.712,
+     "end": 105.496
+    },
+    {
+     "word": "lateral",
+     "start": 105.496,
+     "end": 105.967
+    },
+    {
+     "word": "sclerosis,",
+     "start": 105.967,
+     "end": 106.928
+    },
+    {
+     "word": "motor",
+     "start": 107.1,
+     "end": 107.451
+    },
+    {
+     "word": "neurons",
+     "start": 107.451,
+     "end": 107.947
+    },
+    {
+     "word": "progressively",
+     "start": 107.947,
+     "end": 108.811
+    },
+    {
+     "word": "degenerate.",
+     "start": 108.811,
+     "end": 109.632
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "start": 110.1,
+   "end": 117.112,
+   "words": [
+    {
+     "word": "In",
+     "start": 110.1,
+     "end": 110.209
+    },
+    {
+     "word": "nearly",
+     "start": 110.209,
+     "end": 110.711
+    },
+    {
+     "word": "all",
+     "start": 110.711,
+     "end": 111.001
+    },
+    {
+     "word": "cases,",
+     "start": 111.001,
+     "end": 111.847
+    },
+    {
+     "word": "the",
+     "start": 111.847,
+     "end": 112.109
+    },
+    {
+     "word": "protein",
+     "start": 112.109,
+     "end": 112.599
+    },
+    {
+     "word": "TDP-43",
+     "start": 112.599,
+     "end": 113.961
+    },
+    {
+     "word": "goes",
+     "start": 113.961,
+     "end": 114.391
+    },
+    {
+     "word": "missing",
+     "start": 114.391,
+     "end": 114.737
+    },
+    {
+     "word": "from",
+     "start": 114.737,
+     "end": 114.945
+    },
+    {
+     "word": "the",
+     "start": 114.945,
+     "end": 115.067
+    },
+    {
+     "word": "nucleus",
+     "start": 115.067,
+     "end": 115.755
+    },
+    {
+     "word": "and",
+     "start": 115.755,
+     "end": 115.959
+    },
+    {
+     "word": "clumps",
+     "start": 115.959,
+     "end": 116.389
+    },
+    {
+     "word": "outside",
+     "start": 116.389,
+     "end": 116.893
+    },
+    {
+     "word": "it.",
+     "start": 116.893,
+     "end": 117.112
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "start": 120.6,
+   "end": 126.382,
+   "words": [
+    {
+     "word": "Mitochondria,",
+     "start": 120.6,
+     "end": 121.598
+    },
+    {
+     "word": "the",
+     "start": 121.682,
+     "end": 121.749
+    },
+    {
+     "word": "cell's",
+     "start": 121.749,
+     "end": 122.055
+    },
+    {
+     "word": "power",
+     "start": 122.055,
+     "end": 122.415
+    },
+    {
+     "word": "supply,",
+     "start": 122.415,
+     "end": 122.976
+    },
+    {
+     "word": "falter.",
+     "start": 123.066,
+     "end": 123.586
+    },
+    {
+     "word": "Glia,",
+     "start": 123.926,
+     "end": 124.522
+    },
+    {
+     "word": "its",
+     "start": 124.628,
+     "end": 124.769
+    },
+    {
+     "word": "support",
+     "start": 124.769,
+     "end": 125.177
+    },
+    {
+     "word": "cells,",
+     "start": 125.177,
+     "end": 125.668
+    },
+    {
+     "word": "react.",
+     "start": 125.788,
+     "end": 126.382
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "start": 126.85,
+   "end": 136.92,
+   "words": [
+    {
+     "word": "In",
+     "start": 126.85,
+     "end": 126.953
+    },
+    {
+     "word": "laboratory",
+     "start": 126.953,
+     "end": 127.657
+    },
+    {
+     "word": "models,",
+     "start": 127.657,
+     "end": 128.373
+    },
+    {
+     "word": "some",
+     "start": 128.373,
+     "end": 128.731
+    },
+    {
+     "word": "cargo",
+     "start": 128.731,
+     "end": 129.179
+    },
+    {
+     "word": "slows",
+     "start": 129.179,
+     "end": 129.853
+    },
+    {
+     "word": "or",
+     "start": 129.853,
+     "end": 130.079
+    },
+    {
+     "word": "stalls.",
+     "start": 130.079,
+     "end": 130.732
+    },
+    {
+     "word": "The",
+     "start": 131.298,
+     "end": 131.447
+    },
+    {
+     "word": "distant",
+     "start": 131.447,
+     "end": 131.893
+    },
+    {
+     "word": "nerve",
+     "start": 131.893,
+     "end": 132.117
+    },
+    {
+     "word": "ending",
+     "start": 132.117,
+     "end": 132.545
+    },
+    {
+     "word": "may",
+     "start": 132.545,
+     "end": 132.735
+    },
+    {
+     "word": "run",
+     "start": 132.735,
+     "end": 133.035
+    },
+    {
+     "word": "short",
+     "start": 133.035,
+     "end": 133.169
+    },
+    {
+     "word": "of",
+     "start": 133.169,
+     "end": 133.345
+    },
+    {
+     "word": "supplies.",
+     "start": 133.345,
+     "end": 134.002
+    },
+    {
+     "word": "What",
+     "start": 134.602,
+     "end": 134.869
+    },
+    {
+     "word": "comes",
+     "start": 134.869,
+     "end": 135.185
+    },
+    {
+     "word": "first",
+     "start": 135.185,
+     "end": 135.815
+    },
+    {
+     "word": "is",
+     "start": 135.815,
+     "end": 136.037
+    },
+    {
+     "word": "still",
+     "start": 136.037,
+     "end": 136.265
+    },
+    {
+     "word": "unproven.",
+     "start": 136.265,
+     "end": 136.92
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "start": 137.9,
+   "end": 146.416,
+   "words": [
+    {
+     "word": "The",
+     "start": 137.9,
+     "end": 137.989
+    },
+    {
+     "word": "nerve",
+     "start": 137.989,
+     "end": 138.307
+    },
+    {
+     "word": "ending",
+     "start": 138.307,
+     "end": 138.653
+    },
+    {
+     "word": "withdraws",
+     "start": 138.653,
+     "end": 139.187
+    },
+    {
+     "word": "from",
+     "start": 139.187,
+     "end": 139.421
+    },
+    {
+     "word": "the",
+     "start": 139.421,
+     "end": 139.509
+    },
+    {
+     "word": "muscle:",
+     "start": 139.509,
+     "end": 140.018
+    },
+    {
+     "word": "denervation.",
+     "start": 140.46,
+     "end": 141.212
+    },
+    {
+     "word": "The",
+     "start": 141.774,
+     "end": 141.839
+    },
+    {
+     "word": "fibre",
+     "start": 141.839,
+     "end": 142.349
+    },
+    {
+     "word": "can",
+     "start": 142.349,
+     "end": 142.481
+    },
+    {
+     "word": "still",
+     "start": 142.481,
+     "end": 142.795
+    },
+    {
+     "word": "contract.",
+     "start": 142.795,
+     "end": 143.238
+    },
+    {
+     "word": "The",
+     "start": 144.47,
+     "end": 144.549
+    },
+    {
+     "word": "message",
+     "start": 144.549,
+     "end": 145.189
+    },
+    {
+     "word": "no",
+     "start": 145.189,
+     "end": 145.429
+    },
+    {
+     "word": "longer",
+     "start": 145.429,
+     "end": 145.773
+    },
+    {
+     "word": "arrives.",
+     "start": 145.773,
+     "end": 146.416
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "start": 148.6,
+   "end": 159.628,
+   "words": [
+    {
+     "word": "Yet",
+     "start": 148.6,
+     "end": 148.831
+    },
+    {
+     "word": "nearby,",
+     "start": 148.831,
+     "end": 149.596
+    },
+    {
+     "word": "a",
+     "start": 149.758,
+     "end": 149.819
+    },
+    {
+     "word": "surviving",
+     "start": 149.819,
+     "end": 150.459
+    },
+    {
+     "word": "neuron",
+     "start": 150.459,
+     "end": 150.883
+    },
+    {
+     "word": "responds.",
+     "start": 150.883,
+     "end": 151.62
+    },
+    {
+     "word": "It",
+     "start": 152.08,
+     "end": 152.169
+    },
+    {
+     "word": "sprouts",
+     "start": 152.169,
+     "end": 152.661
+    },
+    {
+     "word": "new",
+     "start": 152.661,
+     "end": 152.981
+    },
+    {
+     "word": "branches",
+     "start": 152.981,
+     "end": 153.529
+    },
+    {
+     "word": "and",
+     "start": 153.529,
+     "end": 153.653
+    },
+    {
+     "word": "adopts",
+     "start": 153.653,
+     "end": 154.055
+    },
+    {
+     "word": "the",
+     "start": 154.055,
+     "end": 154.185
+    },
+    {
+     "word": "orphaned",
+     "start": 154.185,
+     "end": 154.497
+    },
+    {
+     "word": "fibres:",
+     "start": 154.497,
+     "end": 155.138
+    },
+    {
+     "word": "reinnervation.",
+     "start": 155.466,
+     "end": 156.414
+    },
+    {
+     "word": "For",
+     "start": 157.642,
+     "end": 157.813
+    },
+    {
+     "word": "a",
+     "start": 157.813,
+     "end": 157.893
+    },
+    {
+     "word": "time,",
+     "start": 157.893,
+     "end": 158.302
+    },
+    {
+     "word": "strength",
+     "start": 158.552,
+     "end": 159.085
+    },
+    {
+     "word": "can",
+     "start": 159.085,
+     "end": 159.223
+    },
+    {
+     "word": "hold.",
+     "start": 159.223,
+     "end": 159.628
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "start": 162.1,
+   "end": 170.994,
+   "words": [
+    {
+     "word": "But",
+     "start": 162.1,
+     "end": 162.261
+    },
+    {
+     "word": "losses",
+     "start": 162.261,
+     "end": 162.85
+    },
+    {
+     "word": "outpace",
+     "start": 162.85,
+     "end": 163.423
+    },
+    {
+     "word": "repair.",
+     "start": 163.423,
+     "end": 163.964
+    },
+    {
+     "word": "Without",
+     "start": 164.44,
+     "end": 164.735
+    },
+    {
+     "word": "its",
+     "start": 164.735,
+     "end": 164.923
+    },
+    {
+     "word": "nerve,",
+     "start": 164.923,
+     "end": 165.468
+    },
+    {
+     "word": "muscle",
+     "start": 165.574,
+     "end": 165.881
+    },
+    {
+     "word": "shrinks:",
+     "start": 165.881,
+     "end": 166.57
+    },
+    {
+     "word": "atrophy.",
+     "start": 166.884,
+     "end": 167.448
+    },
+    {
+     "word": "Motor",
+     "start": 167.962,
+     "end": 168.223
+    },
+    {
+     "word": "units",
+     "start": 168.223,
+     "end": 168.621
+    },
+    {
+     "word": "twitch",
+     "start": 168.621,
+     "end": 169.005
+    },
+    {
+     "word": "on",
+     "start": 169.005,
+     "end": 169.151
+    },
+    {
+     "word": "their",
+     "start": 169.151,
+     "end": 169.311
+    },
+    {
+     "word": "own:",
+     "start": 169.311,
+     "end": 169.578
+    },
+    {
+     "word": "fasciculations.",
+     "start": 169.916,
+     "end": 170.994
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "start": 174.8,
+   "end": 183.99,
+   "words": [
+    {
+     "word": "Weakness",
+     "start": 174.8,
+     "end": 175.293
+    },
+    {
+     "word": "often",
+     "start": 175.293,
+     "end": 175.721
+    },
+    {
+     "word": "begins",
+     "start": 175.721,
+     "end": 176.113
+    },
+    {
+     "word": "in",
+     "start": 176.113,
+     "end": 176.237
+    },
+    {
+     "word": "one",
+     "start": 176.237,
+     "end": 176.523
+    },
+    {
+     "word": "place:",
+     "start": 176.523,
+     "end": 177.048
+    },
+    {
+     "word": "a",
+     "start": 177.278,
+     "end": 177.353
+    },
+    {
+     "word": "hand,",
+     "start": 177.353,
+     "end": 177.988
+    },
+    {
+     "word": "a",
+     "start": 178.058,
+     "end": 178.121
+    },
+    {
+     "word": "foot,",
+     "start": 178.121,
+     "end": 178.678
+    },
+    {
+     "word": "or",
+     "start": 178.678,
+     "end": 178.875
+    },
+    {
+     "word": "the",
+     "start": 178.875,
+     "end": 178.947
+    },
+    {
+     "word": "muscles",
+     "start": 178.947,
+     "end": 179.333
+    },
+    {
+     "word": "of",
+     "start": 179.333,
+     "end": 179.399
+    },
+    {
+     "word": "speech.",
+     "start": 179.399,
+     "end": 179.964
+    },
+    {
+     "word": "Then",
+     "start": 180.454,
+     "end": 180.833
+    },
+    {
+     "word": "it",
+     "start": 180.833,
+     "end": 180.993
+    },
+    {
+     "word": "spreads.",
+     "start": 180.993,
+     "end": 181.656
+    },
+    {
+     "word": "Upper",
+     "start": 182.068,
+     "end": 182.301
+    },
+    {
+     "word": "motor",
+     "start": 182.301,
+     "end": 182.575
+    },
+    {
+     "word": "neurons",
+     "start": 182.575,
+     "end": 183.051
+    },
+    {
+     "word": "degenerate",
+     "start": 183.051,
+     "end": 183.627
+    },
+    {
+     "word": "too.",
+     "start": 183.627,
+     "end": 183.99
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "start": 185.9,
+   "end": 194.174,
+   "words": [
+    {
+     "word": "The",
+     "start": 185.9,
+     "end": 186.053
+    },
+    {
+     "word": "person",
+     "start": 186.053,
+     "end": 186.611
+    },
+    {
+     "word": "is",
+     "start": 186.611,
+     "end": 186.713
+    },
+    {
+     "word": "still",
+     "start": 186.713,
+     "end": 187.205
+    },
+    {
+     "word": "here.",
+     "start": 187.205,
+     "end": 187.674
+    },
+    {
+     "word": "And",
+     "start": 188.85,
+     "end": 188.979
+    },
+    {
+     "word": "all",
+     "start": 188.979,
+     "end": 189.235
+    },
+    {
+     "word": "along",
+     "start": 189.235,
+     "end": 189.635
+    },
+    {
+     "word": "this",
+     "start": 189.635,
+     "end": 189.819
+    },
+    {
+     "word": "chain,",
+     "start": 189.819,
+     "end": 190.316
+    },
+    {
+     "word": "scientists",
+     "start": 190.416,
+     "end": 191.073
+    },
+    {
+     "word": "are",
+     "start": 191.073,
+     "end": 191.201
+    },
+    {
+     "word": "testing",
+     "start": 191.201,
+     "end": 191.609
+    },
+    {
+     "word": "ways",
+     "start": 191.609,
+     "end": 191.937
+    },
+    {
+     "word": "to",
+     "start": 191.937,
+     "end": 191.999
+    },
+    {
+     "word": "protect",
+     "start": 191.999,
+     "end": 192.499
+    },
+    {
+     "word": "the",
+     "start": 192.499,
+     "end": 192.577
+    },
+    {
+     "word": "neurons",
+     "start": 192.577,
+     "end": 193.063
+    },
+    {
+     "word": "that",
+     "start": 193.063,
+     "end": 193.225
+    },
+    {
+     "word": "carry",
+     "start": 193.225,
+     "end": 193.505
+    },
+    {
+     "word": "the",
+     "start": 193.505,
+     "end": 193.579
+    },
+    {
+     "word": "message.",
+     "start": 193.579,
+     "end": 194.174
+    }
+   ]
+  }
+ ]
+}

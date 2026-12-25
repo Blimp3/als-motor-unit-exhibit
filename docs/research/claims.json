@@ -1,0 +1,383 @@
+{
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "One lower motor neuron and all the muscle fibres it controls work together as a single team, called a motor unit.",
+   "confidence": "established",
+   "source": "OpenStax Anatomy & Physiology 2e, section 10.4",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+   "hedge": "Each fibre normally answers to one neuron; some eye-muscle fibres are an exception.",
+   "visual": "One glowing neuron in the front (ventral) horn of the cord sends a single axon to a muscle cross-section, then branches. Its fibres light in one hue, scattered like a mosaic among fibres of other hues, never in one clump."
+  },
+  {
+   "id": "C02",
+   "claim": "Motor units range from about five muscle fibres per neuron in the eye to as many as two thousand in the calf.",
+   "confidence": "established",
+   "source": "Nijssen et al. 2017, Acta Neuropathol, https://doi.org/10.1007/s00401-017-1708-8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/",
+   "hedge": "Approximate; limb muscles are often above 300 and the calf figure is an upper value.",
+   "visual": "Split screen: a tiny axon tree with 5 tips beside a huge canopy, with instanced fibres lighting outwards and a counter climbing to about 2,000."
+  },
+  {
+   "id": "C03",
+   "claim": "To move, an upper motor neuron in the brain signals a lower motor neuron in the brainstem or spinal cord, which then signals the muscle.",
+   "confidence": "established",
+   "source": "Feldman et al. 2022, Lancet, https://doi.org/10.1016/S0140-6736(22)01272-7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10089700/",
+   "visual": "Full-body translucent figure: a pulse starts in the motor cortex, descends and crosses to the opposite side, reaches the cord, changes colour at the relay, then runs down the limb nerve and the muscle flexes. Use two clearly different colours for upper and lower neurons."
+  },
+  {
+   "id": "C04",
+   "claim": "At the muscle, the nerve releases acetylcholine, the fibre fires its own electrical pulse, calcium floods out of internal stores, and the fibre contracts.",
+   "confidence": "established",
+   "source": "OpenStax Anatomy & Physiology 2e, section 10.3",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+   "visual": "In order: pulse arrives, vesicles fuse, ACh dots cross the cleft and dock, sodium enters, a wave runs along the membrane and down the T-tubules, calcium bursts from the sarcoplasmic reticulum, myosin heads pull actin, sarcomeres shorten, calcium is pumped back and the fibre relaxes."
+  },
+  {
+   "id": "C05",
+   "claim": "The human nerve-muscle junction is remarkably small, and deep folds in the muscle membrane help amplify its signal.",
+   "confidence": "established",
+   "source": "Slater 2017, Int J Mol Sci, https://doi.org/10.3390/ijms18102183 (shape also from Jones et al. 2017, Cell Rep, https://doi.org/10.1016/j.celrep.2017.11.008)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5666864/",
+   "hedge": "Folding increases membrane area roughly 8-fold in humans.",
+   "visual": "Endplate as a cluster of separate coin-shaped patches, each under a nerve bouton (1-5 um), on a fibre about 50 um wide. Cleft 50-100 nm, vesicles about 50 nm, folds up to about 1 um deep: ACh receptors glow on the fold crests, sodium channels in the depths. Schwann cells cap the terminal."
+  },
+  {
+   "id": "C06",
+   "claim": "ALS damages both upper and lower motor neurons, so muscles progressively weaken and waste away.",
+   "confidence": "established",
+   "source": "Masrori & Van Damme 2020, Eur J Neurol, https://doi.org/10.1111/ene.14393",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7540334/",
+   "hedge": "The balance varies: lower-neuron damage gives wasting, twitching and low tone; upper-neuron damage gives stiffness, slowness and brisk reflexes.",
+   "visual": "Return to the full body: both the cortical and spinal neuron sets dim in patches. Label this film's focus as the lower neuron while the upper one stays visible and also flickers."
+  },
+  {
+   "id": "C07",
+   "claim": "In a healthy motor neuron, a protein called TDP-43 works mostly inside the nucleus, helping to process RNA messages.",
+   "confidence": "established",
+   "source": "Christoforidou et al. 2026, Biochem Soc Trans, https://doi.org/10.1042/BST20260896",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13329289/",
+   "hedge": "It normally shuttles in and out; the balance favours the nucleus.",
+   "visual": "Nucleus filled with bright teal TDP-43 particles riding along RNA ribbons and trimming them neatly; a few particles pass both ways through nuclear pores."
+  },
+  {
+   "id": "C08",
+   "claim": "In about 97 percent of people with ALS, TDP-43 is found clumped outside the nucleus, where it does not normally gather.",
+   "confidence": "established",
+   "source": "Feldman et al. 2022, Lancet, https://doi.org/10.1016/S0140-6736(22)01272-7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10089700/",
+   "hedge": "97% of cases, not 97% of neurons. Whether it is the first cause or a downstream step is not settled.",
+   "visual": "Teal particles drain out of the nucleus, which turns dim and hollow, then shift to orange-red and gather in the cytoplasm as skeins and rounded clumps. Leave neighbouring neurons unaffected."
+  },
+  {
+   "id": "C09",
+   "claim": "Not every ALS case follows the TDP-43 story: inherited forms linked to the SOD1 and FUS genes build up different proteins.",
+   "confidence": "established",
+   "source": "Swash & de Carvalho 2025, Brain Sci, https://doi.org/10.3390/brainsci15060601",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190217/",
+   "hedge": "SOD1 cases usually lack TDP-43 clumps, which matters because many mouse findings come from SOD1 mice.",
+   "visual": "Explorer toggle or three small neurons side by side: TDP-43 (large panel), SOD1 (small), FUS (smaller), each with its own clump colour."
+  },
+  {
+   "id": "C10",
+   "claim": "When TDP-43 leaves the nucleus, stray fragments slip into RNA messages, and neurons lose stathmin-2, a protein that helps axons grow and repair.",
+   "confidence": "supported",
+   "source": "Melamed et al. 2019, Nat Neurosci, https://doi.org/10.1038/s41593-018-0293-z (also Klim et al. 2019, https://doi.org/10.1038/s41593-018-0300-4)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6348009/",
+   "hedge": "Shown in human neurons and patient tissue; how much this drives disease in people is still being tested.",
+   "visual": "An RNA ribbon passes an empty TDP-43 station; a wrong-coloured segment stays spliced in; the ribbon is cut short and no stathmin-2 is made. Farther down, a regrowing axon tip stalls."
+  },
+  {
+   "id": "C11",
+   "claim": "The same splicing error can reduce UNC13A, a protein nerve endings need in order to release their chemical signal.",
+   "confidence": "supported",
+   "source": "Brown et al. 2022, Nature, https://doi.org/10.1038/s41586-022-04436-3 (also Ma et al. 2022, https://doi.org/10.1038/s41586-022-04424-7)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8891020/",
+   "hedge": "Some common UNC13A gene variants make the error worse and are linked to ALS risk.",
+   "visual": "At a terminal, docking clamps that hold vesicles to the membrane vanish one by one; vesicles queue but fewer fuse, and the ACh burst thins."
+  },
+  {
+   "id": "C12",
+   "claim": "Mice made without stathmin-2 lose nerve-muscle connections, fast units first, even though the motor neurons themselves survive.",
+   "confidence": "supported",
+   "source": "Krus et al. 2022, Cell Rep, https://doi.org/10.1016/j.celrep.2022.111001",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9327139/",
+   "hedge": "Mouse experiment, not a full model of human ALS.",
+   "visual": "Cell body and axon stay lit while terminals at the far end detach from the fast (warm-coloured) fibres. Small tag: mouse study."
+  },
+  {
+   "id": "C13",
+   "claim": "The clumped proteins carry disposal tags, yet the cell's recycling systems fail to clear them.",
+   "confidence": "supported",
+   "source": "Neumann et al. 2006, Science, https://doi.org/10.1126/science.1134108 (clearance failure: Christoforidou et al. 2026, https://doi.org/10.1042/BST20260896)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17023659/",
+   "hedge": "Impaired clearance is both a possible cause and a possible result of clumping.",
+   "visual": "Small ubiquitin flags stud an orange clump; barrel-shaped proteasomes jam on it; autophagy membranes start to wrap it but stall half closed."
+  },
+  {
+   "id": "C14",
+   "claim": "Seen at near-atomic detail, TDP-43 from ALS brain tissue stacks into filaments with a double-spiral fold.",
+   "confidence": "established",
+   "source": "Arseni et al. 2022, Nature, https://doi.org/10.1038/s41586-021-04199-3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612255/",
+   "hedge": "Brain tissue from two people with ALS and FTD, not spinal cord.",
+   "visual": "Macro shot: a flat ribbon traced as a double spiral, extruded by stacking identical layers into one slowly twisting single-strand filament (not a two-strand rope)."
+  },
+  {
+   "id": "C15",
+   "claim": "Mitochondria, the cell's power suppliers, look abnormal in ALS motor neurons, and signs of oxidative damage build up.",
+   "confidence": "supported",
+   "source": "Lepine et al. 2022, Transl Neurodegener, https://doi.org/10.1186/s40035-022-00331-z",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9793560/",
+   "hedge": "Clearly present, but cause versus consequence is not settled.",
+   "visual": "Healthy bean-shaped mitochondria glow with crisp folds; affected ones swell, fragment, lose folds and shed small sparks that spot nearby membranes. Show them in the cell body and in the nerve terminal."
+  },
+  {
+   "id": "C16",
+   "claim": "If the messenger glutamate is not cleared quickly enough, motor neurons can be overstimulated and flooded with calcium.",
+   "confidence": "supported",
+   "source": "Arnold et al. 2024, Int J Mol Sci, https://doi.org/10.3390/ijms25115587",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11171854/",
+   "hedge": "One contributing mechanism, called excitotoxicity, not a proven sole cause.",
+   "visual": "Synapse on a motor neuron dendrite: astrocyte transporters (EAAT2) vacuum up glutamate dots in health; then transporters fade, dots linger, receptors stay open and calcium light floods the dendrite."
+  },
+  {
+   "id": "C17",
+   "claim": "Spinal motor neurons are especially exposed because they let calcium in readily but have little capacity to buffer it.",
+   "confidence": "supported",
+   "source": "Nijssen et al. 2017, Acta Neuropathol, https://doi.org/10.1007/s00401-017-1708-8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/",
+   "hedge": "One of several proposed reasons for selective vulnerability.",
+   "visual": "Two neurons get the same pulse: an eye-movement neuron absorbs the calcium glow quickly with many buffer sponges; the spinal one stays bright and its mitochondria take the load."
+  },
+  {
+   "id": "C18",
+   "claim": "In mouse models, transport along the axon falters before symptoms appear, which could starve the far-off nerve endings.",
+   "confidence": "supported",
+   "source": "Bilsland et al. 2010, PNAS, https://doi.org/10.1073/pnas.1006869107 (human context: Coleman 2022, https://doi.org/10.1007/s13311-022-01297-6)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2996651/",
+   "hedge": "SOD1 mice. In people, rare KIF5A and DCTN1 variants disrupt transport, but its role in most ALS is unknown.",
+   "visual": "Inside the axon, kinesin carries cargo outward and dynein carries cargo home on microtubule rails; then cargo slows, pauses and piles up, and the terminal dims. Keep some traffic moving: slowed, not stopped."
+  },
+  {
+   "id": "C19",
+   "claim": "In one well-studied mouse model, about 40 percent of nerve-muscle connections were already lost before any motor neuron cell bodies had died.",
+   "confidence": "supported",
+   "source": "Fischer et al. 2004, Exp Neurol, https://doi.org/10.1016/j.expneurol.2003.10.004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14736504/",
+   "hedge": "SOD1-G93A mice at day 47; not a human percentage.",
+   "visual": "Three linked gauges over a mouse silhouette: endplates (40% dark at day 47), root axons (60% lost at day 80), cell bodies (falling by day 100), emptying from the far end first."
+  },
+  {
+   "id": "C20",
+   "claim": "In muscle samples from nine people with ALS, about one in five nerve-muscle junctions had lost its nerve completely, and many others showed signs of repair.",
+   "confidence": "supported",
+   "source": "Bruneteau et al. 2015, Ann Clin Transl Neurol, https://doi.org/10.1002/acn3.179",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4402082/",
+   "hedge": "Small study: 9 people, 4 of them long-term survivors, so not a typical group. 45 of 228 junctions looked at under the confocal microscope (19.7%) were completely denervated; 104 of the other 183 (56.8%) had a reinnervation pattern. The number 430 in the abstract counts the junctions looked at for the shape of the muscle side, not the base of these two percentages.",
+   "visual": "Grid of human coin-patch endplates: one in five empty, over half of the rest with thin new sprouts, a few with Schwann cell fingers pushing into the cleft."
+  },
+  {
+   "id": "C21",
+   "claim": "One leading idea, called dying-back, is that damage shows first at the muscle end and then moves up the axon toward the cell body.",
+   "confidence": "debated",
+   "source": "Coleman 2022, Neurotherapeutics, https://doi.org/10.1007/s13311-022-01297-6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587191/",
+   "hedge": "Clear in animal models, less firmly shown in patients.",
+   "visual": "Winter-tree image: the outermost twigs of the axon arbor lose their tips while trunk and main branches still look healthy, then a dim front creeps upward. On-screen tag: hypothesis."
+  },
+  {
+   "id": "C22",
+   "claim": "Another idea, called dying-forward, is that overactive cells in the brain's motor cortex push lower motor neurons toward damage.",
+   "confidence": "debated",
+   "source": "Menon et al. 2015, Clin Neurophysiol, https://doi.org/10.1016/j.clinph.2014.04.023",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25227219/",
+   "hedge": "24 patients showed cortical overactivity while the hand's lower motor neurons still looked intact; other experts read this overactivity as a result, not the cause.",
+   "visual": "Same body, opposite arrow: cortex flickers too brightly and sends rapid pulses down to a spinal neuron that heats up. Explorer: a toggle between the two hypotheses with equal visual weight."
+  },
+  {
+   "id": "C23",
+   "claim": "Both can be partly true: a cell body under stress may first fail to support its most distant endings.",
+   "confidence": "debated",
+   "source": "Coleman 2022, Neurotherapeutics, https://doi.org/10.1007/s13311-022-01297-6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587191/",
+   "hedge": "Where ALS begins has not been proven.",
+   "visual": "Split view: orange clumps in the cell body at left, supply light along the axon weakening with distance, terminals at right going dark first."
+  },
+  {
+   "id": "C24",
+   "claim": "As a connection fails, the nerve ending pulls away, the muscle's receiving patch shrinks, and the axon withers back.",
+   "confidence": "supported",
+   "source": "Nijssen et al. 2017, Acta Neuropathol, https://doi.org/10.1007/s00401-017-1708-8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/",
+   "hedge": "Sequence drawn largely from animal work.",
+   "visual": "Hero shot: boutons lift off patch by patch, the cleft widens, the last ACh dots fade, receptors sink into the fibre and coin patches shrink, then the axon beads, breaks up and retracts."
+  },
+  {
+   "id": "C25",
+   "claim": "Axons carry a built-in self-destruct switch called SARM1, and scientists are testing whether it adds to nerve loss in ALS.",
+   "confidence": "debated",
+   "source": "Coleman 2022, Neurotherapeutics, https://doi.org/10.1007/s13311-022-01297-6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587191/",
+   "hedge": "Rare overactive variants are linked to sporadic ALS, but removing SARM1 did little in SOD1 mice.",
+   "visual": "Protective NMNAT2 packets arrive steadily and hold a ring-shaped SARM1 switch shut; supply thins, the ring flips open and the axon segment fragments. Tag: under study."
+  },
+  {
+   "id": "C26",
+   "claim": "In mouse studies, the brain's support cells, microglia and astrocytes, mostly sped the disease up rather than starting it.",
+   "confidence": "supported",
+   "source": "Boillee et al. 2006, Science, https://doi.org/10.1126/science.1123511 (astrocytes: Yamanaka et al. 2008, Nat Neurosci, https://doi.org/10.1038/nn2047)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16741123/",
+   "hedge": "SOD1 mice: lowering the mutant protein in these cells changed early disease little but slowed later progression.",
+   "visual": "The neuron is already struggling when branching microglia retract and swell and star-shaped astrocytes thicken around it; the decline curve steepens only after they switch state."
+  },
+  {
+   "id": "C27",
+   "claim": "Around stressed motor neurons, these support cells can become reactive and release inflammatory signals and damaging free radicals.",
+   "confidence": "supported",
+   "source": "Lepine et al. 2022, Transl Neurodegener, https://doi.org/10.1186/s40035-022-00331-z",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9793560/",
+   "hedge": "Glia also do essential protective work, so avoid casting them as villains.",
+   "visual": "Start with calm blue glia feeding and tidying the neuron; shift hue toward magenta as they enlarge and emit soft particle clouds that dull the neuron membrane."
+  },
+  {
+   "id": "C28",
+   "claim": "The largest, most powerful motor units, built for quick bursts, tend to fail first, while small endurance units hold out longer.",
+   "confidence": "supported",
+   "source": "Frey et al. 2000, J Neurosci, https://doi.org/10.1523/JNEUROSCI.20-07-02534.2000 (review: Nijssen et al. 2017, https://doi.org/10.1007/s00401-017-1708-8)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6772256/",
+   "hedge": "Best evidence is from mouse models.",
+   "visual": "Three colour-coded units sharing one muscle: fast-fatigable (hot coral, thick axon, wide arbor), fast-resistant (amber), slow (blue-green, thin axon, small arbor). Go dark in that order. Cell bodies similar in size."
+  },
+  {
+   "id": "C29",
+   "claim": "Surviving neurons sprout new branches to rescue abandoned muscle fibres, which buys time but does not last.",
+   "confidence": "supported",
+   "source": "Nijssen et al. 2017, Acta Neuropathol, https://doi.org/10.1007/s00401-017-1708-8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/",
+   "visual": "Blue-green sprouts grow from a slow axon, guided by Schwann cells, onto grey fibres, which take on the new hue and form same-colour clumps. The rescuer's unit grows larger, then it too dims."
+  },
+  {
+   "id": "C30",
+   "claim": "Watched over time in mice, a single motor neuron can be losing some branches while growing others.",
+   "confidence": "supported",
+   "source": "Martineau et al. 2018, eLife, https://doi.org/10.7554/eLife.41973",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6234026/",
+   "hedge": "SOD1-G37R mice; branch loss went on for weeks before the whole axon was lost.",
+   "visual": "Time-lapse of one arbor: tips blink out one at a time in random order while new tips extend elsewhere; net coverage slowly shrinks."
+  },
+  {
+   "id": "C31",
+   "claim": "Because the survivors compensate, weakness may stay hidden until roughly a third of a muscle's motor neurons are gone.",
+   "confidence": "supported",
+   "source": "Swash & de Carvalho 2025, Brain Sci, https://doi.org/10.3390/brainsci15060601",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190217/",
+   "hedge": "The review gives at least 30%, resting on an older estimate; treat as approximate.",
+   "visual": "Two bars: motor neurons fall steadily while muscle strength stays nearly flat as sprouts fill gaps; near 30% loss the strength bar starts to drop."
+  },
+  {
+   "id": "C32",
+   "claim": "The visible muscle twitches called fasciculations happen when over-excitable motor units fire on their own.",
+   "confidence": "supported",
+   "source": "de Carvalho & Swash 2017, J Physiol Sci, https://doi.org/10.1007/s12576-016-0484-x",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10717571/",
+   "hedge": "Twitches are common and often harmless. The cortex may contribute: damping it cut early-ALS twitching by about 40% in 22 patients (Oliveira Santos 2026, https://doi.org/10.1212/WNL.0000000000218273).",
+   "visual": "With no signal from the cortex, one unit fires at random: all its scattered fibres flash together and a small ripple crosses the skin of the resting muscle. Irregular timing, never rhythmic."
+  },
+  {
+   "id": "C33",
+   "claim": "A muscle fibre that loses its nerve supply shrinks, and the muscle thins and weakens.",
+   "confidence": "established",
+   "source": "Lepine et al. 2022, Transl Neurodegener, https://doi.org/10.1186/s40035-022-00331-z",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9793560/",
+   "visual": "Muscle cross-section: disconnected fibres shrink to small angular shapes beside plump polygonal healthy ones. Pull back to show the hand or forearm contour slowly thinning, done respectfully."
+  },
+  {
+   "id": "C34",
+   "claim": "Eye movements are usually spared until late, which is why many people with ALS can communicate using eye-tracking.",
+   "confidence": "established",
+   "source": "Nijssen et al. 2017, Acta Neuropathol, https://doi.org/10.1007/s00401-017-1708-8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/",
+   "hedge": "Relatively spared, not immune.",
+   "visual": "In the dimmed body, the brainstem eye-movement nuclei (nerves III, IV, VI) and eye muscles stay bright; the eye moves and a gaze cursor picks out letters on a screen."
+  },
+  {
+   "id": "C35",
+   "claim": "The neurons that control the bladder and bowel sphincters also tend to be spared.",
+   "confidence": "established",
+   "source": "Brockington et al. 2013, Acta Neuropathol, https://doi.org/10.1007/s00401-012-1058-5",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535376/",
+   "hedge": "Some people do report bladder urgency (Feldman 2022).",
+   "visual": "Sacral cord slice: a small cluster (Onuf's nucleus) stays lit while neighbouring limb motor neuron pools dim. Keep it at cord level."
+  },
+  {
+   "id": "C36",
+   "claim": "Touch and other sensation are largely preserved, because ALS mainly strikes the motor system.",
+   "confidence": "established",
+   "source": "Swash & de Carvalho 2025, Brain Sci, https://doi.org/10.3390/brainsci15060601",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190217/",
+   "hedge": "Not absolute: up to about 20% show some sensory nerve involvement (Bombaci 2023, https://doi.org/10.1007/s00415-023-11954-1).",
+   "visual": "Mixed nerve cross-section: motor axons fade while sensory axons keep carrying pulses inward from the fingertip, through the dorsal root to the back of the cord."
+  },
+  {
+   "id": "C37",
+   "claim": "ALS usually starts in one place, such as a hand, a foot or the muscles of speech, and then spreads to neighbouring regions.",
+   "confidence": "established",
+   "source": "Ravits & La Spada 2009, Neurology, https://doi.org/10.1212/WNL.0b013e3181b6bbbd (frequency: Feldman et al. 2022, https://doi.org/10.1016/S0140-6736(22)01272-7)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2739608/",
+   "hedge": "One survey found single-region onset in 85%; some people show jumps to non-adjacent regions.",
+   "visual": "Body map beside the cord: one segment and one hand change colour, then the opposite side, then the segments above and below, with matching body regions following. Explorer: choose arm, leg or bulbar onset."
+  },
+  {
+   "id": "C38",
+   "claim": "Researchers suspect that misfolded proteins may help the disease travel along connected nerve cells, but this is not proven in people.",
+   "confidence": "debated",
+   "source": "Brettschneider et al. 2013, Ann Neurol, https://doi.org/10.1002/ana.23937",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3785076/",
+   "hedge": "Inferred from four TDP-43 patterns in 76 autopsies. It does not mean ALS is contagious.",
+   "visual": "A misfolded particle crosses from one neuron to the next and a few normal particles change shape beside it, drawn with dashed outlines and a hypothesis tag. No virus or infection imagery."
+  },
+  {
+   "id": "C39",
+   "claim": "ALS varies widely: it can begin in the limbs or in speech and swallowing, and it may move quickly or, in about one in ten people, over ten years or more.",
+   "confidence": "established",
+   "source": "Nijssen et al. 2017, Acta Neuropathol, https://doi.org/10.1007/s00401-017-1708-8 (range and onset: Feldman et al. 2022, https://doi.org/10.1016/S0140-6736(22)01272-7)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/",
+   "hedge": "Median survival is about 2-4 years with a broad spread, usually limited by breathing-muscle weakness. Suggest keeping figures out of the narration.",
+   "visual": "Row of translucent figures with different starting regions, different upper/lower colour mixes and different speeds of change; one hardly changes. No countdowns."
+  },
+  {
+   "id": "C40",
+   "claim": "Most people with ALS have no known family history, while roughly one in ten inherit it, most often through a gene called C9orf72.",
+   "confidence": "established",
+   "source": "Masrori & Van Damme 2020, Eur J Neurol, https://doi.org/10.1111/ene.14393",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7540334/",
+   "hedge": "Familial share is given as 5-10% to 10-15% by source. Sporadic is not gene-free: about 15% of sporadic cases carry a known mutation (Feldman 2022).",
+   "visual": "Field of 100 figures: about 10 linked by family-tree lines, 90 unlinked, with a few of the unlinked ones also showing a small DNA mark."
+  }
+ ],
+ "avoid": [
+  "Saying all ALS has TDP-43 clumps. Say about 97%; SOD1 and FUS forms differ.",
+  "Naming one proven cause or one proven starting point. Dying-back and dying-forward are both live hypotheses; label them on screen.",
+  "Presenting ALS as a lower-motor-neuron-only disease. The film may focus there, but upper motor neurons are also damaged.",
+  "'Never affects' the eyes, bladder or sensation. Say 'usually' or 'relatively' spared.",
+  "'The mind is untouched.' Feldman 2022 reports cognitive or behavioural change in 35-50% and about 15% meeting criteria for frontotemporal dementia.",
+  "Drawing the human endplate as the big mouse 'pretzel'. Human ones are smaller clusters of coin-shaped patches with a thin incoming axon.",
+  "Drawing a healthy motor unit as one solid clump of fibres. Fibres are scattered; same-type clumping appears after reinnervation.",
+  "Making fast-unit cell bodies hugely bigger. Nijssen 2017 says average cell-body size is similar; the axon and dendrite tree are what differ.",
+  "Presenting mouse numbers (40% of endplates, day 47, 60% of axons) as human data. Tag them as mouse.",
+  "A neat one-way timeline. Branch loss, sprouting, clumping and glial change overlap.",
+  "Glia as villains that start the disease. They support neurons in health and appear mainly to affect progression.",
+  "Virus, infection or contagion imagery for the protein-spread idea.",
+  "Suggesting that muscle twitching means ALS. Benign fasciculations are common.",
+  "Showing stripped myelin as the core lesion. This is axon and neuron loss, not a demyelinating disease like MS.",
+  "Showing axonal transport stopping dead, or stating that transport failure causes most human ALS.",
+  "Stating a motor axon length such as 'up to a metre' as a sourced fact. I did not open a source for it.",
+  "Survival countdowns, prognosis for the viewer, symptom checklists or anything that reads as diagnosis or advice.",
+  "Cure or breakthrough language. Riluzole and edaravone effects are modest; tofersen is only for SOD1-ALS (about 2% of cases).",
+  "Calling ulefnersen approved. As of Dec 2026 it had positive phase 3 results in FUS-ALS and an FDA Breakthrough designation, not approval.",
+  "Listing Relyvrio (AMX0035) as a current treatment. Search results say it was pulled in April 2024 after a failed phase 3 trial, with FDA approval later withdrawn; I did not open those pages."
+ ],
+ "notes": "SOURCES. Based on articles retrieved from PubMed / PubMed Central (DOI links are in each source field), plus OpenStax, MedlinePlus Genetics and FDA pages. Read as full text or long extracts: Feldman 2022, Nijssen 2017, Coleman 2022, Lepine 2022, Swash 2025, Christoforidou 2026, Masrori 2020, Bruneteau 2015, Slater 2017, Jones 2017, OpenStax 10.3 and 10.4. Abstract only: Fischer, Frey, Klim, Melamed, Ma, Brown, Krus, Neumann, Arseni, Arnold, Brockington, Bilsland, Boillee, Yamanaka, Martineau, Menon, de Carvalho 2017, Oliveira Santos, Ravits, Brettschneider, Bombaci, Miller 2026.\n\nNOT CITED. NINDS and als.org returned 403, NCBI Bookshelf showed a bot check, and the CDC page was 404. I did not work around these, so do not credit the film to them.\n\nBIGGEST CAVEAT. Much of the timing evidence (endplates lost before cell bodies, slowed transport, glia driving progression) comes from SOD1 mice, and SOD1 disease usually lacks TDP-43 clumps. The film joins two evidence streams: TDP-43 from human tissue and human cells, and sequence of loss from mice. Keep the wording soft where they meet (C10-C12, C21-C24).\n\nDIMENSIONS FOR MODELLING (Slater 2017, Jones 2017). Bouton 1-5 um; final nerve twig about 0.1 um; vesicle about 50 nm holding about 10,000 ACh molecules; cleft 50-100 nm; folds up to about 1 um deep; about 10,000 receptors per square um on fold crests; active zones about 0.5 um apart; human fibre about 50 um wide (mouse 30). One human nerve pulse releases about 20-30 vesicles (mouse 50-100), so a burst of about 25 is accurate. Human junctions are about half mouse size, with an incoming axon about a third as thick.\n\nSUGGESTED FILM ORDER. Healthy: C03 body relay, C01-C02 motor unit, C07 nucleus, axon traffic (healthy half of C18), C05 and C04 junction and contraction. Failure: C08, C10-C11, C13, C15-C16, C18, C24, C28, C29, C31-C33. Pull back: C37, C34-C36, C06, C39. Explorer-only depth: C09, C12, C14, C17, C19-C23, C25-C27, C30, C38, C40.\n\nNARRATION. Claims marked debated need an audible hedge ('one idea is', 'scientists are testing'). Hedge fields are not optional for C08, C19, C21-C23, C25, C31, C38.\n\nTREATMENT CONTEXT (left out of the 40 claims; use at most one line or an end card). Safe line: 'A few approved drugs offer modest help, one targets a rare inherited form, and there is still no cure.' Backing: riluzole extends mean survival by about 3-6 months, and edaravone slowed decline in a selected group (Masrori 2020, https://doi.org/10.1111/ene.14393); FDA gave tofersen accelerated approval for SOD1-ALS in April 2023 based on a neurofilament biomarker (https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-amyotrophic-lateral-sclerosis-associated-mutation-sod1-gene); SOD1 is about 2% of ALS (Miller 2026, https://doi.org/10.1001/jamaneurol.2025.4946). Ulefnersen for FUS-ALS: Breakthrough designation 14 Dec 2026, unapproved (https://practicalneurology.com/news/ulefnersen-receives-fda-breakthrough-therapy-designation-following-positive-phase-3-fus-als-results/2489351/). My searches found no new 2026 ALS approval, but I did not check Drugs@FDA.\n\nSOURCE DISAGREEMENTS. Familial share: 5-10% (MedlinePlus Genetics, page dated 2016), 10% (Masrori), 10-15% (Feldman). TDP-43: 'more than 95%' (Masrori) versus 97% (Feldman, Christoforidou). Swash and de Carvalho regard cortical overactivity as a result, against the dying-forward reading in C22.\n\nDISCLAIMER to show on screen: engine showcase, simplified and stylised, not study material and not medical advice."
+}

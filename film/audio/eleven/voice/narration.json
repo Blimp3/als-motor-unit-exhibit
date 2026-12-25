@@ -1,0 +1,131 @@
+{
+ "about": "First narration (plain words), voice Oliver, eleven_v4. Kept as an alternative; the film uses ../narration.json.",
+ "provider": "ElevenLabs",
+ "model": "eleven_v4",
+ "voice": {
+  "name": "Oliver",
+  "id": "lo1O1Dz1Tu4FWVEPaxuT"
+ },
+ "lines": [
+  {
+   "id": "n01",
+   "at": 2.5,
+   "by": 6.5,
+   "text": "Every move you make starts as a message."
+  },
+  {
+   "id": "n02",
+   "at": 7.4,
+   "by": 16.4,
+   "text": "Watch one hand close. It looks simple. Underneath, it takes a chain of living wires, from the brain to the muscle."
+  },
+  {
+   "id": "n03",
+   "at": 17.6,
+   "by": 28.6,
+   "text": "An upper motor neuron in the brain calls down the spinal cord. There, a lower motor neuron picks up the message and carries it to the muscle."
+  },
+  {
+   "id": "n04",
+   "at": 29.6,
+   "by": 33.4,
+   "text": "That second cell is where this story happens."
+  },
+  {
+   "id": "n05",
+   "at": 34.8,
+   "by": 42.2,
+   "text": "Inside the cord, at the front of this butterfly of grey matter, live the lower motor neurons."
+  },
+  {
+   "id": "n06",
+   "at": 44.2,
+   "by": 52.0,
+   "text": "Here is one. Thousands of contacts feed it. When enough of them speak at once, the cell fires."
+  },
+  {
+   "id": "n07",
+   "at": 52.8,
+   "by": 57.2,
+   "text": "The pulse leaves through a single long fibre: the axon."
+  },
+  {
+   "id": "n08",
+   "at": 58.6,
+   "by": 64.6,
+   "text": "The axon is wrapped in myelin, so the pulse leaps from gap to gap."
+  },
+  {
+   "id": "n09",
+   "at": 65.6,
+   "by": 74.6,
+   "text": "Inside, the pace is slower. Tiny motors walk along tracks, hauling supplies to the far end and bringing waste home."
+  },
+  {
+   "id": "n10",
+   "at": 76.6,
+   "by": 86.6,
+   "text": "At the muscle, the pulse becomes chemistry. The nerve ending releases acetylcholine. It crosses a tiny gap, and the muscle answers."
+  },
+  {
+   "id": "n11",
+   "at": 88.6,
+   "by": 97.6,
+   "text": "One neuron and all the fibres it commands: this is a motor unit. They pull together, and the hand closes."
+  },
+  {
+   "id": "n12",
+   "at": 103.4,
+   "by": 109.6,
+   "text": "In ALS, amyotrophic lateral sclerosis, this connection gradually comes apart."
+  },
+  {
+   "id": "n13",
+   "at": 110.6,
+   "by": 119.4,
+   "text": "In nearly all cases, a protein called TDP-43 is found outside the nucleus, clumped in the cell around it."
+  },
+  {
+   "id": "n14",
+   "at": 120.2,
+   "by": 126.8,
+   "text": "Power supplies falter. Nearby support cells react. No one has proven a single first cause."
+  },
+  {
+   "id": "n15",
+   "at": 128.2,
+   "by": 135.6,
+   "text": "Along the axon, deliveries can slow and stall. Whether that is a cause or a result is still debated."
+  },
+  {
+   "id": "n16",
+   "at": 138.0,
+   "by": 147.4,
+   "text": "The nerve ending lets go of the muscle. The fibre can still contract. It just never hears the call."
+  },
+  {
+   "id": "n17",
+   "at": 149.8,
+   "by": 159.6,
+   "text": "Then, something remarkable. A surviving neighbour grows new branches and takes in the abandoned fibres. For a while, strength holds."
+  },
+  {
+   "id": "n18",
+   "at": 161.8,
+   "by": 170.6,
+   "text": "But more neurons are lost than the rest can cover. Muscle without its nerve grows thin and weak."
+  },
+  {
+   "id": "n19",
+   "at": 174.4,
+   "by": 184.4,
+   "text": "It often starts in one place, a hand, a foot, or the voice, and spreads. Upper motor neurons are affected too."
+  },
+  {
+   "id": "n20",
+   "at": 185.8,
+   "by": 196.4,
+   "text": "The person is still here. And all along this chain, researchers are looking for a way in."
+  }
+ ]
+}

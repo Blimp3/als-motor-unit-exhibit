@@ -1,0 +1,286 @@
+{
+ "_about": {
+  "source": "ElevenLabs sound effects (eleven_text_to_sound_v3), four takes per effect, eight for node, step, fuse, pulse and release. Written by film/audio/eleven/sfx/build.js, played by engine/audio/bank.js. Do not edit by hand.",
+  "times": "seconds in the 48 kHz decoded file",
+  "gain": "multiplier that brings the loudest 50 ms (ear-weighted, the ruler of sfx.js) to -20 dBFS",
+  "fields": "start, end: trim. anchor: the moment that carries the sync. body: where the sound is clearly audible, the part that `dur` measures. cut: high-pass Hz. flip: right channel inverted, because the take cancels itself in mono. fin: fade-in s. note: MIDI number of a clear tone. near: how far (dB) under the loudest peak the first peak may be and still count as the attack, 3 if absent. lead: anchor falls at hit + lead x dur."
+ },
+ "whoosh": {
+  "align": "peak",
+  "rule": "middle",
+  "fit": "stretch",
+  "lead": 0.42,
+  "dur": 1.6,
+  "vary": 0.05,
+  "takes": [
+   { "file": "whoosh-1.mp3", "start": 0.113, "anchor": 0.9569, "end": 1.9266, "gain": 0.8239, "use": true, "cut": 28, "fin": 0.03, "body": [0.5602, 1.5375], "why": "one clean pass, rises and falls smoothly" },
+   { "file": "whoosh-2.mp3", "start": 0.1241, "anchor": 0.8235, "end": 1.8312, "gain": 0.94378, "use": true, "cut": 28, "fin": 0.03, "body": [0.4305, 1.335], "why": "one clean pass, rises and falls smoothly" },
+   { "file": "whoosh-3.mp3", "start": 0.1128, "anchor": 0.8495, "end": 1.9818, "gain": 2.2936, "use": true, "cut": 28, "fin": 0.03, "body": [0.4818, 1.3383], "why": "one clean pass, rises and falls smoothly" },
+   { "file": "whoosh-4.mp3", "start": 0.1705, "anchor": 0.8221, "end": 1.9742, "gain": 0.96511, "use": true, "cut": 28, "fin": 0.03, "body": [0.4345, 1.4847], "why": "one clean pass, rises and falls smoothly" }
+  ]
+ },
+ "impact": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.03,
+  "takes": [
+   { "file": "impact-1.mp3", "start": 0.1258, "anchor": 0.1404, "end": 2.3126, "gain": 1.1901, "use": true, "cut": 26, "near": 7, "body": [0.1404, 0.8517], "why": "one thump with a natural room tail" },
+   { "file": "impact-2.mp3", "start": 0.1545, "anchor": 0.1769, "end": 2.3911, "gain": 0.97375, "use": true, "cut": 26, "near": 7, "body": [0.1769, 1.3731], "why": "one thump with a natural room tail" },
+   { "file": "impact-3.mp3", "start": 0.0149, "anchor": 0.0688, "end": 2.1083, "gain": 0.99875, "use": true, "cut": 26, "near": 7, "body": [0.0688, 0.9423], "why": "one thump with a natural room tail" },
+   { "file": "impact-4.mp3", "start": 0.202, "anchor": 0.2186, "end": 2.3325, "gain": 1.1207, "use": true, "cut": 26, "near": 7, "body": [0.2186, 1.1645], "why": "one thump with a natural room tail" }
+  ]
+ },
+ "sparkle": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.03,
+  "takes": [
+   { "file": "sparkle-1.mp3", "start": 0.1195, "anchor": 0.145, "end": 1.9955, "gain": 5.9918, "use": true, "cut": 500, "near": 15, "body": [0.145, 1.2009], "why": "a scatter by design; synced on its first clear grain" },
+   { "file": "sparkle-2.mp3", "start": 0.1525, "anchor": 0.1594, "end": 2, "gain": 6.4787, "use": true, "cut": 500, "near": 15, "body": [0.1594, 1.522], "why": "a scatter by design; synced on its first clear grain" },
+   { "file": "sparkle-3.mp3", "start": 0.1464, "anchor": 0.1661, "end": 2, "gain": 4.4962, "use": true, "cut": 500, "near": 15, "body": [0.1661, 1.4205], "flip": true, "why": "a scatter by design; synced on its first clear grain" },
+   { "file": "sparkle-4.mp3", "start": 0.1379, "anchor": 0.152, "end": 1.8877, "gain": 5.8537, "use": true, "cut": 500, "near": 15, "body": [0.152, 1.2721], "why": "a scatter by design; synced on its first clear grain" }
+  ]
+ },
+ "pulse": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "stretch",
+  "vary": 0.05,
+  "takes": [
+   { "file": "pulse-1.mp3", "start": 0, "anchor": 0, "end": 0.6802, "gain": 0, "use": false, "why": "replaced by 5, 7 and 8: a flat crackle bed at least 14 dB weaker, 0.35 s of it usable, with no attack of its own; its burst is cut off by the end of the file" },
+   { "file": "pulse-2.mp3", "start": 0, "anchor": 0, "end": 0.6802, "gain": 0, "use": false, "why": "replaced by 5, 7 and 8: a faint zip that only gets louder and stops, 0.35 s usable" },
+   { "file": "pulse-3.mp3", "start": 0, "anchor": 0, "end": 0.6802, "gain": 0, "use": false, "why": "only a faint hiss (18 dB under the end) before a burst that the end of the file cuts off" },
+   { "file": "pulse-4.mp3", "start": 0, "anchor": 0, "end": 0.6802, "gain": 0, "use": false, "why": "replaced by 5, 7 and 8: separate faint crackles before a burst that the end of the file cuts off" },
+   { "file": "pulse-5.mp3", "start": 0.1256, "anchor": 0.1594, "end": 2.2513, "gain": 1.134, "use": true, "cut": 90, "near": 6, "body": [0.1594, 1.7128], "why": "one long sizzle that comes up in 40 ms instead of striking, dies away by itself" },
+   { "file": "pulse-6.mp3", "start": 0, "anchor": 0, "end": 2.56, "gain": 0, "use": false, "why": "loud, but it strikes four times (0.03, 0.12, 0.63 and 0.80 s), which would look like extra signals; its main burst alone lasts 0.5 s and repeats itself (60 to 85 % of its pieces come back) when stretched to the 1 to 3 s that shots ask for" },
+   { "file": "pulse-7.mp3", "start": 0.0219, "anchor": 0.0343, "end": 1.7639, "gain": 0.43422, "use": true, "cut": 90, "near": 6, "body": [0.0343, 0.9928], "why": "one crackle with a sharp attack, two soft swells inside it, dies away by itself" },
+   { "file": "pulse-8.mp3", "start": 0.0032, "anchor": 0.0268, "end": 2.0557, "gain": 0.74666, "use": true, "cut": 90, "near": 6, "body": [0.0268, 1.1791], "why": "one crackle with a sharp attack, steady for 0.4 s, dies away by itself; the cleanest" }
+  ]
+ },
+ "node": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.05,
+  "takes": [
+   { "file": "node-1.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "no tick in it: only rumble at -56 dBFS" },
+   { "file": "node-2.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "no tick in it: only rumble at -48 dBFS" },
+   { "file": "node-3.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "no usable tick: a hiss at -60 dBFS under rumble" },
+   { "file": "node-4.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "replaced by 5-8: a tick, but 38 dB weaker, in rumble" },
+   { "file": "node-5.mp3", "start": 0.015, "anchor": 0.0219, "end": 0.4, "gain": 0.37253, "use": true, "cut": 500, "fin": 0.004, "body": [0.0219, 0.3494], "note": 100.23, "why": "one glass tick with a short clear ring; the ring that leaks in before the tick is cut to 7 ms" },
+   { "file": "node-6.mp3", "start": 0.012, "anchor": 0.0203, "end": 0.4, "gain": 0.47313, "use": true, "cut": 500, "fin": 0.004, "body": [0.0203, 0.3817], "note": 85.3, "why": "one glass tick with a short clear ring; the ring that leaks in before the tick is cut to 8 ms" },
+   { "file": "node-7.mp3", "start": 0, "anchor": 0.0059, "end": 0.4, "gain": 0.36696, "use": true, "cut": 500, "fin": 0.0015, "body": [0.0059, 0.267], "note": 81.98, "why": "one glass tick with a short clear ring; the file starts 4 ms before its attack" },
+   { "file": "node-8.mp3", "start": 0, "anchor": 0.0006, "end": 0.4, "gain": 0.44729, "use": true, "cut": 500, "fin": 0.0015, "body": [0.0006, 0.2843], "note": 88.71, "why": "one glass tick with a short clear ring; the file starts inside its attack, softened with a 1.5 ms fade" }
+  ]
+ },
+ "synapse": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0,
+  "takes": [
+   { "file": "synapse-1.mp3", "start": 0, "anchor": 0.0004, "end": 0.8, "gain": 10.556, "use": true, "cut": 150, "near": 6, "fin": 0.002, "body": [0.0004, 0.712], "note": 71.22, "why": "one pluck; the file starts inside its attack, softened with a 2 ms fade" },
+   { "file": "synapse-2.mp3", "start": 0, "anchor": 0.0018, "end": 0.8, "gain": 5.6459, "use": true, "cut": 150, "near": 6, "fin": 0.002, "body": [0.0018, 0.6154], "note": 69.22, "why": "one pluck, the cleanest; the file starts inside its attack, softened with a 2 ms fade" },
+   { "file": "synapse-3.mp3", "start": 0, "anchor": 0.0488, "end": 0.8, "gain": 11.838, "use": true, "cut": 150, "body": [0.0488, 0.7152], "note": 71.27, "why": "one soft pluck with a slow attack" },
+   { "file": "synapse-4.mp3", "start": 0, "anchor": 0.0692, "end": 0.8, "gain": 11.827, "use": true, "cut": 150, "body": [0.0692, 0.7014], "note": 69.11, "why": "one soft pluck with a slow attack" }
+  ]
+ },
+ "step": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.07,
+  "takes": [
+   { "file": "step-1.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "no step in it: only rumble at -45 dBFS" },
+   { "file": "step-2.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "replaced by 5-8: one tap, but 15 dB weaker, noise 43 dB under it (new takes: 68 or more), and a different body (77 Hz against 93 to 106), so it would stand out between them" },
+   { "file": "step-3.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "no step in it: a rustle at -47 dBFS" },
+   { "file": "step-4.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "replaced by 5-8: one tap, but 15 dB weaker, noise 48 dB under it, and a different body (57 Hz against 93 to 106), so it would stand out between them" },
+   { "file": "step-5.mp3", "start": 0.0182, "anchor": 0.0297, "end": 0.5526, "gain": 0.71101, "use": true, "cut": 45, "body": [0.0297, 0.2067], "why": "one soft thud with a short room tail" },
+   { "file": "step-6.mp3", "start": 0.0089, "anchor": 0.0203, "end": 0.5564, "gain": 0.78482, "use": true, "cut": 45, "body": [0.0203, 0.1813], "why": "one soft thud with a short room tail" },
+   { "file": "step-7.mp3", "start": 0.0086, "anchor": 0.0256, "end": 0.4469, "gain": 0.98351, "use": true, "cut": 45, "body": [0.0256, 0.2144], "why": "one soft thud with a short room tail" },
+   { "file": "step-8.mp3", "start": 0.0082, "anchor": 0.0225, "end": 0.4028, "gain": 0.67852, "use": true, "cut": 45, "body": [0.0225, 0.1398], "why": "one soft thud with a short room tail" }
+  ]
+ },
+ "fuse": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.12,
+  "takes": [
+   { "file": "fuse-1.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "replaced by 5-8: a pop 33 dB weaker whose attack is cut off by the start of the file" },
+   { "file": "fuse-2.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "no pop in it: only rumble at -46 dBFS" },
+   { "file": "fuse-3.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "a hiss and a bubble 12 dB above noise at -50 dBFS: too faint to lift" },
+   { "file": "fuse-4.mp3", "start": 0, "anchor": 0, "end": 0.48, "gain": 0, "use": false, "why": "no pop in it: only rumble at -46 dBFS" },
+   { "file": "fuse-5.mp3", "start": 0.0611, "anchor": 0.1074, "end": 0.3, "gain": 0.28619, "use": true, "cut": 80, "body": [0.1074, 0.2031], "why": "one wet bubble, rising; a small blip before it and droplets after 0.3 s are left out" },
+   { "file": "fuse-6.mp3", "start": 0.0259, "anchor": 0.0383, "end": 0.2192, "gain": 0.34409, "use": true, "cut": 80, "near": 4, "body": [0.0383, 0.1318], "why": "one wet bubble, rising, with a sharp front; droplets after 0.28 s are left out" },
+   { "file": "fuse-7.mp3", "start": 0.0603, "anchor": 0.1018, "end": 0.242, "gain": 0.25161, "use": true, "cut": 80, "near": 3.8, "body": [0.1018, 0.2395], "why": "one wet bubble, rising; a small blip before it and droplets after 0.24 s are left out" },
+   { "file": "fuse-8.mp3", "start": 0.158, "anchor": 0.2034, "end": 0.305, "gain": 0.32111, "use": true, "cut": 80, "body": [0.2034, 0.2672], "why": "one wet bubble, rising; small blips before it and droplets after 0.32 s are left out" }
+  ]
+ },
+ "bind": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.03,
+  "takes": [
+   { "file": "bind-1.mp3", "start": 0.496, "anchor": 0.5038, "end": 0.67, "gain": 9.8281, "use": true, "cut": 500, "near": 6, "body": [0.5038, 0.608], "why": "two glasses touching 45 ms apart, cut out of a take with nine clinks" },
+   { "file": "bind-2.mp3", "start": 0.476, "anchor": 0.4865, "end": 0.585, "gain": 17.366, "use": true, "cut": 500, "near": 6, "body": [0.4865, 0.5494], "why": "one glass touch, cut out of a take with ten clinks" },
+   { "file": "bind-3.mp3", "start": 0.578, "anchor": 0.5914, "end": 0.72, "gain": 7.2587, "use": true, "cut": 500, "body": [0.5914, 0.6304], "why": "one clear glass touch, cut out of a take with seven clinks; the best of the four" },
+   { "file": "bind-4.mp3", "start": 0.372, "anchor": 0.3819, "end": 0.51, "gain": 9.1789, "use": true, "cut": 500, "near": 8, "body": [0.3819, 0.4791], "why": "two glasses touching 50 ms apart, cut out of a take with nine clinks" }
+  ]
+ },
+ "contract": {
+  "align": "start",
+  "rule": "first",
+  "fit": "stretch",
+  "vary": 0.05,
+  "takes": [
+   { "file": "contract-1.mp3", "start": 0.1469, "anchor": 0.3819, "end": 1.9625, "gain": 4.4478, "use": true, "cut": 90, "fin": 0.03, "body": [0.3819, 1.8522], "why": "fibres creaking under a rising stretch" },
+   { "file": "contract-2.mp3", "start": 0.1767, "anchor": 0.428, "end": 1.9821, "gain": 3.8411, "use": true, "cut": 90, "fin": 0.03, "body": [0.428, 1.6437], "why": "fibres creaking under a rising stretch" },
+   { "file": "contract-3.mp3", "start": 0.2535, "anchor": 0.5535, "end": 2, "gain": 5.3992, "use": true, "cut": 90, "fin": 0.03, "body": [0.5535, 1.8381], "why": "fibres creaking under a rising stretch" },
+   { "file": "contract-4.mp3", "start": 0.1085, "anchor": 0.387, "end": 2, "gain": 4.5089, "use": true, "cut": 90, "fin": 0.03, "body": [0.387, 1.7023], "why": "fibres creaking under a rising stretch" }
+  ]
+ },
+ "clump": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.05,
+  "takes": [
+   { "file": "clump-1.mp3", "start": 0.1988, "anchor": 0.2208, "end": 0.8, "gain": 1.5374, "use": true, "cut": 30, "near": 6, "body": [0.2208, 0.356], "why": "one dull thud, complete" },
+   { "file": "clump-2.mp3", "start": 0, "anchor": 0.0059, "end": 0.766, "gain": 1.2253, "use": true, "cut": 30, "near": 6, "fin": 0.003, "body": [0.0059, 0.1782], "why": "one dull thud, starts right at the top of the file" },
+   { "file": "clump-3.mp3", "start": 0, "anchor": 0.0016, "end": 0.7761, "gain": 1.3026, "use": true, "cut": 30, "near": 6, "fin": 0.004, "body": [0.0016, 0.1379], "why": "one dull thud; the file starts inside its attack, softened with a 4 ms fade" },
+   { "file": "clump-4.mp3", "start": 0, "anchor": 0.0101, "end": 0.7341, "gain": 1.0383, "use": true, "cut": 30, "near": 6, "fin": 0.004, "body": [0.0101, 0.1538], "why": "one dull thud; the file starts inside its attack, softened with a 4 ms fade" }
+  ]
+ },
+ "stall": {
+  "align": "start",
+  "rule": "first",
+  "fit": "stretch",
+  "vary": 0.04,
+  "takes": [
+   { "file": "stall-1.mp3", "start": 0.0795, "anchor": 0.3795, "end": 2.2, "gain": 8.5777, "use": true, "cut": 45, "fin": 0.03, "body": [0.3795, 2.0613], "why": "a groan that runs down" },
+   { "file": "stall-2.mp3", "start": 0.0122, "anchor": 0.1633, "end": 2.2, "gain": 8.8481, "use": true, "cut": 45, "fin": 0.03, "body": [0.1633, 1.7272], "why": "a groan that runs down" },
+   { "file": "stall-3.mp3", "start": 0.018, "anchor": 0.2229, "end": 2.2, "gain": 7.1319, "use": true, "cut": 45, "fin": 0.03, "body": [0.2229, 2.069], "why": "a groan that runs down" },
+   { "file": "stall-4.mp3", "start": 0.0155, "anchor": 0.1881, "end": 2.2, "gain": 7.0289, "use": true, "cut": 45, "fin": 0.03, "body": [0.1881, 1.996], "why": "a groan that runs down" }
+  ]
+ },
+ "release": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.05,
+  "takes": [
+   { "file": "release-1.mp3", "start": 0, "anchor": 0, "end": 1.36, "gain": 0, "use": false, "why": "replaced by 5-8: a peel at least 23 dB weaker that only gets louder and stops dead; it had to be lifted 31 to 37 dB and reshaped" },
+   { "file": "release-2.mp3", "start": 0, "anchor": 0, "end": 1.36, "gain": 0, "use": false, "why": "replaced by 5-8: a peel at least 23 dB weaker that only gets louder and stops dead; it had to be lifted 31 to 37 dB and reshaped" },
+   { "file": "release-3.mp3", "start": 0, "anchor": 0, "end": 1.36, "gain": 0, "use": false, "why": "replaced by 5-8: a peel at least 23 dB weaker that only gets louder and stops dead; it had to be lifted 31 to 37 dB and reshaped" },
+   { "file": "release-4.mp3", "start": 0, "anchor": 0, "end": 1.36, "gain": 0, "use": false, "why": "replaced by 5-8: a peel at least 23 dB weaker that only gets louder and stops dead; it had to be lifted 31 to 37 dB and reshaped" },
+   { "file": "release-5.mp3", "start": 1.5141, "anchor": 1.5806, "end": 1.722, "gain": 0.64852, "use": true, "cut": 120, "fin": 0.05, "body": [1.5806, 1.6017], "why": "a faint peel, then one wet pop: the pop is the hit" },
+   { "file": "release-6.mp3", "start": 1.362, "anchor": 1.3768, "end": 1.428, "gain": 0.63648, "use": true, "cut": 120, "fin": 0.006, "body": [1.3768, 1.4086], "why": "the main pop of a take with four; a click 26 ms before it and a second burst 60 ms after it are left out" },
+   { "file": "release-7.mp3", "start": 1.0397, "anchor": 1.4937, "end": 1.75, "gain": 2.3846, "use": true, "cut": 120, "fin": 0.25, "body": [1.4937, 1.5611], "why": "an audible peel of half a second that tears off: the tear is the hit; quieter in the file than the others (-19 dBFS)" },
+   { "file": "release-8.mp3", "start": 1.5973, "anchor": 1.6257, "end": 1.7429, "gain": 1.0725, "use": true, "cut": 120, "fin": 0.05, "body": [1.6257, 1.6598], "why": "a faint peel, then one wet pop: the pop is the hit" }
+  ]
+ },
+ "grow": {
+  "align": "start",
+  "rule": "first",
+  "fit": "stretch",
+  "vary": 0,
+  "takes": [
+   { "file": "grow-1.mp3", "start": 0.4712, "anchor": 0.7712, "end": 3.3281, "gain": 1.1337, "use": true, "cut": 150, "fin": 0.03, "body": [0.7712, 2.8423], "note": 99.1, "why": "one smooth rise and fall" },
+   { "file": "grow-2.mp3", "start": 0.536, "anchor": 0.836, "end": 3.329, "gain": 0.76373, "use": true, "cut": 150, "fin": 0.03, "body": [0.836, 2.7771], "note": 108, "why": "one smooth rise and fall" },
+   { "file": "grow-3.mp3", "start": 0.5363, "anchor": 0.8363, "end": 3.3526, "gain": 1.3321, "use": true, "cut": 150, "fin": 0.03, "body": [0.8363, 2.5912], "note": 71.85, "why": "one smooth rise and fall" },
+   { "file": "grow-4.mp3", "start": 0.3589, "anchor": 0.6589, "end": 3.5908, "gain": 1.4257, "use": true, "cut": 150, "fin": 0.03, "body": [0.6589, 2.9326], "note": 82.03, "why": "one smooth rise and fall" }
+  ]
+ },
+ "fade": {
+  "align": "start",
+  "rule": "first",
+  "fit": "stretch",
+  "vary": 0,
+  "takes": [
+   { "file": "fade-1.mp3", "start": 0.2722, "anchor": 0.308, "end": 2.9055, "gain": 2.6537, "use": true, "cut": 28, "fin": 0.03, "body": [0.308, 2.2208], "why": "one clean falling tone" },
+   { "file": "fade-2.mp3", "start": 0, "anchor": 0, "end": 3, "gain": 0, "use": false, "why": "the wave breaks at 1.01 s: a phase jump that is heard as a tick" },
+   { "file": "fade-3.mp3", "start": 0.2887, "anchor": 0.3458, "end": 2.9544, "gain": 1.562, "use": true, "cut": 28, "fin": 0.03, "body": [0.3458, 2.3006], "why": "one clean falling tone" },
+   { "file": "fade-4.mp3", "start": 0.2266, "anchor": 0.3377, "end": 2.7351, "gain": 1.6875, "use": true, "cut": 28, "fin": 0.03, "body": [0.3377, 2.0835], "why": "one clean falling tone" }
+  ]
+ },
+ "twitch": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "cut",
+  "vary": 0.08,
+  "takes": [
+   { "file": "twitch-1.mp3", "start": 0.0465, "anchor": 0.0831, "end": 0.6, "gain": 14.369, "use": true, "cut": 60, "near": 9, "body": [0.0831, 0.5154], "why": "a flutter of 7 to 10 beats by design; synced on the first strong one" },
+   { "file": "twitch-2.mp3", "start": 0.04, "anchor": 0.1223, "end": 0.6, "gain": 13.158, "use": true, "cut": 60, "near": 9, "body": [0.1223, 0.5247], "why": "a flutter of 7 to 10 beats by design; synced on the first strong one" },
+   { "file": "twitch-3.mp3", "start": 0.0672, "anchor": 0.0863, "end": 0.6, "gain": 11.416, "use": true, "cut": 60, "near": 9, "body": [0.0863, 0.4831], "why": "a flutter of 7 to 10 beats by design; synced on the first strong one" },
+   { "file": "twitch-4.mp3", "start": 0.0654, "anchor": 0.1725, "end": 0.6, "gain": 13.176, "use": true, "cut": 60, "near": 9, "body": [0.1725, 0.5132], "why": "a flutter of 7 to 10 beats by design; synced on the first strong one" }
+  ]
+ },
+ "heartbeat": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "pair",
+  "dur": 0.29,
+  "second": 0.62,
+  "vary": 0,
+  "takes": [
+   { "file": "heartbeat-1.mp3", "start": 0.0001, "anchor": 0.0274, "end": 1.1672, "gain": 0.69077, "use": true, "cut": 28, "body": [0.0274, 0.1572], "why": "a single thump, not a lub-dub: the player adds the second beat" },
+   { "file": "heartbeat-2.mp3", "start": 0.0106, "anchor": 0.0206, "end": 0.37, "gain": 0.5737, "use": true, "cut": 28, "body": [0.0206, 0.1249], "flip": true, "why": "a thump and a second one 24 dB down, which is trimmed: the player adds the second beat" },
+   { "file": "heartbeat-3.mp3", "start": 0, "anchor": 0.002, "end": 1.095, "gain": 0.88625, "use": true, "cut": 28, "fin": 0.004, "body": [0.002, 0.0914], "why": "a single thump; the file starts inside its attack, softened with a 4 ms fade: the player adds the second beat" },
+   { "file": "heartbeat-4.mp3", "start": 0.2213, "anchor": 0.2455, "end": 1.159, "gain": 0.78049, "use": true, "cut": 28, "body": [0.2455, 0.3886], "why": "a single thump: the player adds the second beat" }
+  ]
+ },
+ "title": {
+  "align": "onset",
+  "rule": "attack",
+  "fit": "stretch",
+  "vary": 0,
+  "takes": [
+   { "file": "title-1.mp3", "start": 0.2547, "anchor": 0.2695, "end": 3.0763, "gain": 1.4212, "use": true, "cut": 60, "near": 5, "body": [0.2695, 2.301], "flip": true, "note": 60.15, "why": "one bell-like tone with a long clean tail" },
+   { "file": "title-2.mp3", "start": 0.252, "anchor": 0.2952, "end": 3.2746, "gain": 2.0704, "use": true, "cut": 60, "near": 5, "body": [0.2952, 2.1146], "note": 53.98, "why": "one bell-like tone with a long clean tail" },
+   { "file": "title-3.mp3", "start": 0.1631, "anchor": 0.1868, "end": 3.3968, "gain": 0.40947, "use": true, "cut": 60, "near": 5, "body": [0.1868, 2.2179], "note": 52.06, "why": "one bell-like tone with a long clean tail" },
+   { "file": "title-4.mp3", "start": 0.2396, "anchor": 0.2667, "end": 3.4513, "gain": 2.277, "use": true, "cut": 60, "near": 5, "body": [0.2667, 2.0175], "flip": true, "note": 53.98, "why": "one bell-like tone with a long clean tail" }
+  ]
+ },
+ "swell": {
+  "align": "peak",
+  "rule": "crest",
+  "fit": "rise",
+  "lead": 1,
+  "dur": 2,
+  "vary": 0.03,
+  "takes": [
+   { "file": "swell-1.mp3", "start": 0.1924, "anchor": 1.1624, "end": 1.8837, "gain": 2.2619, "use": true, "cut": 120, "fin": 0.03, "body": [0.3514, 1.6427], "why": "one breath that rises and falls" },
+   { "file": "swell-2.mp3", "start": 0.2587, "anchor": 1.1949, "end": 2.0294, "gain": 3.1266, "use": true, "cut": 120, "fin": 0.03, "body": [0.3233, 1.6894], "why": "one breath that rises and falls" },
+   { "file": "swell-3.mp3", "start": 0.3337, "anchor": 1.2275, "end": 2.1648, "gain": 3.9708, "use": true, "cut": 120, "fin": 0.03, "body": [0.4999, 1.894], "why": "one breath that rises and falls" },
+   { "file": "swell-4.mp3", "start": 0.2262, "anchor": 1.2249, "end": 2.0691, "gain": 1.9062, "use": true, "cut": 120, "fin": 0.03, "body": [0.4102, 1.6991], "why": "one breath that rises and falls" }
+  ]
+ },
+ "drop": {
+  "align": "start",
+  "rule": "first",
+  "fit": "stretch",
+  "vary": 0.03,
+  "takes": [
+   { "file": "drop-1.mp3", "start": 0.1422, "anchor": 0.163, "end": 2.2342, "gain": 1.1911, "use": true, "cut": 24, "fin": 0.03, "body": [0.163, 2.0367], "why": "one falling sub tone, complete" },
+   { "file": "drop-2.mp3", "start": 0, "anchor": 0, "end": 2.3059, "gain": 0.93832, "use": true, "cut": 24, "fin": 0.012, "body": [0, 2.0099], "why": "one falling sub tone; the file starts inside it, softened with a 12 ms fade" },
+   { "file": "drop-3.mp3", "start": 0.1771, "anchor": 0.1863, "end": 2.3869, "gain": 0.88876, "use": true, "cut": 24, "fin": 0.03, "body": [0.1863, 2.3299], "why": "one falling sub tone; left and right drift out of phase around 1.1 s" },
+   { "file": "drop-4.mp3", "start": 0.1019, "anchor": 0.1235, "end": 2.322, "gain": 1.9822, "use": true, "cut": 24, "fin": 0.03, "body": [0.1235, 2.1674], "why": "one falling sub tone that builds slowly" }
+  ]
+ },
+ "shimmer": {
+  "align": "start",
+  "rule": "first",
+  "fit": "stretch",
+  "vary": 0.02,
+  "takes": [
+   { "file": "shimmer-1.mp3", "start": 0.0733, "anchor": 0.1915, "end": 1.9988, "gain": 3.2833, "use": true, "cut": 1500, "fin": 0.03, "body": [0.1915, 1.6265], "why": "one smooth shimmer" },
+   { "file": "shimmer-2.mp3", "start": 0.0512, "anchor": 0.1594, "end": 2, "gain": 2.6325, "use": true, "cut": 1500, "fin": 0.03, "body": [0.1594, 1.7302], "why": "one smooth shimmer" },
+   { "file": "shimmer-3.mp3", "start": 0.0445, "anchor": 0.1388, "end": 2, "gain": 3.6041, "use": true, "cut": 1500, "fin": 0.03, "body": [0.1388, 1.5938], "why": "one smooth shimmer" },
+   { "file": "shimmer-4.mp3", "start": 0.0882, "anchor": 0.176, "end": 2, "gain": 1.52, "use": true, "cut": 1500, "fin": 0.03, "body": [0.176, 1.5931], "why": "one smooth shimmer" }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schema": "soma.trajectory-index/1",
+ "trajectories": [
+  {
+   "id": "conduction-dying-back",
+   "title": "A pulse along an axon whose far end is gone",
+   "kind": "ode",
+   "file": "conduction-dying-back.json",
+   "timeUnit": "ms"
+  },
+  {
+   "id": "conduction-healthy",
+   "title": "A pulse along a healthy axon",
+   "kind": "ode",
+   "file": "conduction-healthy.json",
+   "timeUnit": "ms"
+  },
+  {
+   "id": "junction-failing",
+   "title": "A contact with too little release",
+   "kind": "ode",
+   "file": "junction-failing.json",
+   "timeUnit": "ms"
+  },
+  {
+   "id": "junction-healthy",
+   "title": "A healthy nerve-muscle contact",
+   "kind": "ode",
+   "file": "junction-healthy.json",
+   "timeUnit": "ms"
+  },
+  {
+   "id": "motor-unit-fast",
+   "title": "A hand muscle, fast loss",
+   "kind": "ode",
+   "file": "motor-unit-fast.json",
+   "timeUnit": "months"
+  },
+  {
+   "id": "motor-unit-middle",
+   "title": "A hand muscle, middle loss",
+   "kind": "ode",
+   "file": "motor-unit-middle.json",
+   "timeUnit": "months"
+  },
+  {
+   "id": "motor-unit-slow",
+   "title": "A hand muscle, slow loss",
+   "kind": "ode",
+   "file": "motor-unit-slow.json",
+   "timeUnit": "months"
+  }
+ ]
+}

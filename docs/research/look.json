@@ -1,0 +1,483 @@
+{
+ "direction": "NAME: \"STAIN ATLAS: follow the gold\".\n\nIDEA. Every depth has its own stain. Each scale takes its colour world from a real stain or imaging tradition used at that scale, so every step of the dive is a colour event. No background is black. The film also changes key: warm mid-key body, saturated blue cord, magenta neuron, green axon, dark ultraviolet synapse, then a pale high-key histology slide for muscle. The old versions were near-monochrome teal on black; this is the opposite.\n\nCOLOUR LAWS\n1. MARIGOLD is always the lower motor neuron (LMN): nerve in the body, cell in the ventral horn, axon, terminal. The viewer follows one colour from body to synapse.\n2. AQUA is always the message: action potential, then acetylcholine, then the muscle's activation. The message keeps its colour when it goes from electrical to chemical.\n3. ACID CHARTREUSE (OKLCH hue ~117) appears only as aggregated TDP-43. Nothing healthy uses hue 100-125 at high chroma. Its first appearance has to feel wrong.\n4. Upper motor neurons are violet, the best-separated pairing with gold in every colour-vision simulation I ran.\n5. Healthy TDP-43 is orchid and fills the nucleus. In ALS the nucleus empties to slate and chartreuse clumps sit in the cytoplasm. Position AND colour change.\n\nSTYLE RAMP: \"the deeper we go, the more drawn it gets\". Body to axon is soft-lit translucent wax and jelly. From the synapse down, materials blend toward flat two-tone pigment with thin ink edges (uFlat 0 to .6, uInk 0 to 1.2 px), after Goodsell. Reason: molecules are smaller than the wavelength of light, so they have no photographable colour, and drawing them is the honest choice. Ink is the local hue darkened, never black.\n\nLIGHT. Soft warm key from upper left with per-channel wrap. A strong back light behind the subject drives translucency. The rim uses the world's complement. Ambient is sampled from the world gradient at 45% chroma, so shadows are coloured without staining the hero.\n\nDEPTH, four stacked cues: fog in the world's own gradient (starting just in front of the focus plane), bokeh, value (foreground lighter and more saturated), and AO plus curvature for contact. Keep empty space around the hero; XVIVO deliberately decluttered The Inner Life of the Cell.\n\nHOW DISEASE READS. A MATERIAL change on every channel, never a red tint: chroma drops to ash-mauve, translucency -80%, wet becomes chalky (roughness to .85, spec -85%), surface pitting x3.5, rim dies, signal stops at the living edge. The world changes \"weather\" too: lower chroma, hue pulled toward violet, more fog, cooler key. A front uniform moves the change through tissue.\n\nWHAT I TESTED. I built a WebGL2 harness and rendered it in headless Edge (ANGLE/D3D11, RTX A4500). All 16 programs compile and link. A contact sheet of all seven scales, plus ALS states for neuron, muscle and soma, was rendered and corrected over several passes. The working code is not part of this project (glsl.js shaders, mesh.js meshing, app.js renderer and scenes, pal.py palette and statistics, sheet.png result, run.sh rebuild).\nNOT rendered, compiled only: saltatory mode 4 and the TEM filter. Not rendered at all: the L4_nmj_als world. The dive was checked numerically and as portal stills, not as motion. The body is capsule placeholder geometry. Nothing was tested on Firefox, Mac, mobile or integrated GPUs.\n\nBIOLOGY TO KEEP TRUE (showcase, but not wrong)\nAccording to PubMed:\n- Slater 2017 (https://doi.org/10.3390/ijms18102183): boutons 1-5 um, vesicles ~50 nm, cleft 50-100 nm, receptors ~10,000/um2 at the fold crests with sodium channels in the depths. So the cleft is only 1-2 vesicles wide.\n- Lepine 2022 (https://doi.org/10.1186/s40035-022-00331-z): TDP-43 aggregates in >95% of ALS cases; dying-back versus dying-forward is still debated.\n- Yabata 2023 (https://doi.org/10.3390/ijms241512176): nuclear TDP-43 absent in 84% of inclusion-bearing LMNs.\n- Fischer 2004 (https://doi.org/10.1016/j.expneurol.2003.10.004): in SOD1 G93A mice 40% of end-plates were denervated at day 47, before ventral root or cell body loss; one human case fitted. Good support for a distal-first shot, but say \"in this model\" or \"one leading idea\".\nNINDS (https://www.ninds.nih.gov/health-information/disorders/amyotrophic-lateral-sclerosis-als): motor neurons in brain and spinal cord degenerate; muscles weaken, twitch and waste; no cure.\n\nLOOK SOURCES READ: Drew Berry interview (https://clotmag.com/biomedia/drew-berry-molecular-visual-appeal: pink healthy, cold blue dead, yellow-green sick); Goodsell 2016, Cellular Landscapes in Watercolor (flat colour, outlines last); Chameleon, PMC5370176 (hue = identity per zoom level, chroma = focus); PMC9377702 (warm, light, saturated colours advance). Search excerpts only, not opened in full: XVIVO Inner Life case study, Random42/Unity (custom SSS using a mesh thickness texture), Arcadia Science identity. I found no usable source on Nanobotmodels' look, so nothing here is attributed to them.",
+ "palette": [
+  {
+   "role": "Lower motor neuron, healthy (HERO)",
+   "hex": "#FBBC03",
+   "why": "Marigold, OKLCH .83/.17/84. Reserved for the LMN at every scale. Pushed yellow on purpose: lighting and fog pull it toward orange (measured hue 66 in shade)."
+  },
+  {
+   "role": "LMN subsurface",
+   "hex": "#E87F07",
+   "why": "Transmission colour. Amber, not red, or thick parts stop reading as gold."
+  },
+  {
+   "role": "LMN, ALS",
+   "hex": "#847487",
+   "why": "Ash-mauve. OKLab distance from healthy .315 normal, .325 deutan, .292 protan."
+  },
+  {
+   "role": "LMN subsurface, ALS",
+   "hex": "#504860",
+   "why": "Dead interior: little light comes through."
+  },
+  {
+   "role": "Signal core (action potential)",
+   "hex": "#D5FFFE",
+   "why": "Near-white aqua for the hottest centre."
+  },
+  {
+   "role": "Signal halo / uSig",
+   "hex": "#12E3E3",
+   "why": "The message colour. Must REPLACE the gold under it; adding aqua to gold gives mint."
+  },
+  {
+   "role": "Acetylcholine",
+   "hex": "#4DECE4",
+   "why": "Same aqua family: the message has become chemical."
+  },
+  {
+   "role": "Acetylcholine receptor, closed",
+   "hex": "#FD3AB3",
+   "why": "Hot pink on the fold crests, complements the aqua transmitter."
+  },
+  {
+   "role": "Acetylcholine receptor, open",
+   "hex": "#FEADDB",
+   "why": "Lightens when bound: a value change, so it survives colour blindness."
+  },
+  {
+   "role": "Receptor, denervated",
+   "hex": "#5C3B55",
+   "why": "Same receptor with no input: dark and dull."
+  },
+  {
+   "role": "Myelin",
+   "hex": "#DBDFFE",
+   "why": "Pearl periwinkle; links to the blue myelin stain of the cord world."
+  },
+  {
+   "role": "Myelin subsurface",
+   "hex": "#7D85F2",
+   "why": "Blue-violet depth in the sheath."
+  },
+  {
+   "role": "Myelin, ALS",
+   "hex": "#A6A2B0",
+   "why": "Dull, for secondary loss around a dying axon. ALS is not a primary myelin disease; keep this subtle."
+  },
+  {
+   "role": "Schwann cell",
+   "hex": "#7577E3",
+   "why": "Same family as myelin, because peripheral myelin IS Schwann cell membrane."
+  },
+  {
+   "role": "Upper motor neuron / corticospinal input",
+   "hex": "#7550EB",
+   "why": "Violet. Distance from gold .468 / .472 / .429, the best pair in the set."
+  },
+  {
+   "role": "Grey matter",
+   "hex": "#E28DAE",
+   "why": "Pink butterfly; makes the gold cells pop."
+  },
+  {
+   "role": "White matter",
+   "hex": "#6D9DF5",
+   "why": "Luxol fast blue stains myelin blue, so white matter is blue here."
+  },
+  {
+   "role": "Nucleus envelope",
+   "hex": "#7B3CBA",
+   "why": "Cresyl-violet idea."
+  },
+  {
+   "role": "Nucleolus",
+   "hex": "#EC5CD3",
+   "why": "Single bright landmark; still visible when the nucleus empties."
+  },
+  {
+   "role": "TDP-43, healthy (nuclear)",
+   "hex": "#CE88F7",
+   "why": "Orchid crowd filling the nucleus."
+  },
+  {
+   "role": "TDP-43, aggregated (RESERVED)",
+   "hex": "#D3EA1E",
+   "why": "Acid chartreuse. Used for nothing else in the film."
+  },
+  {
+   "role": "Nucleus, ALS (emptied)",
+   "hex": "#716F82",
+   "why": "Slate shell: absence made visible."
+  },
+  {
+   "role": "Mitochondrion",
+   "hex": "#F75F4C",
+   "why": "Warm coral."
+  },
+  {
+   "role": "Mitochondrion, ALS",
+   "hex": "#B8A98B",
+   "why": "Drained tan. Weak for deutan (.079), so also swell and round it."
+  },
+  {
+   "role": "Microtubule",
+   "hex": "#91DEBC",
+   "why": "Mint rails; low chroma so they stay background."
+  },
+  {
+   "role": "Neurofilament",
+   "hex": "#E09865",
+   "why": "Quiet clay filler for the axon and soma."
+  },
+  {
+   "role": "Transport cargo",
+   "hex": "#FD7933",
+   "why": "Orange parcels on mint rails; stalls in ALS."
+  },
+  {
+   "role": "Synaptic vesicle",
+   "hex": "#FDE0B9",
+   "why": "Cream shell; give it an aqua core so fusion releases the message colour."
+  },
+  {
+   "role": "Astrocyte",
+   "hex": "#3D84EA",
+   "why": "Cool supporting cast, separates from gold."
+  },
+  {
+   "role": "Microglia, resting",
+   "hex": "#3BB5A1",
+   "why": "Teal, calm."
+  },
+  {
+   "role": "Microglia, reactive",
+   "hex": "#EC5900",
+   "why": "Turns ember; also change shape (arms retract) because deutan distance is only .150."
+  },
+  {
+   "role": "Muscle fibre, healthy",
+   "hex": "#D01A31",
+   "why": "Deep red against the pale slide world."
+  },
+  {
+   "role": "Muscle subsurface",
+   "hex": "#C50516",
+   "why": "Keeps thick fibres red, not brown."
+  },
+  {
+   "role": "Muscle fibre, denervated",
+   "hex": "#BBA6B9",
+   "why": "Lighter AND greyer than healthy: .276 / .215 / .314. Also shrink to ~.52 radius and make angular."
+  },
+  {
+   "role": "Actin / I band",
+   "hex": "#FE9B98",
+   "why": "Light band of the sarcomere."
+  },
+  {
+   "role": "Myosin / A band",
+   "hex": "#A4083C",
+   "why": "Dark band of the sarcomere."
+  },
+  {
+   "role": "Z disc",
+   "hex": "#F5E7C3",
+   "why": "Fine pale divider for close-ups."
+  },
+  {
+   "role": "Bone",
+   "hex": "#F4E6CA",
+   "why": "Warm ivory, quiet."
+  },
+  {
+   "role": "Skin shell",
+   "hex": "#EEB59C",
+   "why": "Glassy body silhouette at tau .11."
+  },
+  {
+   "role": "Blood vessel",
+   "hex": "#E62D28",
+   "why": "Secondary; use sparingly, it competes with muscle."
+  },
+  {
+   "role": "WORLD L0 body, horizon",
+   "hex": "#FCA864",
+   "why": "Persimmon studio: warm, human, approachable."
+  },
+  {
+   "role": "WORLD L0 body, mid",
+   "hex": "#AC3037",
+   "why": "Brick transition."
+  },
+  {
+   "role": "WORLD L0 body, deep",
+   "hex": "#430E30",
+   "why": "Wine shadow instead of black."
+  },
+  {
+   "role": "WORLD L1 spinal cord, horizon",
+   "hex": "#4885DF",
+   "why": "Kluver-Barrera / Luxol blue."
+  },
+  {
+   "role": "WORLD L1 spinal cord, mid",
+   "hex": "#2D36A1",
+   "why": "Ultramarine."
+  },
+  {
+   "role": "WORLD L1 spinal cord, deep",
+   "hex": "#1E0F50",
+   "why": "Indigo floor."
+  },
+  {
+   "role": "WORLD L2 neuron, horizon",
+   "hex": "#C13480",
+   "why": "Madder magenta: the richest setting for gold."
+  },
+  {
+   "role": "WORLD L2 neuron, mid",
+   "hex": "#6E1361",
+   "why": "Plum."
+  },
+  {
+   "role": "WORLD L2 neuron, deep",
+   "hex": "#2B0635",
+   "why": "Aubergine floor."
+  },
+  {
+   "role": "WORLD L2 neuron ALS, horizon",
+   "hex": "#9F84BF",
+   "why": "Weather change: chroma falls, haze rises."
+  },
+  {
+   "role": "WORLD L2 neuron ALS, mid",
+   "hex": "#4D4084",
+   "why": "Cold violet."
+  },
+  {
+   "role": "WORLD L2 neuron ALS, deep",
+   "hex": "#161641",
+   "why": "Night blue."
+  },
+  {
+   "role": "WORLD L3 axon, horizon",
+   "hex": "#57BC8A",
+   "why": "Malachite green, a hard turn from magenta."
+  },
+  {
+   "role": "WORLD L3 axon, mid",
+   "hex": "#046B55",
+   "why": "Deep green."
+  },
+  {
+   "role": "WORLD L3 axon, deep",
+   "hex": "#002A2B",
+   "why": "Green-black, still chromatic."
+  },
+  {
+   "role": "WORLD L4 NMJ, horizon",
+   "hex": "#6C4BCC",
+   "why": "Ultraviolet fluorescence-microscope feel; darkest world, so aqua release glows."
+  },
+  {
+   "role": "WORLD L4 NMJ, mid",
+   "hex": "#35198A",
+   "why": "Violet."
+  },
+  {
+   "role": "WORLD L4 NMJ, deep",
+   "hex": "#130739",
+   "why": "UV floor."
+  },
+  {
+   "role": "WORLD L4 NMJ ALS, horizon",
+   "hex": "#5886A6",
+   "why": "Lamp switched off: steel blue. Not rendered yet."
+  },
+  {
+   "role": "WORLD L4 NMJ ALS, mid",
+   "hex": "#2A4072",
+   "why": "Not rendered yet."
+  },
+  {
+   "role": "WORLD L4 NMJ ALS, deep",
+   "hex": "#141433",
+   "why": "Not rendered yet."
+  },
+  {
+   "role": "WORLD L5 muscle, horizon",
+   "hex": "#F8E9D2",
+   "why": "High-key slide cream: the film's one bright room."
+  },
+  {
+   "role": "WORLD L5 muscle, mid",
+   "hex": "#84CBDC",
+   "why": "Clean slide cyan, complement of muscle red."
+  },
+  {
+   "role": "WORLD L5 muscle, deep",
+   "hex": "#1C719A",
+   "why": "Glass-edge blue."
+  },
+  {
+   "role": "WORLD L6 soma interior, horizon",
+   "hex": "#EDB345",
+   "why": "Honey: we are inside the gold cell."
+  },
+  {
+   "role": "WORLD L6 soma interior, mid",
+   "hex": "#AA5910",
+   "why": "Amber."
+  },
+  {
+   "role": "WORLD L6 soma interior, deep",
+   "hex": "#581D0F",
+   "why": "Burnt sienna."
+  },
+  {
+   "role": "WORLD L6 soma ALS, horizon",
+   "hex": "#BB97B7",
+   "why": "Honey curdles to mauve; violet is near-complementary to chartreuse, so aggregates scream."
+  },
+  {
+   "role": "WORLD L6 soma ALS, mid",
+   "hex": "#715685",
+   "why": "Bruise violet."
+  },
+  {
+   "role": "WORLD L6 soma ALS, deep",
+   "hex": "#281F45",
+   "why": "Cold floor."
+  }
+ ],
+ "techniques": [
+  {
+   "name": "01 Shared GLSL: OKLab, analytic-derivative noise, bump",
+   "cost": "fbm = 4 gradient-noise calls per pixel. Rendered.",
+   "recipe": "All colours are uploaded as LINEAR sRGB; worlds are uploaded as OKLab. Prefix every shader with `#version 300 es / precision highp float; precision highp int; precision highp sampler2D;`.\n```glsl\nvec3 toOk(vec3 c){ c=max(c,0.);\n vec3 l=vec3(dot(c,vec3(.4122214708,.5363325363,.0514459929)),dot(c,vec3(.2119034982,.6806995451,.1073969566)),dot(c,vec3(.0883024619,.2817188376,.6299787005)));\n l=pow(l,vec3(1./3.));\n return vec3(dot(l,vec3(.2104542553,.7936177850,-.0040720468)),dot(l,vec3(1.9779984951,-2.4285922050,.4505937099)),dot(l,vec3(.0259040371,.7827717662,-.8086757660)));}\nvec3 fromOk(vec3 o){\n vec3 l=vec3(o.x+.3963377774*o.y+.2158037573*o.z,o.x-.1055613458*o.y-.0638541728*o.z,o.x-.0894841775*o.y-1.2914855480*o.z); l=l*l*l;\n return vec3(dot(l,vec3(4.0767416621,-3.3077115913,.2309699292)),dot(l,vec3(-1.2684380046,2.6097574011,-.3413193965)),dot(l,vec3(-.0041960863,-.7034186147,1.7076147010)));}\nvec3 okMix(vec3 a,vec3 b,float t){return max(fromOk(mix(toOk(a),toOk(b),t)),0.);}\n\nvec3 h33(vec3 p){uvec3 q=uvec3(ivec3(floor(p)))*uvec3(1597334673u,3812015801u,2798796415u);uint n=q.x^q.y^q.z;return vec3(uvec3(n,n*16807u,n*48271u)*uvec3(1597334673u,3812015801u,2798796415u))*(2./4294967295.)-1.;}\n// .x value, .yzw exact gradient\nvec4 gnoise(vec3 x){vec3 i=floor(x),f=x-i,u=f*f*f*(f*(f*6.-15.)+10.),du=30.*f*f*(f*(f-2.)+1.);\n vec3 ga=h33(i),gb=h33(i+vec3(1,0,0)),gc=h33(i+vec3(0,1,0)),gd=h33(i+vec3(1,1,0)),ge=h33(i+vec3(0,0,1)),gf=h33(i+vec3(1,0,1)),gg=h33(i+vec3(0,1,1)),gh=h33(i+vec3(1));\n float a=dot(ga,f),b=dot(gb,f-vec3(1,0,0)),c=dot(gc,f-vec3(0,1,0)),d=dot(gd,f-vec3(1,1,0)),e=dot(ge,f-vec3(0,0,1)),F=dot(gf,f-vec3(1,0,1)),g=dot(gg,f-vec3(0,1,1)),h=dot(gh,f-vec3(1));\n float k0=a,k1=b-a,k2=c-a,k3=e-a,k4=a-b-c+d,k5=a-c-e+g,k6=a-b-e+F,k7=-a+b+c-d+e-F-g+h;\n return vec4(k0+u.x*k1+u.y*k2+u.z*k3+u.x*u.y*k4+u.y*u.z*k5+u.z*u.x*k6+u.x*u.y*u.z*k7,\n  ga+u.x*(gb-ga)+u.y*(gc-ga)+u.z*(ge-ga)+u.x*u.y*(ga-gb-gc+gd)+u.y*u.z*(ga-gc-ge+gg)+u.z*u.x*(ga-gb-ge+gf)+u.x*u.y*u.z*(-ga+gb+gc-gd+ge-gf-gg+gh)\n  +du*(vec3(k1,k2,k3)+u.yzx*vec3(k4,k5,k6)+u.zxy*vec3(k6,k4,k5)+u.yzx*u.zxy*k7));}\nvec4 fbm(vec3 p){vec4 s=vec4(0);float a=.5,f=1.;for(int i=0;i<4;i++){vec4 n=gnoise(p*f);s.x+=a*n.x;s.yzw+=a*f*n.yzw;a*=.5;f*=2.03;}return s;}\nvec3 bump(vec3 N,vec3 g,float s){return normalize(N-s*(g-dot(g,N)*N));}\n```\nOne fbm call yields height AND normal, no finite differences and no UVs. Use object-space position so the texture sticks: `vec4 n=fbm(vO*3.5); N=bump(N,mat3(uV)*n.yzw,.10);`"
+  },
+  {
+   "name": "02 Frame graph and per-world presets",
+   "cost": "1080p x64 accumulated frames, two runs each: neuron 68-71 ms, cord 379 ms, NMJ 411-412 ms on an RTX A4500. 60 s at 60 fps at the slowest figure is about 25 min of GPU time, before readback and encoding.",
+   "recipe": "Extensions: EXT_color_buffer_float is required; EXT_float_blend is needed to blend into 32F (accumulation, thickness); OES_draw_buffers_indexed is not needed.\n```\nG  MRT RGBA16F HDR colour | RGBA16F view normal.xyz + linear depth.w (0 = sky) | RGBA8 (id, illness, emissive) + DEPTH24\n1 opaque: surfFS meshes, impostors (depth write on)\n2 membranes: WBOIT into acc RGBA16F + weight RGBA16F, sharing the SAME depth texture, depthMask(false)\n3 AO + signed curvature -> RG\n4 composite: AO tint, curvature, ink, fog, backdrop, WBOIT resolve -> HDR colour + linear ray distance\n5 gather DOF (interactive only)\n6 add to RGBA32F accumulator with weight 1/N; repeat 1-6 for N subsamples\n7 bloom chain -> tone map -> OETF -> dither -> canvas\n```\nMRT 0 and 1 must use NEAREST for the normal/depth target. Camera: view space, -z forward, subject about 1 unit wide, near .05, far 80.\n\nPresets I rendered (world | fog | focus | ink | aoR | rim linear RGB):\n```\nL0 body    .05 1.75 0   .06 (.75,.55,1.0)  back (1.4,1.1,.9)\nL1 cord    .06 2.95 0   .20 (.95,.50,.85)\nL2 neuron  .07 3.9  0   .35 (.75,.35,.85)  key (1.05,.97,.84) back (1.7,1.4,1.1)\nL2 ALS     .07 3.9  0   .35 (.35,.45,.85)  key (.80,.86,.84)  back (1.0,.95,1.1)\nL3 axon    .085 3.4 0   .35 (.40,.55,1.0)\nL4 NMJ     .05 3.5  1.2 .20 (.95,.45,1.0)\nL5 muscle  .02 6.2  0   .35 (.55,.75,.95)  uAmb .42 (bright world: cut ambient or it washes out)\nL6 soma    .13 3.35 1.2 .15 (1.1,.7,.45) | ALS (.6,.6,.95)\n```\nDefaults: uKeyDir normalize(-.5,.75,.55), uKeyCol (1.02,.96,.86), uBackDir normalize(.5,.35,-.9), uBackCol (1.5,1.35,1.2), uGlowDir normalize(-.45,.35,-1), roughness .42, trans .8, thickK 1.6, uBumpF 3.5, uBumpS .10."
+  },
+  {
+   "name": "03 Wrap + thickness translucency (fake SSS) and the disease material",
+   "cost": "Forward shading, no extra pass. Rendered.",
+   "recipe": "```glsl\nuniform vec3 uKeyDir,uKeyCol,uBackDir,uBackCol,uRimCol; uniform float uAmb;   // all dirs point TOWARD the light, view space\nstruct Mat{vec3 base,sub;float rough,trans,thick,spec;};\nvec3 shade(vec3 N,vec3 V,Mat m){\n vec3 L=uKeyDir;\n // 1 per-channel wrap: channels that travel far (bright in sub) wrap further, so the terminator is coloured\n vec3 w=m.trans*mix(vec3(.12),vec3(.75),m.sub/max(max(m.sub.r,max(m.sub.g,m.sub.b)),1e-3));\n vec3 d=clamp((dot(N,L)+w)/((1.+w)*(1.+w)),0.,1.);              // energy-conserving wrap\n // 2 Beer-Lambert: thin = bright, thick = deeper and more saturated  (= pow(sub,thick))\n vec3 T=exp(-m.thick*(-log(clamp(m.sub,.02,.98))));\n // 3 back light through the body (Barre-Brisebois/Bouchard)\n vec3 H=uBackDir+N*.35; float bl=pow(clamp(dot(V,-H),0.,1.),3.)*1.6+.18;\n vec3 trans=m.trans*T*uBackCol*bl;\n // 4 ambient from the colour world at 45% chroma\n vec3 up=max(fromOk(uW[0]),0.),dn=max(fromOk(uW[1]),0.); float hu=N.y*.5+.5;\n vec3 aw=mix(dn,up,hu); aw=mix(vec3(dot(aw,vec3(.2126,.7152,.0722))),aw,.45); vec3 amb=(aw*.6+.17)*uAmb;\n vec3 c=m.base*(uKeyCol*d+amb)+trans*mix(m.sub,m.base,.7);\n // 5 GGX sheen + rim. EVERY dot is clamped to 1: interpolated normals exceed it and pow(negative) = NaN\n vec3 Hv=normalize(L+V); float nh=clamp(dot(N,Hv),0.,1.),nv=clamp(dot(N,V),1e-3,1.),nl=clamp(dot(N,L),0.,1.),a=m.rough*m.rough,a2=a*a;\n float D=a2/(3.14159*pow(nh*nh*(a2-1.)+1.,2.)),Vis=.5/(nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2)+1e-4);\n float Fv=.04+.96*pow(1.-clamp(dot(V,Hv),0.,1.),5.);\n c+=m.spec*D*Vis*Fv*nl*uKeyCol*3.14159;\n c+=uRimCol*pow(1.-nv,3.5)*(.35+.65*clamp(dot(N,uBackDir)+.2,0.,1.))*m.trans;\n return c;}\n// disease = every material channel moves, not only hue\nvoid ail(inout Mat m,vec3 ash,vec3 ashSub,float k){\n m.base=okMix(m.base,ash,smoothstep(0.,1.,k)); m.sub=okMix(m.sub,ashSub,smoothstep(0.,.7,k));\n m.trans*=1.-.8*k; m.thick*=1.+1.5*k; m.rough=mix(m.rough,.85,k); m.spec*=1.-.85*k;}\n// in the surface shader: a ragged front. uFront=(sign,threshold), vX.x = arc length (or radius) baked per vertex\nfloat k=clamp(uIll*(1.-smoothstep(uFront.y-.35,uFront.y+.35,vX.x*uFront.x+n.x*.5)),0.,1.);\nN=bump(N,mat3(uV)*n.yzw,uBumpS*(1.+2.5*k));\nm.base=okMix(m.base,m.base*.62,(1.-smoothstep(-.45,0.,n.x))*.6);   // pigment pools in noise valleys\n```\nWith uFront.x=-1 the change starts where arc is largest and moves back as uFront.y rises (dying-back).\nTHICKNESS SOURCE. Static SDF meshes: baked per vertex (recipe 12). Deforming meshes: additive pass, cull off, depth test off, blendFunc(ONE,ONE), RGBA32F: `o=vec4(gl_FrontFacing?-length(vP):length(vP),0,0,1);`. Checked: 0.967 at a soma of radius about .5 (expected about 1). It needs CLOSED meshes; my grid-clipped dendrites gave a visible hot spot."
+  },
+  {
+   "name": "04 Fresnel membrane shell",
+   "cost": "One transparent draw per membrane. Rendered (bouton, nuclear envelope, body skin).",
+   "recipe": "Physical idea: optical path through a thin shell is tau/cos(theta), so opacity rises at the silhouette by itself.\n```glsl\nvec3 N=normalize(vN),V=normalize(-vP); if(!gl_FrontFacing)N=-N;      // cull off: back wall contributes too\nvec4 n=fbm(vO*uBumpF); N=bump(N,mat3(uV)*n.yzw,uBumpS);\nfloat nv=clamp(abs(dot(N,V)),.04,1.);\nfloat a=1.-exp(-uTau/nv);\nMat m=Mat(okMix(uBase,uSub,(1.-nv)*.3),uBase,.28,1.,.3,1.2);\nvec3 film=.5+.5*cos(6.2831*(vec3(0.,.33,.67)+1.4*nv+.25*n.x));       // faint soap-film shift\nvec3 c=shade(N,V,m)*(1.+.12*(film-.5));\nc+=uBase*pow(1.-nv,2.5)*1.1;                                          // rim in the membrane's OWN colour\nc=fogged(c,normalize(vP),length(vP));\n```\nuTau: skin .11, nuclear envelope .13, bouton .20. My first version used the world rim colour and turned the gold terminal pink; the own-colour rim fixed it. For membrane pores, dissolve or fusion, `if(n.x>threshold)discard;` and brighten a thin band just below the threshold."
+  },
+  {
+   "name": "05 Transparency: weighted blended OIT without indexed blending, plus sorted fallback",
+   "cost": "2 x RGBA16F targets, one resolve. Rendered.",
+   "recipe": "WebGL2 core has no per-target blend functions. McGuire and Bavoil give a layout for this (JCGT 2(2), 2013, Listing 4: https://jcgt.org/published/0002/02/09/paper.pdf): put revealage in the accumulation target's ALPHA and the weight sum in a second target, then ONE blend state serves both.\n```js\ngl.clearBufferfv(gl.COLOR,0,[0,0,0,1]); gl.clearBufferfv(gl.COLOR,1,[0,0,0,0]);\ngl.depthMask(false); gl.enable(gl.BLEND);\ngl.blendFuncSeparate(gl.ONE,gl.ONE,gl.ZERO,gl.ONE_MINUS_SRC_ALPHA);\n```\n```glsl\nlayout(location=0) out vec4 oAcc; layout(location=1) out vec4 oW;\nfloat z=-vP.z, w=a*clamp(10./(1e-5+pow(z/5.,2.)+pow(z/50.,6.)),1e-2,3e3);\noAcc=vec4(c*a*w,a); oW=vec4(a*w,0,0,1.);\n// resolve\nvec4 A=texture(uAcc,uv); float W=texture(uWt,uv).r; if(A.a<.9999) col=mix(A.rgb/max(W,1e-5),col,A.a);\n```\nThe paper's equation 7 uses z/200; I use z/50 because these scenes are only a few units deep. Coverage is exact; colour order is approximate.\nUSE SORTED INSTEAD when two strongly different membranes overlap in the hero area (gold terminal over pink muscle membrane): sort objects by view depth of their centres, draw each closed mesh twice (cullFace FRONT then BACK), blendFunc(ONE,ONE_MINUS_SRC_ALPHA) with premultiplied colour. For offline frames, stochastic transparency is exact over many samples: `if(a<hash(gl_FragCoord.xy,sampleIndex))discard;` in the opaque pass, averaged by the N=64 accumulator. I did not test the sorted or stochastic variants."
+  },
+  {
+   "name": "06 SSAO, signed curvature, coloured occlusion and ink",
+   "cost": "14 depth taps + 16-tap bilateral + 8 edge taps. Rendered.",
+   "recipe": "AO pass. vpos uses uP[2][0..1], so it stays correct with jittered and lens-shifted projections.\n```glsl\nvec3 vpos(vec2 t,float z){vec2 n=t*2.-1.;return vec3((n.x+uP[2][0])*z/uP[0][0],(n.y+uP[2][1])*z/uP[1][1],-z);}\nfloat ign(vec2 p){return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715))));}\nvec4 g=texture(uN,uv); vec3 P=vpos(uv,g.w),N=g.xyz;\nfloat phi=6.2831853*ign(gl_FragCoord.xy+5.588238*uFrame),occ=0.; const int K=14;\nfor(int i=0;i<K;i++){float f=(float(i)+.5)/float(K),a=phi+2.399963*float(i),r=uR*f*f+uR*.04;\n float zc=1.-2.*fract(f*7.13+.37); vec3 d=normalize(vec3(sqrt(1.-zc*zc)*vec2(cos(a),sin(a)),zc)+N*1.02); // cosine hemisphere\n vec3 S=P+d*r+N*uR*.02; vec4 c=uP*vec4(S,1.); float z=texture(uN,c.xy/c.w*.5+.5).w; if(z<=0.)continue;\n float dz=-S.z-z; occ+=step(uR*.02,dz)*smoothstep(0.,1.,uR/max(abs(-P.z-z),1e-4));}\n// signed curvature from the normal buffer: + ridge, - valley\nfloat cx=texture(uN,uv+vec2(uPx.x,0)).x-texture(uN,uv-vec2(uPx.x,0)).x, cy=texture(uN,uv+vec2(0,uPx.y)).y-texture(uN,uv-vec2(0,uPx.y)).y;\no=vec4(1.-occ/float(K),clamp((cx+cy)*.8,-1.,1.),0,1);\n```\nComposite: AO darkens toward the albedo's own colour (GTAO multi-bounce fit), never grey.\n```glsl\nvec3 aoTint(float ao,vec3 alb){vec3 a=2.0404*alb-.3324,b=-4.7951*alb+.6417,c=2.7552*alb+.6903;return max(vec3(ao),((ao*a+b)*ao+c)*ao);}\n// 4x4 bilateral: w=exp(-abs(z-g.w)/(.03*g.w))\nvec3 alb=clamp(c.rgb/max(max(c.r,max(c.g,c.b)),1e-3),0.,1.); float em=id.b;     // emissive ignores AO and ink\ncol=c.rgb*mix(aoTint(ac.x*ac.x,alb),vec3(1),em);\ncol*=1.+.35*max(ac.y,0.)*(1.-em); col=mix(col,okMix(col,col*.45,.8),max(-ac.y,0.)*(1.-em));\n// Goodsell ink on the NEAR side of depth or id steps\nfloat e=0.; for(int i=0;i<4;i++){vec2 q=uv+uPx*uInk*vec2(i<2?float(i*2-1):0.,i>1?float(i*2-5):0.); vec4 gg=texture(uN,q);\n float dz=(gg.w<=0.?60.:gg.w)-g.w; e=max(e,max(smoothstep(.012,.05,dz/g.w),step(.002,abs(texture(uI,q).r-id.r))*step(0.,dz)));}\nvec3 k=toOk(col); k.x*=.42; k.yz*=1.05; col=mix(col,max(fromOk(k),0.),e*.85*(1.-em));\n```\nuR is a world length: use about 1/10 of the hero's radius of interest and set it per level."
+  },
+  {
+   "name": "07 World gradient shared by backdrop and fog; height and volumetric haze",
+   "cost": "Analytic: negligible. Volumetric at half res of 1080p, 24 steps: 0.50-0.52 ms. Both rendered.",
+   "recipe": "The key trick: fog fades INTO the exact backdrop colour along the same ray, so distant objects melt instead of greying.\n```glsl\nuniform vec3 uW[3]; uniform vec3 uGlowDir; uniform float uFog,uFogIn,uFogNear;    // uW = OKLab horizon, mid, deep\nvec3 world(vec3 rd){float h=rd.y*.5+.5+.10*rd.x;\n vec3 c=mix(uW[2],uW[1],smoothstep(.12,.50,h)); c=mix(c,uW[0],smoothstep(.45,.95,h)*.75);\n float g=max(dot(rd,uGlowDir),0.); c=mix(c,uW[0]+vec3(.05,0,0),.80*pow(g,5.)); return max(fromOk(c),0.);}\nvec3 fogged(vec3 c,vec3 rd,float t){ t=max(t-uFogNear,0.);                         // clear air up to the hero\n vec3 ext=exp(-t*uFog*vec3(1.15,1.,.9)), ins=1.-exp(-t*uFog*uFogIn*vec3(1.));\n float g=max(dot(rd,uGlowDir),0.); vec3 w=world(rd)*(1.+.6*pow(g,8.)); return c*ext+w*ins;}\n```\nSet uFogNear = .92 x focus distance. Without it, magenta fog in front of the neuron pulled gold to hue 56; with it, 66 and higher chroma (.144 to .160).\nBackdrop texture: `bg*=1.+.16*fbm(rd*3.+seed).x`.\nHEIGHT FOG (iq form, not rendered): `amount=a*exp(-ro.y*b)*(1.-exp(-t*rd.y*b))/(rd.y*b)`, guard abs(rd.y)<1e-4; replaces t*uFog.\nVOLUMETRIC, half res, rgb = in-scatter, a = transmittance, composite col*a+rgb:\n```glsl\nfloat T=min(texture(uZ,uv).r,uFar),dt=T/24.,tr=1.; vec3 S=vec3(0);\nfloat mu=dot(rd,uGlowDir),g=.55,ph=(1.-g*g)/pow(1.+g*g-2.*g*mu,1.5)*.35+.5; vec3 li=world(rd)*1.25;\nfor(int i=0;i<24;i++){ vec3 p=(uIV*vec4(rd*(float(i)+j)*dt,1.)).xyz;                 // j = ign(frag+5.588238*frame)\n float d=uDen*max(0.,.55+1.1*gnoise(p*.9+vec3(0,-.08,.05)*uTime).x+.5*gnoise(p*2.3).x)*exp(-max(p.y,0.)*.35);\n float st=exp(-d*dt); S+=tr*(1.-st)*li*ph; tr*=st; }\n```\nAt uDen .22 it washed out the axon hero. Start the march at uFogNear, or keep uDen near .05."
+  },
+  {
+   "name": "08 HDR bloom chain",
+   "cost": "6 levels, 13 taps down and 9 up. Rendered.",
+   "recipe": "Jimenez 13-tap downsample with Karis weights on the FIRST level only, then 3x3 tent upsample added in place.\n```glsl\nvec3 T(float x,float y){return texture(uC,uv+vec2(x,y)*uPx).rgb;} float kw(vec3 c){return 1./(1.+dot(c,vec3(.2126,.7152,.0722)));}\nvec3 a=T(-2.,2.),b=T(0.,2.),c=T(2.,2.),d=T(-2.,0.),e=T(0.,0.),f=T(2.,0.),g=T(-2.,-2.),h=T(0.,-2.),i=T(2.,-2.),j=T(-1.,1.),k=T(1.,1.),l=T(-1.,-1.),m=T(1.,-1.);\nif(uFirst>.5){vec3 q0=(j+k+l+m)*.25,q1=(a+b+d+e)*.25,q2=(b+c+e+f)*.25,q3=(d+e+g+h)*.25,q4=(e+f+h+i)*.25;\n float w0=.5*kw(q0),w1=.125*kw(q1),w2=.125*kw(q2),w3=.125*kw(q3),w4=.125*kw(q4);\n o=vec4((q0*w0+q1*w1+q2*w2+q3*w3+q4*w4)/(w0+w1+w2+w3+w4),1);}\nelse o=vec4(e*.125+(a+c+g+i)*.03125+(b+d+f+h)*.0625+(j+k+l+m)*.125,1);\n// up\nvec3 s=vec3(0);for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++)s+=texture(uC,uv+vec2(x,y)*uPx).rgb*float((2-abs(x))*(2-abs(y)));\nif(any(isnan(s))||any(isinf(s)))s=vec3(0); o=vec4(s/16.*uK,1);\n```\n```js\nmips.forEach((m,i)=>down(prev,m,{uPx:[1/prev.w,1/prev.h],uFirst:i?0:1}));\ngl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);\nfor(let i=5;i>0;i--)up(mips[i],mips[i-1]);          // then in tone: mix(hdr,mips[0],.012)\n```\nNo threshold: mix, do not add. Because up passes sum six levels, the mix weight is small (.012). Raise toward .03 for the release and action-potential shots. Bloom runs AFTER accumulation. Keep the NaN guard: one bad pixel otherwise blackens the whole frame, which happened in my first render."
+  },
+  {
+   "name": "09 Bokeh DOF from depth (single-pass gather)",
+   "cost": "About 13 px radius at 1080p dominates the NMJ and cord timings. Rendered.",
+   "recipe": "After Gustafsson, https://blog.voxagon.se/2018/05/04/bokeh-depth-of-field-in-single-pass.html. uZ holds linear ray distance.\n```glsl\nuniform float uFocus,uAper,uMax;                                  // uMax px, 18 at 1080p\nfloat coc(float z){return clamp(abs(z-uFocus)/z*uAper,0.,uMax);}  // uAper = f*f/(N*(S-f)) * imageHeight/sensorHeight\nvoid main(){ float zc=texture(uZ,uv).r,cc=coc(zc),tot=1.; vec3 s=texture(uC,uv).rgb; float r=.75;\n for(float a=0.; r<uMax; a+=2.39996323){ vec2 q=uv+vec2(cos(a),sin(a))*uPx*r; float z=texture(uZ,q).r,k=coc(z);\n  if(z>zc)k=min(k,cc*2.);                                         // background may not bleed over a sharp hero\n  float m=smoothstep(r-.5,r+.5,k); s+=mix(s/tot,texture(uC,q).rgb,m); tot+=1.; r+=.75/r; }\n o=vec4(s/tot,1);}\n```\nuAper is in PIXELS: scale it with output height or the look changes between preview and final. I used 26-40. Weakness: near-field objects keep hard inner edges. Use this for the interactive explorer and for low sample counts; use the lens accumulation in recipe 14 for hero film shots."
+  },
+  {
+   "name": "10 Tone mapping that keeps saturated colour: \"Soma\"",
+   "cost": "Up to 10 OKLab evaluations on out-of-gamut pixels only. Rendered.",
+   "recipe": "Measured on 12 palette colours, mean OKLab hue shift in degrees / worst case / share of chroma kept:\n```\n             x1             x2              x4              x8\nclip       0/0/1.00     12.2/31/.96     27.1/65/.79     27.5/62/.65\nACES     5.3/12/.81     10.2/25/.64     14.2/35/.42     19.4/39/.23\nAgX       3.8/9/.56      4.2/10/.49      5.4/12/.38      7.6/16/.27\nAgX punchy 4.7/9/.87    4.7/11/.81      5.6/14/.65      9.1/22/.44\nNeutral   0.6/2/1.03      1.4/4/.94       3.3/9/.70      4.7/13/.47\nSoma      0/0/.99         0/0/1.01        0/0/.89         0/0/.70\n```\nMarigold at x1: ACES #E6C73F, AgX #CDAD65, Neutral #F0B41D, Soma #F2B60D (source #FBBC03). At x4: ACES #FDF3AF (cream), Soma #FFCC61 (still gold). Zero hue shift is by construction in OKLab, because uniform RGB scaling and chroma scaling both hold its hue; it is not a perceptual test. Khronos Neutral is the best off-the-shelf choice if you want a standard curve.\n```glsl\nvec3 fit(vec3 k){vec3 c=fromOk(k); if(all(greaterThanEqual(c,vec3(-1e-4)))&&all(lessThanEqual(c,vec3(1.0001))))return c; float lo=0.,hi=1.;\n for(int i=0;i<10;i++){float m=.5*(lo+hi);c=fromOk(vec3(k.x,k.yz*m)); if(all(greaterThanEqual(c,vec3(0)))&&all(lessThanEqual(c,vec3(1))))lo=m;else hi=m;} return fromOk(vec3(k.x,k.yz*lo));}\nvec3 somaTone(vec3 c){float p=max(c.r,max(c.g,c.b));const float s=.80,d=1.-s; if(p<=s)return c;   // identity below .8: palette hexes survive\n float n=1.-d*d/(p+d-s); c*=n/p;                                   // compress the PEAK, scale RGB uniformly\n float g=1.-1./(.09*(p-n)+1.); vec3 k=toOk(c); k=vec3(mix(k.x,1.,g),k.yz*(1.-g)); return clamp(fit(k),0.,1.);} // slow path to white\nvec3 oetf(vec3 c){return mix(12.92*c,1.055*pow(max(c,1e-5),vec3(1./2.4))-.055,step(.0031308,c));}\n// main\nvec3 c=mix(texture(uC,uv).rgb,texture(uB,uv).rgb,uBloom)*uExp; vec2 q=uv-.5; vec3 k=toOk(c); k.x*=1.-.44*dot(q,q); c=max(fromOk(k),0.); // vignette in L only\nc=oetf(somaTone(c)); c+=(ign(gl_FragCoord.xy+uFrame*5.588)-.5)/255.;  // dither: these smooth gradients band without it\n```"
+  },
+  {
+   "name": "11 Triplanar organic detail",
+   "cost": "3 texture reads versus 4 noise evaluations. Rendered as a normal view.",
+   "recipe": "Procedural fbm bump (recipe 01) is the default. Use this baked version for fine grain on large meshes. Bake once at init: a periodic height field from integer-frequency waves (tiles by construction), stored as its gradient.\n```js\nconst n=256,h=new Float32Array(n*n),wv=[];\nfor(let i=0;i<70;i++){const f=2+Math.floor(R()*22),a=R()*6.28;wv.push([Math.round(f*Math.cos(a)),Math.round(f*Math.sin(a)),R()*6.28,1/f])}\nfor(let y=0;y<n;y++)for(let x=0;x<n;x++){let v=0;for(const q of wv)v+=q[3]*Math.sin(6.283185*(q[0]*x+q[1]*y)/n+q[2]);h[y*n+x]=v}\n// R,G = 127.5+127.5*clamp((h(x+1)-h(x-1))*3,-1,1) and the same in y; RGBA8, REPEAT, generateMipmap\n```\n```glsl\nvec3 triBump(vec3 p,vec3 N){ vec3 w=pow(abs(N),vec3(4.)); w/=w.x+w.y+w.z;\n vec2 a=texture(uD,p.zy).xy*2.-1.,b=texture(uD,p.xz).xy*2.-1.,c=texture(uD,p.xy).xy*2.-1.;\n vec3 g=vec3(0.,a.y,a.x)*w.x+vec3(b.x,0.,b.y)*w.y+vec3(c.x,c.y,0.)*w.z;   // back to an object-space gradient\n return normalize(N-uS*(g-dot(g,N)*N)); }                                 // N and p in OBJECT space; uF .8, uS .45\n```\nBlending gradients rather than normals avoids the usual tangent-space sign errors."
+  },
+  {
+   "name": "12 SDF modelling with smooth union, meshed by surface nets in JS",
+   "cost": "150x150x110 grid with 24+ capsules: about 2.0 s in JS (22,236 vertices); it was 7.0 s before block culling. Run in a Worker. Rendered.",
+   "recipe": "```js\nconst smin=(a,b,k)=>{const h=Math.max(1-Math.abs(a-b)/(4*k),0);return Math.min(a,b)-h*h*k};   // iq quadratic, k = real blend thickness\nconst capsule=(x,y,z,a,b,ra,rb)=>{const px=x-a[0],py=y-a[1],pz=z-a[2],bx=b[0]-a[0],by=b[1]-a[1],bz=b[2]-a[2];\n let h=(px*bx+py*by+pz*bz)/(bx*bx+by*by+bz*bz);h=h<0?0:h>1?1:h;return Math.hypot(px-bx*h,py-by*h,pz-bz*h)-(ra+(rb-ra)*h)};\nfunction surfaceNets(f,n,lo,hi){const [nx,ny,nz]=n,h=[0,1,2].map(i=>(hi[i]-lo[i])/(n[i]-1)),yy=nx,zz=nx*ny,g=new Float32Array(nx*ny*nz);\n const B=6,rad=Math.hypot(...h)*B*.5*1.25;      // skip 6^3 blocks that cannot contain the surface\n for(let bz=0;bz<nz;bz+=B)for(let by=0;by<ny;by+=B)for(let bx=0;bx<nx;bx+=B){const d=f(lo[0]+(bx+B/2)*h[0],lo[1]+(by+B/2)*h[1],lo[2]+(bz+B/2)*h[2]),far=Math.abs(d)>rad;\n  for(let z=bz;z<Math.min(bz+B,nz);z++)for(let y=by;y<Math.min(by+B,ny);y++)for(let x=bx;x<Math.min(bx+B,nx);x++)g[x+y*yy+z*zz]=far?d:f(lo[0]+x*h[0],lo[1]+y*h[1],lo[2]+z*h[2])}\n const id=new Int32Array(g.length).fill(-1),P=[],I=[],C=[0,1,yy,yy+1,zz,zz+1,zz+yy,zz+yy+1],E=[0,1,2,3,4,5,6,7,0,2,1,3,4,6,5,7,0,4,1,5,2,6,3,7];\n for(let z=0;z<nz-1;z++)for(let y=0;y<ny-1;y++)for(let x=0;x<nx-1;x++){const i=x+y*yy+z*zz;let m=0;for(let c=0;c<8;c++)if(g[i+C[c]]<0)m|=1<<c;if(m===0||m===255)continue;\n  let sx=0,sy=0,sz=0,k=0;for(let e=0;e<24;e+=2){const a=E[e],b=E[e+1];if((m>>a&1)===(m>>b&1))continue;const u=g[i+C[a]],t=u/(u-g[i+C[b]]);\n   sx+=(a&1)+t*((b&1)-(a&1));sy+=(a>>1&1)+t*((b>>1&1)-(a>>1&1));sz+=(a>>2)+t*((b>>2)-(a>>2));k++}\n  id[i]=P.length/3;P.push(lo[0]+(x+sx/k)*h[0],lo[1]+(y+sy/k)*h[1],lo[2]+(z+sz/k)*h[2])}\n const quad=(a,b,c,d,s)=>{s?I.push(a,b,c,a,c,d):I.push(a,c,b,a,d,c)};\n for(let z=1;z<nz-1;z++)for(let y=1;y<ny-1;y++)for(let x=1;x<nx-1;x++){const i=x+y*yy+z*zz,s=g[i]<0;\n  if(s!==g[i+1]<0)quad(id[i-yy-zz],id[i-zz],id[i],id[i-yy],s);\n  if(s!==g[i+yy]<0)quad(id[i-1-zz],id[i-1],id[i],id[i-zz],s);\n  if(s!==g[i+zz]<0)quad(id[i-1-yy],id[i-yy],id[i],id[i-1],s)}\n return finish(f,new Float32Array(P),new Uint32Array(I),Math.min(...h))}\n// 2 Newton steps onto the true surface, gradient normals, thickness by sphere-marching inward along -N\nfunction finish(f,P,I,h){const n=P.length/3,N=new Float32Array(P.length),X=new Float32Array(n*4),e=h*.5;\n for(let i=0;i<n;i++){let x=P[i*3],y=P[i*3+1],z=P[i*3+2],a,b,c,l;for(let k=0;k<2;k++){a=f(x+e,y,z)-f(x-e,y,z);b=f(x,y+e,z)-f(x,y-e,z);c=f(x,y,z+e)-f(x,y,z-e);l=Math.hypot(a,b,c)||1;a/=l;b/=l;c/=l;const d=f(x,y,z);if(Math.abs(d)<h){x-=a*d;y-=b*d;z-=c*d}}\n  P[i*3]=x;P[i*3+1]=y;P[i*3+2]=z;N[i*3]=a;N[i*3+1]=b;N[i*3+2]=c;let t=h;for(let k=0;k<16;k++){const d=-f(x-a*t,y-b*t,z-c*t);if(d<h*.2&&k>0)break;t+=Math.max(d,h*.5)}\n  X[i*4]=Math.hypot(x,y,z);X[i*4+2]=t}                       // X = (radius from soma for the disease front, angle, thickness, blend)\n return{P,N,X,I}}\n```\nThe Newton step plus gradient normals is what makes a coarse grid look smooth. Culling assumes f is roughly a true distance: scale distorted fields down (`f*.45` for my fold sheet) or holes appear. Clip open ends inside the SDF, not with the grid boundary, so meshes stay closed. Axons, nerves and fibres are better as swept tubes (`tube()` in mesh.js): Catmull-Rom path, rotation-minimising frame by projecting the previous normal, arc length in attribute X.x."
+  },
+  {
+   "name": "13 Travelling action potential, saltatory jumps, sarcomeres",
+   "cost": "Free (a few ALU). Continuous mode, sheath glow and sarcomeres rendered. Saltatory mode 4 compiled only.",
+   "recipe": "Arc length is baked in vX.x. ap() has a sharp front and a decaying tail.\n```glsl\nfloat ap(float x){return smoothstep(-.12,0.,x)*exp(-max(x,0.)*2.6);}   // x = pulse-lengths behind the head\nuniform float uTime,uPulse,uSarc; uniform vec4 uNode; uniform vec3 uSig;\nif(uMode==2) emi=ap((uTime-vX.x)*uPulse)*(1.-k);                       // bare axon: uTime = head position in arc units\nif(uMode==4){ // saltatory: uNode=(node spacing, seconds per hop, afterglow s, arc where the living axon ends)\n float i=floor(vX.x/uNode.x+.5);\n emi=ap((uTime-i*uNode.y)/uNode.z)*exp(-pow((vX.x-i*uNode.x)/(.06*uNode.x),2.))*step(i*uNode.x,uNode.w); }\nif(uMode==3) emi=.10*ap((uTime-vX.x)*uPulse);                          // faint light leaking through myelin\nvec3 c=shade(N,V,m);\nc=mix(c,uSig*(.7+5.*emi),sqrt(clamp(emi,0.,1.)));                      // REPLACE the base. Adding aqua to gold gives mint green\no2=vec4(id,k,emi,1.);                                                  // emissive mask switches AO and ink off\n// sarcomeres (uMode 1), uSarc = bands per arc unit; animate contraction by raising uSarc and radius together\nfloat s=fract(vX.x*uSarc+.03*sin(vX.y*3.)),A=smoothstep(.22,.30,s)*(1.-smoothstep(.70,.78,s)),Z=1.-smoothstep(0.,.035,min(s,1.-s));\nm.base=okMix(m.base,uBase2,(1.-A)*.42*(1.-.7*k)); m.base*=1.-.35*Z*(1.-k);\n```\nMyelin segments are separate tubes: offset their arc by the parent arc at the segment start or the glow desynchronises (I hit this). uPulse: body nerves 14, roots 4, axon close-up 1.3.\nALS version: move uNode.w back toward the soma so the pulse arrives and finds nothing beyond the living edge. That matches loss of the distal axon. Do not narrate it as conduction block at nodes; I found no source for that in ALS."
+  },
+  {
+   "name": "14 Offline accumulation: AA, motion blur, lens blur in one loop",
+   "cost": "N x frame cost. 64 samples of the neuron at 1080p: 68-71 ms. Rendered up to N=64.",
+   "recipe": "Time is a pure function of frame number: t=frame/fps. Never use wall-clock time.\n```js\nfor(let s=0;s<N;s++){\n const r2=k=>[(.5+k*.7548776662)%1,(.5+k*.569840291)%1], j=r2(s), l=r2(s+97);   // R2 low-discrepancy sequence\n const time=t+shutter*(s/N-.5);                       // shutter = .5/fps for 180 degrees; evaluate ALL animation and camera at this time\n const P=persp(fov,W/H,near,far), V=look(eye(time),target(time));\n P[8]+=(j[0]-.5)*2/W; P[9]+=(j[1]-.5)*2/H;            // sub-pixel jitter, column-major\n const r=Math.sqrt(l[0])*aperture,a=l[1]*2*Math.PI,dx=r*Math.cos(a),dy=r*Math.sin(a);\n V[12]-=dx; V[13]-=dy;                                // move the camera on the lens disc\n P[8]-=P[0]*dx/focus; P[9]-=P[5]*dy/focus;            // shear so the focus plane stays fixed\n renderHDR(V,P,time,{frameSeed:s});                   // seed AO and haze noise per sample: 64 noisy samples average clean\n addInto(RGBA32F, weight 1/N);                        // blendFunc(ONE,ONE), EXT_float_blend\n}\nbloom(); tonemap();                                   // once, on the linear average\n```\naperture .03-.05 for a 1-unit subject at 3-4 units. This gives true occlusion-correct bokeh, including through membranes and at silhouettes, which gather DOF cannot. Use N 64 minimum, 128+ for large blur. Shuffle the time index against the lens index (for example s*37%N) or fast movers show streaks. Clamp each sample to about 20 before adding if you see fireflies. Export: readPixels RGBA8 (flip Y) or canvas.toBlob, pipe PNG or raw frames to an encoder; verify the final file, not only the canvas."
+  },
+  {
+   "name": "15 Instanced crowds: ray-cast sphere impostors and molecule templates",
+   "cost": "200,000 spheres plus the full post chain at 960x540: 2.2-2.7 ms per frame. 45,000 template spheres x 8 samples at 1080p: about 62 ms. Rendered.",
+   "recipe": "One 4-vertex TRIANGLE_STRIP per sphere, no vertex buffer for the quad. Attributes with divisor 1: iP = xyz + radius, iC = linear rgb + id.\n```glsl\n// VS\nvec2 q=vec2(gl_VertexID&1,gl_VertexID>>1)*2.-1.; vec3 c=(uV*vec4(iP.xyz,1.)).xyz; float r=iP.w,D=length(c);\nvec3 w=c/D,u=normalize(cross(vec3(0,1,0),w)),v=cross(w,u);\nfloat R=r*D/sqrt(max(D*D-r*r,1e-6));            // tangent-cone radius: exact cover under perspective\nvec3 p=c+(q.x*u+q.y*v)*R; vRay=p; vS=vec4(c,r); vC=iC; gl_Position=uP*vec4(p,1.);\n// FS\nvec3 rd=normalize(vRay); float b=dot(rd,vS.xyz),h=b*b-dot(vS.xyz,vS.xyz)+vS.w*vS.w; if(h<0.)discard;\nvec3 P=rd*(b-sqrt(h)),N=(P-vS.xyz)/vS.w; vec4 cp=uP*vec4(P,1.); gl_FragDepth=cp.z/cp.w*.5+.5;\nvec3 lit=shade(N,-rd,Mat(vC.rgb,vC.rgb,.35,uTrans,.5,.8));\nvec3 flatC=vC.rgb*mix(.82,1.12,smoothstep(.1,.75,dot(N,uKeyDir)*.5+.5));      // Goodsell two-tone pigment\nvec3 c=mix(lit,flatC,uFlat)+vC.rgb*uEmi;\n```\nMOLECULES = K-sphere template x N instances in one draw. Instance data: 2 RGBA32F texels [pos,scale][quaternion]; texture width must be even.\n```glsl\nint a=gl_InstanceID/uK,k=gl_InstanceID%uK,w0=textureSize(uInst,0).x,j=a*2;\nvec4 A=texelFetch(uInst,ivec2(j%w0,j/w0),0),h=texelFetch(uInst,ivec2(j%w0+1,j/w0),0);\nvec3 o=uT[k].xyz; o+=2.*cross(h.xyz,cross(h.xyz,o)+h.w*o);                     // quaternion rotate\nvec3 jit=uJit*vec3(sin(uTime*3.1+f*1.7)+sin(uTime*5.3+f*2.9), ...);            // f=float(a): deterministic thermal wobble\nvec3 c=(uV*vec4(A.xyz+o*A.w+jit,1.)).xyz; float r=uT[k].w*A.w;\n```\n```js\ngl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,N*K);\n// acetylcholine receptor: 3 tiers of 5 spheres (a pentamer), alternating closed/open pinks\nfor(let y=0;y<3;y++)for(let i=0;i<5;i++){const q=i*1.2566+y*.12,R=[.42,.50,.38][y];uT.push(R*Math.cos(q),y*.5,R*Math.sin(q),.33)}\n```\nVesicle = template: cream sphere, drawn slightly transparent, with an aqua core. gl_FragDepth disables early-z, so draw crowds AFTER big opaque meshes and front to back in coarse chunks. The basis is undefined for a sphere exactly on the camera's vertical axis; harmless with normal fields of view."
+  },
+  {
+   "name": "16 Powers-of-ten dive: nested worlds, constant log-speed zoom, portal",
+   "cost": "Two scene renders during each transition only. Camera mapping checked numerically; portal rendered as stills; motion not rendered.",
+   "recipe": "Never put micrometres and metres in one float space. Each level has its own units (subject about 1), its own near/far and its own world.\n```js\n// child level sits at `anchor` inside its parent with scale s (for example 1/240)\nconst toChild=p=>mul(sub(p,anchor),1/s);  eyeC=toChild(eyeP); targetC=toChild(targetP);   // same rotation, same fov\n// constant perceived zoom: distance shrinks exponentially, so every second covers the same number of octaves\nd(t)=d0*Math.exp(-k*t),  k=Math.log(d0/d1)/duration;  eye=anchor+viewDir*d(t);\n```\nCheck: 200 random child points projected through both cameras agreed within 0.0001 px, so parent and child can cross-dissolve while both keep moving.\nEase k(t) in and out (integrate log distance, not distance), and let the camera orbit 20-40 degrees during a dive so parallax sells scale.\nPortal composite of the two tone-mapped or HDR frames; child opens from the anchor's screen position:\n```glsl\nvec2 d=(uv-uAnchor)*vec2(uAsp,1.); float r=length(d), n=fbm(vec3(d*3.,uK*2.)).x*.35+fbm(vec3(d*11.,4.)).x*.08;\nfloat R=mix(-.25,1.75,uK*uK*(3.-2.*uK)), e=r+n-R;                    // e<0 = child\nvec2 lens=-normalize(d+1e-5)*.05*exp(-abs(e)*14.);                  // both layers refract at the wet lip\nvec3 A=texture(uA,uv+lens).rgb,B=texture(uB,uv+lens*.6).rgb;\nvec3 c=mix(B,A,smoothstep(-.012,.012,e)); c+=uEdge*exp(-abs(e)*70.)*.45*step(.001,uK)*step(uK,.999);\n```\nuEdge must be the colour of the structure being pierced (gold when entering the neuron or terminal, pink into muscle). Keep .45: at .9 it looked like fire. Prefer compositing in HDR before bloom.\nOther joins: (a) match cut on shape: nerve root cross-section to axon cross-section, both gold discs on the same pixel; (b) fly THROUGH a membrane: raise uTau until it fills frame, swap under full opacity; (c) hand over fog first: during the last 30% of a dive, lerp the parent's uW to the child's. Interpolate world colours in OKLCH along the SHORT hue arc; a straight OKLab lerp between near-complements passes through grey."
+  },
+  {
+   "name": "17 Microscope lenses: SEM and TEM looks from the same G-buffer",
+   "cost": "One fullscreen pass, needs normals and AO only. SEM rendered, TEM compiled only.",
+   "recipe": "A strong engine-showcase beat: wipe a real-time colour frame to its electron-microscope version.\n```glsl\nvec4 g=texture(uN,uv); float nz=clamp(g.z,0.,1.), grain=h33(vec3(gl_FragCoord.xy,3.)).x;\n// SEM: secondary-electron yield rises about 1/cos(theta), so edges glow; g.x acts as a side detector\nfloat e=.22+.62*pow(1.-nz,1.6)+.22*g.x; e*=.35+.65*texture(uAO,uv).x; if(g.w<=0.)e=.05;\no=vec4(vec3(clamp(e+grain*.045,0.,1.))*vec3(.97,1.,1.02),1);\n// TEM: dark membranes on a light ground\nfloat m=0.; for(int i=0;i<4;i++){vec2 d=uPx*1.5*vec2(i<2?float(i*2-1):0.,i>1?float(i*2-5):0.); m=max(m,length(texture(uN,uv+d).xyz-g.xyz));}\nfloat v=.78-.10*fbm(vec3(uv*40.,1.)).x-.62*smoothstep(.15,.9,m)-(g.w>0.?.10:0.); o=vec4(vec3(clamp(v+grain*.05,0.,1.)),1);\n```\nWipe with a hard vertical edge or a circular loupe. Label it as a rendered style, not a real micrograph. The grain needs a per-frame seed in film use."
+  }
+ ],
+ "shotIdeas": [
+  "OPEN, L0 Persimmon. A glassy body turns slowly in warm light. Marigold nerves draw themselves from spine to fingertips; one aqua pulse runs to the hand and a finger lifts. 6-8 s, 50 mm feel, slow 25 degree orbit.",
+  "TWO-NEURON RELAY, still L0. Violet travels from motor cortex down the cord, hands over to gold at one lit level. One shot shows upper versus lower motor neuron with no labels needed.",
+  "DIVE 1, body to cord. Push into the neck; the skin shell thickens until it fills frame, then opens on the Luxol-blue cord. The pink butterfly glows, and gold cells sit in the VENTRAL horns with gold roots leaving the front.",
+  "DIVE 2, cord to neuron. Choose one gold star in the butterfly, portal edge in gold, land in the magenta world. Violet and blue synaptic boutons twinkle over the cell; signals sum and the axon fires.",
+  "AXON RIDE, L3 Malachite. Camera flies beside the myelin like a train on a viaduct. Aqua jumps node to node, with pink channels flaring in each gap. Lock the synth pulse to each hop.",
+  "SYNAPSE HERO, L4 Ultraviolet. Side view of the gold glass terminal over crimson folds. Vesicles touch the membrane, and aqua spills across a cleft only one or two vesicles wide. Receptors on the crests flip from hot pink to pale pink in a wave.",
+  "MUSCLE ANSWERS, L5 high-key. Cut from the darkest world to the brightest on the sound of the twitch. Red striped fibres shorten: bands close up and the radius swells together.",
+  "PULL-BACK BEAT. Reverse the whole dive in 3 s, muscle to body, and the finger completes its movement. The viewer now owns the map before anything goes wrong.",
+  "INSIDE THE SOMA, L6 Honey. Orchid TDP-43 crowds the violet nucleus, mint rails carry orange cargo. Then one orchid speck drifts out and turns chartreuse: the first use of that colour in the film. Hold in silence.",
+  "THE WEATHER TURNS. Same frame, no cut: honey curdles to mauve, orchid drains out of the nucleus, chartreuse chains knot in the cytoplasm, cargo stalls. The pink nucleolus stays behind as the only light in an emptied room.",
+  "DYING BACK, one leading hypothesis. Return to the exact L4 camera. The terminal goes chalky and lets go of the folds; aqua sparks reach the living edge and stop. On-screen words: 'one leading idea', because the direction of spread is still debated.",
+  "ASH FRONT on the neuron, L2. The grey boundary creeps from the tips toward a soma that is still gold (this frame already works in the test render). Teal microglia turn ember and pull in their arms.",
+  "MUSCLE LOSES ITS LINE. Return to the L5 camera. Fibres that lost their nerve flicker once at random (fasciculation), then thin, grey and turn angular in small groups beside healthy red neighbours.",
+  "MATCHED PAIR WIPE. Healthy and ALS renders share camera and random seed; a vertical wipe crosses the frame at every scale in 12 s. This is the engine's proof shot and the best thumbnail source.",
+  "MICROSCOPE LOUPE. A circle glides over the colour NMJ and shows the same live scene as SEM. Pure engine showcase, 4 s.",
+  "LAST FRAME. Back to the body at rest. Many gold lines, some ash, some still lit. End on a remaining aqua pulse arriving. Honest, not hopeless. Card: 'Engine showcase. Not medical advice.'",
+  "SOUND HOOK for the code-made audio: give each world its own key and filter brightness, and give aqua one recurring synth note. In ALS shots the same note loses its overtones, then skips, then is missing where the listener expects it."
+ ],
+ "pitfalls": [
+  "NaN blackout. My first render was mostly black: interpolated normals made dot(N,V) slightly over 1, pow() of a negative gave NaN, and the bloom chain spread one bad pixel over the frame. Clamp every dot to [0,1] and keep the isnan guard in the bloom upsample and DOF.",
+  "Fog steals the hero's hue. Magenta fog in front of the neuron turned gold to orange (hue 56). Start fog just before the focus plane (uFogNear = .92 x focus). Measure the RENDERED hero colour with readPixels; do not trust the palette hex.",
+  "Never ADD aqua light to gold. It goes mint and drifts toward the reserved chartreuse. Replace the base colour as emission rises.",
+  "Chartreuse leakage. Bloom, warm grading or yellow-green mixes can fake the disease colour. Gold versus chartreuse is also the weakest pair for deutan viewers (.056), so never show them side by side as the only cue: by then the cell should be ash-mauve and the clumps are chains, not smooth tissue.",
+  "Other weak pairs: signal versus myelin (.083 deutan, .041 protan), so show the signal at bare nodes and make it brighter; coral versus tan mitochondria (.079 deutan), so change shape too.",
+  "Bright worlds need less ambient. The muscle slide washed out until uAmb went to .42 and fog to .02. One lighting preset will not serve all seven worlds.",
+  "smoothstep(hi,lo,x) with reversed edges is undefined in GLSL. It worked on this GPU but may fail elsewhere. Write 1.-smoothstep(lo,hi,x). The supplied code is already fixed.",
+  "Do not put ACES or AgX over this palette. At 4x exposure ACES keeps 42% and AgX 38% of chroma on average; both would undo the brief of 'way more colour'.",
+  "WBOIT averages colours. A gold membrane directly over a pink one becomes salmon. In hero overlaps use sorted draws, or stochastic discard with accumulation.",
+  "Pixel-based values do not scale by themselves: DOF aperture, uMax and ink width are in pixels. Multiply by outputHeight/referenceHeight or the 4K master will look different from the preview.",
+  "gl_FragDepth turns off early-z. Overlapping impostor crowds at 64 samples are the main cost at the synapse. Cull by frustum and distance, and use flat dots beyond the blur range.",
+  "Surface nets block culling needs a near-true distance field. Heavily warped or max()-clipped fields can lose patches; scale the field down or disable culling for that mesh. Meshing takes seconds, so use a Worker or cache the arrays.",
+  "Grid-clipped meshes are open. They break the additive thickness pass and show cut ends at frame edges (visible on my dendrites). Close them in the SDF or taper them out of frame.",
+  "Animation must be a pure function of time. Any wall clock, Math.random or frame-to-frame state breaks sub-frame blur, seeking and parallel rendering. Seed every random stream.",
+  "Do not overcrowd. A real cytoplasm is packed; a readable shot is not. Thin the crowd around the hero and say it is simplified.",
+  "Anatomy slips to avoid: LMN cell bodies are in the VENTRAL horn (front), motor roots leave ventrally, receptors sit on the fold CRESTS, the cleft is 50-100 nm, and peripheral myelin belongs to Schwann cells. My test body has no real anatomy and must be replaced.",
+  "Wording: NMJ-first loss is strongest in SOD1 mice plus limited human evidence. TDP-43 pathology is in most ALS cases, not all. ALS usually involves upper motor neurons too, so say the film focuses on the lower motor neuron rather than implying only it is hit.",
+  "Do not show demyelination as the cause. Myelin dulls after its axon dies; making it the villain tells the story of a different disease.",
+  "Verified on one machine only: Windows, Edge, ANGLE/D3D11, a workstation GPU. Check EXT_float_blend and highp behaviour on Mac, Firefox and phones; give the explorer a fallback with N=1, half-res AO and no gather DOF. Timings here are from single or paired runs, not a benchmark.",
+  "Red and strobe safety: muscle twitches and synapse flashes in saturated red can be a photosensitivity risk. Keep full-frame flashes under three per second and avoid hard red-to-pale alternation."
+ ]
+}

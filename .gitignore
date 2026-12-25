@@ -1,0 +1,20 @@
+out/
+__pycache__/
+*.tmp
+*.part
+.env
+
+# The finished films are too big for the code. They belong on the Releases page.
+/media/*.mp4
+/media/*.m4a
+
+# Sound recordings: the terms of ElevenLabs do not allow them as separate files.
+/film/audio/**/*.wav
+/film/audio/**/*.mp3
+/film/audio/**/*.m4a
+
+# Large pictures that tools/review-packet.js makes again
+/docs/review/palm-*.png
+
+# A plan for the makers, not checked by a clinician
+/docs/TREATMENTS-PLAN.md

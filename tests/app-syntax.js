@@ -1,0 +1,3 @@
+// Every file of the page must at least parse. The rooms themselves are tried in a browser.
+const Fn = (async () => {}).constructor;
+export default async ({ log }) => { let bad = 0; for (const f of ['main', 'core', 'film-room', 'explore-room', 'biology-panel', 'studio-room', 'record', 'web', 'states']) { const s = await (await fetch(`app/${f}.js`)).text(); try { new Fn(s.replace(/^import .*$/gm, '').replace(/^export (?=(async )?(const|let|function|class))/gm, '').replace(/^export \{.*$/gm, '')); log('ok', f); } catch (e) { bad++; log('[bad]', f, e.message); } } if (bad) throw new Error(bad + ' files do not parse'); };

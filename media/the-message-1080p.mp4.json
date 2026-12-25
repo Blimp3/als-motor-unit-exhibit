@@ -1,0 +1,46 @@
+{
+ "file": "the-message-1080p.mp4",
+ "film": "film/film.js",
+ "size": "1920x1080",
+ "fps": 60,
+ "samples": 24,
+ "captions": true,
+ "form": "nv12-bt709-tv, minus the row above, deflate-raw / 2",
+ "mode": "film",
+ "seconds": [
+  0,
+  206
+ ],
+ "edits": {
+  "schema": "soma.tweaks/1",
+  "id": "97febc876357",
+  "parts": {
+   "palette": {},
+   "scenes": {},
+   "shots": {},
+   "handoffs": {}
+  },
+  "meta": {}
+ },
+ "sound": {
+  "file": "film/audio/mix.wav",
+  "id": "8184baf1296ceb0436fd",
+  "sha256": "8184baf1296ceb0436fd4f19f2803e5c422ec3236e27bc463b1b832b3970d068",
+  "seconds": 206.0,
+  "rate": 48000,
+  "channels": 2,
+  "bits": 24
+ },
+ "made": "2026-12-25T01:00:27+0000",
+ "encoder": {
+  "name": "h264_nvenc",
+  "quality": 24,
+  "preset": "p6",
+  "bits": 8,
+  "version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "silent": {
+   "pictures": 12360,
+   "luma": 41.74
+  }
+ }
+}

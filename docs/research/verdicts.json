@@ -1,0 +1,277 @@
+{
+ "verdicts": [
+  {
+   "id": "C01",
+   "verdict": "holds",
+   "why": "OpenStax 10.4 (opened) defines the motor unit this way, with each fibre served by one motor neuron. That page does not state that a unit's fibres are scattered, so the mosaic visual is standard anatomy but not covered by this citation.",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension"
+  },
+  {
+   "id": "C02",
+   "verdict": "holds",
+   "why": "Nijssen 2017 (full text, via PubMed, https://doi.org/10.1007/s00401-017-1708-8): ratios as low as 1:5 in the eye muscles, often above 1:300 in limb muscles, up to 2,000 in the medial gastrocnemius. OpenStax gives about six for eye muscles. The optional rewrite makes clear that 2,000 is an upper value.",
+   "rewrite": "Motor units range from as few as about five muscle fibres per neuron in the muscles that move the eye to as many as two thousand in the calf.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/"
+  },
+  {
+   "id": "C03",
+   "verdict": "holds",
+   "why": "Feldman 2022 (opened, https://doi.org/10.1016/S0140-6736(22)01272-7) describes this relay, with lower motor neurons in brainstem nuclei and the anterior horn. It is a simplification: some signals pass through interneurons, and OpenStax 14.3 (opened) notes that simple reflexes do not need the brain. VISUAL: most fibres cross at the medulla, but the anterior tract does not cross there, so leave a small bundle uncrossed until its spinal level. The often-quoted 75-90% crossing figure was seen in search results only.",
+   "rewrite": "For most voluntary movement, upper motor neurons in the brain signal lower motor neurons in the brainstem or spinal cord, directly or through relay cells, and these signal the muscle.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10089700/"
+  },
+  {
+   "id": "C04",
+   "verdict": "holds",
+   "why": "OpenStax 10.3 (opened) gives the same sequence: ACh release, sodium entry, action potential along the sarcolemma and T-tubules, calcium release from the sarcoplasmic reticulum, cross-bridge cycling, calcium pumped back. Slater 2017 agrees.",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation"
+  },
+  {
+   "id": "C05",
+   "verdict": "holds",
+   "why": "Slater 2017 (full text, https://doi.org/10.3390/ijms18102183): human junctions are among the smallest known and the most deeply folded, folding increases area about 8-fold, and the folds act as amplifiers. The modelling dimensions in the notes also check out, including 20-30 quanta per human impulse against 50-100 in mouse. Jones 2017 (abstract, https://doi.org/10.1016/j.celrep.2017.11.008): human junctions are smaller, less complex and more fragmented than mouse ones, so separate coin patches are the HEALTHY human look.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5666864/"
+  },
+  {
+   "id": "C06",
+   "verdict": "holds",
+   "why": "Masrori & Van Damme 2020 (full text, https://doi.org/10.1111/ene.14393): loss of upper and lower motor neurons gives progressive weakness and wasting, with lower-predominant and upper-predominant forms. Wasting comes mainly from the lower-neuron part, so keep the hedge about balance.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7540334/"
+  },
+  {
+   "id": "C07",
+   "verdict": "holds",
+   "why": "Christoforidou 2026 (full text, https://doi.org/10.1042/BST20260896) and Masrori 2020: TDP-43 is mainly nuclear, shuttles in and out, and acts in RNA transcription, splicing and stability.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13329289/"
+  },
+  {
+   "id": "C08",
+   "verdict": "needs-rewording",
+   "why": "Light fix. The figure is right: Feldman 2022 about 97% of cases, Christoforidou 2026 97%, Masrori 2020 over 95%. But the evidence is mostly post-mortem and counts people, not neurons, so say so in the line itself. TDP-43 clumping is not unique to ALS: it is also seen in about half of frontotemporal dementia and in some older people without ALS. Keep the hedge that first cause versus downstream step is unsettled.",
+   "rewrite": "At autopsy, about 97 percent of people with ALS have TDP-43 clumped outside the nucleus in some of their nerve cells.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10089700/"
+  },
+  {
+   "id": "C09",
+   "verdict": "holds",
+   "why": "Masrori 2020 (full text) supports SOD1 and FUS aggregates in people carrying those mutations. Coleman 2022 (full text, https://doi.org/10.1007/s13311-022-01297-6) notes that SOD1 cases lack TDP-43 aggregates. The cited Swash 2025 review only refers to distinct proteinopathies, so change the citation to Masrori and Coleman.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7540334/"
+  },
+  {
+   "id": "C10",
+   "verdict": "needs-rewording",
+   "why": "Light fix. Melamed 2019 (https://doi.org/10.1038/s41593-018-0293-z) and Klim 2019 (https://doi.org/10.1038/s41593-018-0300-4), abstracts: TDP-43 loss produces a truncated STMN2 message and reduced protein in human neurons and patient spinal cord. Krus 2022 (full text) calls the loss in patients partial, so 'lose stathmin-2' overstates it. VISUAL: make output fall sharply, not to zero.",
+   "rewrite": "When TDP-43 leaves the nucleus, stray fragments slip into RNA messages, and neurons make too little stathmin-2, a protein that helps axons grow and repair.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6348009/"
+  },
+  {
+   "id": "C11",
+   "verdict": "needs-rewording",
+   "why": "It is the same KIND of error (a cryptic exon) in a different gene, not the same error. Brown 2022 (https://doi.org/10.1038/s41586-022-04436-3) and Ma 2022 (https://doi.org/10.1038/s41586-022-04424-7), abstracts, show it in human cells and in brain and spinal cord tissue, not at ALS nerve-muscle junctions. Engel 2016 (abstract, https://doi.org/10.1212/NXG.0000000000000105): one child with complete UNC13A loss had severely impaired nerve-muscle transmission, so the thinning ACh burst is plausible, but it is an extrapolation for ALS. Tag that shot 'proposed'.",
+   "rewrite": "The same kind of splicing error can deplete UNC13A, a protein neurons need in order to release their chemical signals.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8891020/"
+  },
+  {
+   "id": "C12",
+   "verdict": "needs-rewording",
+   "why": "Krus 2022 (full text searched, https://doi.org/10.1016/j.celrep.2022.111001): denervation is selective for fast-fatigable units, the slow soleus is spared, and axon density stays normal at 3 and 12 months. That shows selectivity rather than a 'fast first' order. Full knockouts also had a sensory neuropathy; mice with half the normal gene dose had a slow, motor-only version. A second study (Lopez-Erauskin 2024, abstract, https://doi.org/10.1038/s41593-023-01496-0) did find axon calibre collapse with motor and sensory deficits, so 'axon stays lit' is not universal.",
+   "rewrite": "In one mouse study, animals made without stathmin-2 lost nerve-muscle connections, above all in fast-tiring motor units, while the motor neurons themselves survived.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9327139/"
+  },
+  {
+   "id": "C13",
+   "verdict": "holds",
+   "why": "Neumann 2006 (abstract, https://doi.org/10.1126/science.1134108): pathological TDP-43 is ubiquitinated, phosphorylated and cleaved. Christoforidou 2026 (full text): solid aggregates escape the ubiquitin-proteasome system. Prefer 'often carry disposal tags', and keep the cause-or-result hedge.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17023659/"
+  },
+  {
+   "id": "C14",
+   "verdict": "needs-rewording",
+   "why": "Arseni 2022 (abstract, https://doi.org/10.1038/s41586-021-04199-3): the filaments came from frontal and motor cortex of two people with ALS plus frontotemporal lobar degeneration, single protofilament, double-spiral fold. 'ALS brain tissue' generalises from two people with a combined disease. I did not find 'near-atomic' in the abstract, so I dropped it. The single-strand visual is correct.",
+   "rewrite": "In brain tissue from two people who had ALS together with frontotemporal degeneration, TDP-43 was stacked into filaments with a double-spiral fold.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612255/"
+  },
+  {
+   "id": "C15",
+   "verdict": "needs-rewording",
+   "why": "Light fix. Lepine 2022 (full text, https://doi.org/10.1186/s40035-022-00331-z): abnormal mitochondrial shape in ALS spinal cord specimens and raised oxidative stress in motor cortex and spinal cord; much of the rest comes from cell and animal models. 'Build up' implies a time course that end-stage tissue cannot show. Keep the cause-versus-consequence hedge.",
+   "rewrite": "Mitochondria, the cell's power suppliers, look abnormal in spinal cord tissue from people with ALS, and signs of oxidative stress are raised.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9793560/"
+  },
+  {
+   "id": "C16",
+   "verdict": "holds",
+   "why": "Arnold 2024 (full text, https://doi.org/10.3390/ijms25115587): EAAT2 clears most glutamate, and up to 60-70% of people with sporadic ALS had 30-95% loss of EAAT2 protein in motor cortex and spinal cord. Whether that loss is early or late is open. Keep 'can' and the hedge that this is one contributing mechanism.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11171854/"
+  },
+  {
+   "id": "C17",
+   "verdict": "holds",
+   "why": "Nijssen 2017 and Arnold 2024 (full text): calcium-permeable AMPA receptors, low calcium-buffering capacity, mitochondria take the load, and eye-movement neurons buffer better. It is one of several proposed reasons, so keep that hedge visible.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/"
+  },
+  {
+   "id": "C18",
+   "verdict": "needs-rewording",
+   "why": "MOST IMPORTANT MECHANISM FIX. Bilsland 2010 (abstract only, https://doi.org/10.1073/pnas.1006869107) highlights a presymptomatic deficit in RETROGRADE transport, toward the cell body, so 'starve the far-off endings' does not follow. Marinkovic 2012 (abstract, https://doi.org/10.1073/pnas.1200658109) argues against causation: SOD1-G93A axons survived for months despite transport deficits, and G85R axons degenerated with normal transport. Coleman 2022 says the role in most human ALS is unknown. VISUAL: slow the homeward dynein traffic most, keep outward traffic moving, and do not make the terminal dim as a direct result.",
+   "rewrite": "In some mouse models, transport along the axon falters before symptoms appear, but whether this helps cause the damage is still debated.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3306689/"
+  },
+  {
+   "id": "C19",
+   "verdict": "holds",
+   "why": "Fischer 2004 (abstract, https://doi.org/10.1016/j.expneurol.2003.10.004): 40% of endplates denervated at day 47 with no ventral root or cell-body loss, 60% of ventral root axons lost at day 80, cell-body loss under way by day 100. SOD1-G93A mice only, so the mouse tag must stay on screen. Safer wording: 'before any loss of motor neuron cell bodies was seen'.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14736504/"
+  },
+  {
+   "id": "C20",
+   "verdict": "holds",
+   "why": "Bruneteau 2015 (full text, https://doi.org/10.1002/acn3.179): 9 patients, 4 of them long-term survivors, so this is not a typical sample. 45 of 228 junctions under the confocal microscope (19.7%) fully denervated, 104 of the other 183 (56.8%) with a reinnervation pattern. Corrected: 430 is the number of junctions looked at for the shape of the muscle side. The abstract prints it just before the 19.7%, but the results section gives 228 as the base.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4402082/"
+  },
+  {
+   "id": "C21",
+   "verdict": "holds",
+   "why": "Coleman 2022 (full text): dying-back is clear in animal models but supported only more anecdotally in patients. 'One leading idea' and the on-screen hypothesis tag are both needed.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587191/"
+  },
+  {
+   "id": "C22",
+   "verdict": "holds",
+   "why": "Holds as a statement of a hypothesis, not as a mechanism. Menon 2015 (abstract, https://doi.org/10.1016/j.clinph.2014.04.023): 24 patients had cortical hyperexcitability while lower motor neurons of the target muscle still looked intact. Swash & de Carvalho 2025 (full text) read the overactivity as a result, not a direct cause. The hedge must be spoken, not only captioned.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25227219/"
+  },
+  {
+   "id": "C23",
+   "verdict": "needs-rewording",
+   "why": "Logic slip. A stressed cell body failing its distant endings reconciles a cell-body origin with the dying-back PATTERN. It says nothing about the cortex driving lower neurons, so it does not show that C22 is partly true. Coleman 2022 supports the corrected version. If a bridging line is wanted: 'The two ideas are not mutually exclusive, and neither is proven.'",
+   "rewrite": "Where the trouble starts and where it first shows may differ: a cell body under stress may first fail to support its most distant endings.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587191/"
+  },
+  {
+   "id": "C24",
+   "verdict": "holds",
+   "why": "Nijssen 2017 Fig. 5 (full text) describes exactly this: the axon retracts from the junction and dies back toward the soma while the endplate shrinks as acetylcholine receptors are internalised. It is a review schematic drawn largely from animal work, so keep that hedge and let the three steps overlap. VISUAL: healthy human endplates are already separate patches (Jones 2017), so show loss by shrinking, flattening and fading; fragmentation alone would read as normal.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/"
+  },
+  {
+   "id": "C25",
+   "verdict": "holds",
+   "why": "Coleman 2022 (full text): overactive SARM1 variants are reported in sporadic ALS, yet blocking the pathway gave little or no benefit in SOD1 mice. For balance add that removing Sarm1 protected axons, junctions and cell bodies in TDP-43 mice (White 2019, abstract, https://doi.org/10.1186/s40478-019-0800-9), and that Krus 2022 found the stathmin-2 knockout phenotype did not depend on SARM1. Do not chain C10 or C12 into the SARM1 shot.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587191/"
+  },
+  {
+   "id": "C26",
+   "verdict": "needs-rewording",
+   "why": "Boillee 2006 (https://doi.org/10.1126/science.1123511) and Yamanaka 2008 (https://doi.org/10.1038/nn2047), abstracts, support the claim in SOD1-G37R mice. But Wang 2011 (abstract, https://doi.org/10.1093/hmg/ddq463) found that removing mutant SOD1 from astrocytes in G85R mice delayed ONSET and early progression. 'The brain's support cells' is also wrong here, since the spinal cord is the site shown. VISUAL: let glial change begin early and grow, not switch on only after decline.",
+   "rewrite": "In several mouse studies, the nervous system's support cells, microglia and astrocytes, shaped how fast the disease progressed, and in some also when it began.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16741123/"
+  },
+  {
+   "id": "C27",
+   "verdict": "holds",
+   "why": "Lepine 2022 (full text) says reactive astrocytes and microglia are thought to create a vulnerable environment by releasing pro-inflammatory cytokines, free radicals and other neurotoxic factors. Keep 'can', and keep the note that glia also protect. Prefer 'motor neurons' to 'stressed motor neurons' if the order of events is not being claimed.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9793560/"
+  },
+  {
+   "id": "C28",
+   "verdict": "needs-rewording",
+   "why": "Mouse finding stated as general fact. Frey 2000 (abstract, https://doi.org/10.1523/JNEUROSCI.20-07-02534.2000), in three mouse models: it is the SYNAPSES of fast-fatigable units that go early, while slow ones resist. Human support is indirect: Dengler 1990 (abstract, https://doi.org/10.1002/mus.880130612) found twitch force fell most in higher-threshold units in advanced weakness. Similar cell-body size across types is confirmed in Nijssen. VISUAL: darken terminals first, not whole units.",
+   "rewrite": "In mouse models, the largest, most powerful motor units, built for quick bursts, tend to lose their connections first, while small endurance units hold out longer.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6772256/"
+  },
+  {
+   "id": "C29",
+   "verdict": "holds",
+   "why": "Nijssen 2017 (full text): slow motor neurons compensate temporarily by sprouting, but ultimately also die back. Dengler 1990 (abstract) shows enlarged units with stronger twitches early in human ALS, so compensation is not only a mouse finding. The slow-rescues-fast detail in the visual is mainly from mice.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/"
+  },
+  {
+   "id": "C30",
+   "verdict": "holds",
+   "why": "Martineau 2018 (abstract, https://doi.org/10.7554/eLife.41973): in SOD1-G37R mice, repeated imaging of single axons showed branches being lost while others sprouted, weeks before the whole axon was lost. VISUAL FIX: loss is not random; it tends to spread from the first lost junction. Replace 'random order' with clustered loss.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6234026/"
+  },
+  {
+   "id": "C31",
+   "verdict": "needs-rewording",
+   "why": "Swash 2025 (full text) says compensation fails only when AT LEAST 30% are lost, on an old estimate. That is a floor, not a typical threshold. PMC6340745 (opened, https://doi.org/10.1002/mus.26365) cites human motor-unit counts falling by about 50% over six months while weakness could be absent or mild. A 50-80% range appears in other reviews, seen in search results only. VISUAL: do not hard-code the strength drop at 30%; use a soft band.",
+   "rewrite": "Because the survivors compensate, weakness may stay hidden until a large share of a muscle's motor neurons is gone, with estimates ranging from about a third to half or more.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190217/"
+  },
+  {
+   "id": "C32",
+   "verdict": "holds",
+   "why": "de Carvalho & Swash 2017 (abstract, https://doi.org/10.1007/s12576-016-0484-x) supports hyperexcitable lower motor neurons and axons as the source. But Oliveira Santos 2026 (abstract, https://doi.org/10.1212/WNL.0000000000218273) found 39.5% fewer fasciculations after cortical inhibition in 22 patients, so the visual should not state 'no signal from the cortex'; show a faint cortical influence. Say aloud that twitches are common and often harmless.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10717571/"
+  },
+  {
+   "id": "C33",
+   "verdict": "holds",
+   "why": "Lepine 2022 (full text): denervation leads to muscle atrophy and weakness. Keep the pull-back to a hand or forearm contour brief, and avoid before-and-after body shots.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9793560/"
+  },
+  {
+   "id": "C34",
+   "verdict": "holds",
+   "why": "Nijssen 2017 (full text): the eye-movement nuclei are relatively preserved, and eye-tracking is used for communication. 'Usually' and 'until late' must stay; it is relative sparing, not immunity.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5427160/"
+  },
+  {
+   "id": "C35",
+   "verdict": "holds",
+   "why": "Brockington 2013 (abstract, https://doi.org/10.1007/s00401-012-1058-5): external sphincter function and Onuf's nucleus are relatively preserved. Feldman 2022 notes that urgency and incontinence are increasingly recognised, so 'tend to be' is needed.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3535376/"
+  },
+  {
+   "id": "C36",
+   "verdict": "holds",
+   "why": "Swash 2025 (full text): sensory systems are spared. Bombaci 2023 (abstract, https://doi.org/10.1007/s00415-023-11954-1): sensory neuropathy in up to about 20%. Keep 'largely'. Preserved sensation does not mean absence of pain, so do not imply that ALS is painless.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190217/"
+  },
+  {
+   "id": "C37",
+   "verdict": "holds",
+   "why": "Feldman 2022 (full text): 85% had single-segment onset, with spread commonly to the opposite side and then adjacent segments; jumps to non-adjacent regions are less common. Ravits 2009 (abstract, https://doi.org/10.1212/WNL.0b013e3181b6bbbd) agrees. Masrori: speech or swallowing onset in about 25-30%, breathing-muscle onset in about 3%.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10089700/"
+  },
+  {
+   "id": "C38",
+   "verdict": "holds",
+   "why": "Brettschneider 2013 (abstract, https://doi.org/10.1002/ana.23937): four TDP-43 patterns across 76 autopsies, from which the authors infer possible spread. Cross-sectional autopsies cannot prove movement between cells. Keep the hedge, the dashed outlines and the not-contagious note.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3785076/"
+  },
+  {
+   "id": "C39",
+   "verdict": "needs-rewording",
+   "why": "The one-in-ten figure is about SURVIVAL of ten years or more, not speed of change, and it sits near the top of recent population data. Nijssen gives 10%; Chio 2009 (abstract) 10-20%; a Lombardy register of 828 people (full text, https://doi.org/10.3390/jcm14207351) found 7% alive ten years after diagnosis and quotes 5-15% for long survivors. Preferred for narration: drop the number. If a figure is wanted in the explorer, use 'roughly 5 to 15 in 100 live well beyond the average'.",
+   "rewrite": "ALS varies widely: it can begin in the limbs or in speech and swallowing, and it can move quickly or slowly, with a minority of people living with it for ten years or more.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12565721/"
+  },
+  {
+   "id": "C40",
+   "verdict": "needs-rewording",
+   "why": "Two problems. (1) C9orf72 leads only in some populations: in familial ALS it accounts for 33.7% in European groups but 2.3% in Asian groups, where SOD1 leads at 30.0% (Zou 2017, abstract, https://doi.org/10.1136/jnnp-2016-315018). (2) People inherit a risk variant, not the disease, because penetrance is incomplete. Familial share is about 10% (Masrori) to 10-15% (Feldman).",
+   "rewrite": "Most people with ALS have no known family history; roughly one in ten do, and among people of European ancestry the most common inherited cause is a change in a gene called C9orf72.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7540334/"
+  }
+ ],
+ "missing": [
+  "Breathing muscles: diaphragm weakness is what most often limits survival, and it is the first sign in about 3% (Masrori 2020). No claim or shot covers it. Mention it once, gently, or in the explorer; no countdowns.",
+  "The cause is unknown for most people: age, genes and environment appear to combine over several steps. No claim says this directly. Suggested line: 'For most people, no single cause is known.'",
+  "Thinking and behaviour: listed under 'avoid' but not in any claim. Changes occur in 35-50%, and about 15% meet criteria for frontotemporal dementia (Feldman 2022). Add one explorer line so the film does not imply that the mind is always untouched.",
+  "Brainstem lower motor neurons (speech, swallowing, tongue): the dive goes only to the spinal cord, yet onset there accounts for about a quarter to a third of cases. Show the brainstem nuclei as lower motor neurons too.",
+  "Evidence labels on screen: a small consistent tag for human tissue, human cells, mouse, or hypothesis. This matters most where human TDP-43 data meet SOD1-mouse timing data, because SOD1 disease usually lacks TDP-43 clumps.",
+  "TDP-43 clumps are not unique to ALS (about half of frontotemporal dementia, some older people without ALS) and also occur in glia (Lepine 2022), so avoid presenting them as an ALS-only signature or a neuron-only event.",
+  "Long silent phase: changes can precede symptoms, and neurofilament rises before onset in some studies of mutation carriers. Worth an explorer note with a hedge.",
+  "C9orf72 has its own proposed mechanisms: repeat RNA, dipeptide repeat proteins and impaired nucleus-cytoplasm transport (Feldman 2022). It is named in C40 but never explained, although it is the commonest inherited form in European-ancestry groups.",
+  "Other cells involved: oligodendrocytes, inhibitory interneurons, terminal Schwann cells and muscle itself. The current set gives only astrocytes and microglia a role.",
+  "Upper-neuron signs (stiffness, brisk reflexes) and the spectrum from lower-only to upper-only forms appear only in a hedge field. A short visual would stop the film reading as lower-neuron-only.",
+  "Lived experience beyond weakness: cramps, fatigue, pain and emotional lability. C36 on preserved sensation could otherwise suggest that ALS is painless.",
+  "Living with ALS: communication aids, breathing support, feeding support and team care. Feldman 2022 states that non-invasive ventilation improves survival and quality of life. Ending on support is truer and kinder than ending on loss.",
+  "Language: use 'people with ALS'. Avoid 'victim', 'sufferer', 'attack', 'strikes', 'hopeless' and 'death sentence'; C36 currently says 'strikes', and 'affects' is better. Do not use a thinning body as spectacle.",
+  "Ancestry differences in genetics (Zou 2017) are absent. The C40 rewrite fixes the wording; an explorer note could show SOD1 leading in Asian cohorts.",
+  "Treatment end card, if used: modest benefit from the general drugs, one drug for SOD1-ALS only (about 2% of cases; Miller 2026, abstract, https://doi.org/10.1001/jamaneurol.2025.4946), no cure. Ulefnersen was still investigational and not FDA approved in a December 2026 report I opened (practicalneurology.com). I did not check Drugs@FDA.",
+  "Source limits for this review: articles were retrieved via PubMed and PubMed Central. Items marked 'abstract' were not read in full. The 75-90% crossing figure and the 50-80% motor-unit-loss range come from search results only and should not be cited. NCBI Bookshelf showed a bot check, so nothing here rests on StatPearls."
+ ]
+}
