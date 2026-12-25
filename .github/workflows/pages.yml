@@ -1,0 +1,47 @@
+# Puts the page on GitHub Pages. The video is not in the code: it comes from the release named below.
+# To take the video off the website, delete that release and run this again. The page then draws the film live, without sound.
+name: Website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Collect the files of the page
+        run: |
+          mkdir site
+          cp -r index.html .nojekyll LICENSE THIRD_PARTY_RIGHTS.md app data engine film media site/
+      - name: Add the video, if it is published
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE: the-message-1
+        run: |
+          if gh release view "$RELEASE" > /dev/null 2>&1; then
+            gh release download "$RELEASE" --pattern the-message-phone.mp4 --dir site/media
+          else
+            echo "No release $RELEASE: the page draws the film live."
+          fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+          include-hidden-files: true
+      - id: deploy
+        uses: actions/deploy-pages@v5
